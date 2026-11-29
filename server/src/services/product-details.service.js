@@ -165,6 +165,47 @@ ProductDetailsService.setMediumTraffic = async () => {
   console.log(`[stone-details] medium traffic set on ${updated} stones`);
 };
 
+// One-time job (owner, 2026-11-29, flag site_meta/news.importedTechAt): the technical data of
+// the imported stones from the client's "Imported Marble & Granite Technical Data Sheets" (v4,
+// published reference values per stone; server/src/data/imported-tech-2026-11-29.json, by
+// product id). Ranges were entered at their weaker end (owner). Writes the sheet's values (also
+// replacing the wrong values Emperador Light/Medium had, copied from Dark Sinai Pearl, whose
+// abrasion and modulus of rupture the sheet doesn't give, so they are cleared), adds the sheet's
+// other names and fills an empty origin.
+ProductDetailsService.importImportedTech = async () => {
+  const meta = await SiteMeta.get();
+  if (meta.importedTechAt) return;
+  const entries = require('../data/imported-tech-2026-11-29.json');
+  const batch = db.batch();
+  let updated = 0;
+  for (const entry of entries) {
+    const ref = detailsCol().doc(entry.id);
+    const [doc, product] = await Promise.all([ref.get(), materialsCol().doc(entry.id).get()]);
+    if (!product.exists) continue;
+    const before = doc.exists ? doc.data() : {};
+    const update = { updatedAt: Date.now(), updatedBy: 'imported stones data sheet' };
+    if (entry.tech) {
+      const tech = { ...Object.fromEntries(TECH.map((k) => [k, null])), ...(before.tech || {}) };
+      for (const [k, v] of Object.entries(entry.tech)) if (TECH.includes(k)) tech[k] = v;
+      update.tech = tech;
+    }
+    if (entry.otherNames) {
+      const names = [...(before.otherNames || [])];
+      for (const n of entry.otherNames) {
+        if (names.length < 10 && !names.some((m) => m.toLowerCase() === n.toLowerCase())) names.push(n);
+      }
+      update.otherNames = names;
+    }
+    if (entry.origin && !String(before.origin?.en || '').trim()) update.origin = entry.origin;
+    batch.set(ref, update, { merge: true });
+    updated += 1;
+  }
+  await batch.commit();
+  await SiteMeta.set({ importedTechAt: Date.now() });
+  await SiteMeta.markChanged('imported stones data sheet');
+  console.log(`[stone-details] imported stones data sheet: ${updated} stones`);
+};
+
 ProductDetailsService.importTechSheet = async () => {
   const meta = await SiteMeta.get();
   if (meta.techSheetImportAt) return;

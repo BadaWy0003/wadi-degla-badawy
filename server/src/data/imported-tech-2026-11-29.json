@@ -1,0 +1,328 @@
+[
+  {
+    "id": "8oi6ID7r11HFajmdb5Hi",
+    "name": "Arabescato",
+    "tech": {
+      "density": 2699,
+      "waterAbsorption": 0.14,
+      "compressiveStrength": 133.3,
+      "flexuralStrength": 23.4
+    }
+  },
+  {
+    "id": "YiqBbYBedzVEB0MCjvIf",
+    "name": "Baltic Brown",
+    "tech": {
+      "density": 2680,
+      "waterAbsorption": 0.1,
+      "compressiveStrength": 151,
+      "flexuralStrength": 7.7
+    }
+  },
+  {
+    "id": "cSz9e71GcdqV7BtyFJ13",
+    "name": "Black River",
+    "otherNames": [
+      "River Black"
+    ]
+  },
+  {
+    "id": "PVgSKqh7xSiPl8B4r2me",
+    "name": "Border Beige",
+    "tech": {
+      "density": 2670,
+      "waterAbsorption": 0.1,
+      "compressiveStrength": 109.8,
+      "flexuralStrength": 7.1
+    },
+    "otherNames": [
+      "Burdur Beige"
+    ],
+    "origin": {
+      "en": "Burdur, Turkey",
+      "ar": "بوردور، تركيا"
+    }
+  },
+  {
+    "id": "Ba9irsMMMahUyvmwCv32",
+    "name": "Botticino Classico",
+    "tech": {
+      "density": 2714,
+      "waterAbsorption": 0.1,
+      "compressiveStrength": 75.4,
+      "flexuralStrength": 19.3,
+      "abrasionResistance": 14.24
+    }
+  },
+  {
+    "id": "pDS5Do4WGtF2U8u8i3MI",
+    "name": "Breccia Daino",
+    "tech": {
+      "density": 2650
+    }
+  },
+  {
+    "id": "8kr0C3aDuewSDzv5RKaT",
+    "name": "Calacatta Italy",
+    "tech": {
+      "density": 2680,
+      "waterAbsorption": 0.1,
+      "flexuralStrength": 7.72
+    }
+  },
+  {
+    "id": "61zrrLr8QL1z1RVTceR9",
+    "name": "Calacatta Viola",
+    "tech": {
+      "waterAbsorption": 0.28,
+      "compressiveStrength": 125.2,
+      "flexuralStrength": 12.0
+    }
+  },
+  {
+    "id": "rhr79I6t95KYu4HwiEJw",
+    "name": "Diana Royal",
+    "otherNames": [
+      "Royal Diana"
+    ],
+    "origin": {
+      "en": "Karamanlı, Burdur, Turkey",
+      "ar": "كارامانلي، بوردور، تركيا"
+    }
+  },
+  {
+    "id": "RyWxL4lQyFsG6k6fAHHC",
+    "name": "Double Black",
+    "otherNames": [
+      "DC Black",
+      "DS Black"
+    ]
+  },
+  {
+    "id": "YBg0jz0AuFvQ4fA3LaUP",
+    "name": "Emperador Light",
+    "tech": {
+      "density": 2680,
+      "waterAbsorption": 0.35,
+      "compressiveStrength": 133.5,
+      "flexuralStrength": 15.5,
+      "abrasionResistance": null,
+      "modulusOfRupture": null
+    }
+  },
+  {
+    "id": "5SyNawkPIC7JSJbo6nSs",
+    "name": "Emperador Medium",
+    "tech": {
+      "density": 2740,
+      "waterAbsorption": 0.3,
+      "compressiveStrength": 140,
+      "flexuralStrength": 10.0,
+      "abrasionResistance": null,
+      "modulusOfRupture": null
+    }
+  },
+  {
+    "id": "Q24OUqIBQofL3ThFvQXE",
+    "name": "Kashmir Gold",
+    "tech": {
+      "density": 2600,
+      "compressiveStrength": 159,
+      "flexuralStrength": 9.3
+    }
+  },
+  {
+    "id": "paDpFtp5SYhnKocq5nuR",
+    "name": "Kashmir White",
+    "tech": {
+      "density": 2611,
+      "waterAbsorption": 0.36,
+      "compressiveStrength": 134.7,
+      "modulusOfRupture": 11.3
+    }
+  },
+  {
+    "id": "QP1aUkOd8muPbTWfkEY8",
+    "name": "Labrador Blue Pearl",
+    "tech": {
+      "density": 2711,
+      "waterAbsorption": 0.07,
+      "compressiveStrength": 229,
+      "flexuralStrength": 14.3
+    }
+  },
+  {
+    "id": "q0LFzhNLj18G8BVDkK52",
+    "name": "Majestic White",
+    "tech": {
+      "density": 2830,
+      "waterAbsorption": 0.3,
+      "compressiveStrength": 187,
+      "flexuralStrength": 4.6
+    }
+  },
+  {
+    "id": "V7UAbbZoiPmj3vapuTs5",
+    "name": "Nero Marquina",
+    "tech": {
+      "density": 2664,
+      "waterAbsorption": 0.1,
+      "compressiveStrength": 124,
+      "flexuralStrength": 5.7
+    }
+  },
+  {
+    "id": "Ew0jAtd5uTid1TpfqWfz",
+    "name": "Oriental White",
+    "tech": {
+      "density": 2660,
+      "waterAbsorption": 0.24,
+      "compressiveStrength": 90,
+      "flexuralStrength": 12.1
+    }
+  },
+  {
+    "id": "Mhwk69rWjV5UxVZlINIe",
+    "name": "Panda White",
+    "tech": {
+      "density": 2730,
+      "waterAbsorption": 0.25,
+      "compressiveStrength": 130,
+      "flexuralStrength": 10.9
+    }
+  },
+  {
+    "id": "Idnwv5WWxfyULOkIRvBJ",
+    "name": "Paradiso",
+    "tech": {
+      "density": 2647,
+      "waterAbsorption": 0.16,
+      "compressiveStrength": 180.5,
+      "flexuralStrength": 12.95
+    }
+  },
+  {
+    "id": "E0AUCoCKafsaVwCSKDAM",
+    "name": "Persian Grey",
+    "tech": {
+      "density": 2610,
+      "waterAbsorption": 0.3,
+      "compressiveStrength": 82.6
+    }
+  },
+  {
+    "id": "QkVj9Fmyr1iyPSXdrFdJ",
+    "name": "Pietra Grey",
+    "tech": {
+      "density": 2770,
+      "waterAbsorption": 0.17,
+      "compressiveStrength": 96,
+      "flexuralStrength": 11.8
+    }
+  },
+  {
+    "id": "B4cytpLt6kHHwbtVddu4",
+    "name": "Shiva Gold",
+    "tech": {
+      "density": 2589,
+      "waterAbsorption": 0.3,
+      "compressiveStrength": 88.23,
+      "flexuralStrength": 9.3
+    }
+  },
+  {
+    "id": "k6h7LRXe9gVzrGSjpVKy",
+    "name": "Silver Grey",
+    "tech": {
+      "density": 2800,
+      "waterAbsorption": 0.3,
+      "compressiveStrength": 171.7,
+      "flexuralStrength": 21
+    }
+  },
+  {
+    "id": "M3Cn9EMzfIp7cH2oSLQc",
+    "name": "Silver Wave",
+    "tech": {
+      "density": 2680,
+      "waterAbsorption": 0.2,
+      "compressiveStrength": 61.7,
+      "flexuralStrength": 13.3
+    }
+  },
+  {
+    "id": "gx4R59Zaq5UyzxKgxQut",
+    "name": "Star Galaxy",
+    "tech": {
+      "density": 3013,
+      "waterAbsorption": 0.04,
+      "compressiveStrength": 213.7,
+      "flexuralStrength": 26.4
+    }
+  },
+  {
+    "id": "i9QqnOgIChGWcuSQHEY8",
+    "name": "Sunny White",
+    "tech": {
+      "density": 2704,
+      "waterAbsorption": 0.35,
+      "compressiveStrength": 136.2,
+      "flexuralStrength": 15.9
+    },
+    "otherNames": [
+      "Afyon Sunny White"
+    ]
+  },
+  {
+    "id": "pJcnKjNwUsuUXUJeHezf",
+    "name": "Tiger Skin",
+    "tech": {
+      "density": 2645,
+      "waterAbsorption": 0.28,
+      "compressiveStrength": 171.7,
+      "flexuralStrength": 11.58
+    }
+  },
+  {
+    "id": "PY8j6Viv9HJndoMWxkYI",
+    "name": "Travertine Beige",
+    "tech": {
+      "density": 2500,
+      "compressiveStrength": 55.9,
+      "flexuralStrength": 10.6
+    }
+  },
+  {
+    "id": "Ty3Lh2rMlgWMuYQO8t6m",
+    "name": "Tundra Grey",
+    "tech": {
+      "density": 2610,
+      "waterAbsorption": 0.8,
+      "compressiveStrength": 67.05,
+      "flexuralStrength": 13.94
+    }
+  },
+  {
+    "id": "akYko77YQC6paf9moHy7",
+    "name": "Turkish Carrara",
+    "tech": {
+      "density": 2690,
+      "waterAbsorption": 0.2,
+      "compressiveStrength": 58.45,
+      "flexuralStrength": 7.0
+    },
+    "otherNames": [
+      "Mugla White"
+    ]
+  },
+  {
+    "id": "Ge3LVTqqIrcYHBIC830J",
+    "name": "Volakas",
+    "tech": {
+      "density": 2825,
+      "waterAbsorption": 0.19,
+      "compressiveStrength": 139,
+      "flexuralStrength": 10
+    }
+  }
+]
