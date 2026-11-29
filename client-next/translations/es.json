@@ -1421,6 +1421,8 @@
     "title": "Cookies en este sitio",
     "text": "Usamos cookies de estadísticas (Google Analytics) para ver qué páginas y piedras consultan los compradores y así mejorar el sitio. Solo se guardan si las acepta.",
     "textWorld": "Usamos cookies de estadísticas (Google Analytics) para saber qué páginas y piedras consultan los compradores y así mejorar el sitio. Puede desactivarlas en cualquier momento.",
+    "shortEurope": "Usamos cookies estadísticas (Google Analytics) solo si las acepta.",
+    "shortWorld": "Usamos cookies estadísticas (Google Analytics). Puede desactivarlas.",
     "privacy": "Privacidad y cookies",
     "decline": "Rechazar",
     "accept": "Aceptar",

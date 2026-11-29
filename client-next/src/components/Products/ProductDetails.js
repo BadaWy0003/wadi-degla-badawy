@@ -164,9 +164,13 @@ export default function ProductDetails({ initialProduct = null, seo = null }) {
   const specs = seo?.details?.specs || [];
   const tech = seo?.details?.tech || [];
   // the four short facts next to the photo (origin, available as, thickness, sizes)
-  const quick = specs.filter((row) =>
-    QUICK_SPECS.some((key) => row.label === t(`productDetails.${key}`)),
-  );
+  // + the export terms every stone shares (the Exports page's texts, editable in the admin
+  // panel's Exports block), so buyers see the order size without leaving the page (2026-11-29)
+  const quick = [
+    ...specs.filter((row) => QUICK_SPECS.some((key) => row.label === t(`productDetails.${key}`))),
+    { label: t('exports.termMinOrderLabel'), value: t('exports.termMinOrderValue') },
+    { label: t('exports.termShippingLabel'), value: t('exports.termShippingValue') },
+  ];
   // uses set in the admin panel, else the general application names
   const uses = seo?.details?.uses?.length
     ? seo.details.uses
