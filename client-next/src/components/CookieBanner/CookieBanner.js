@@ -48,8 +48,13 @@ export default function CookieBanner() {
         <p className="ck-title">
           <FaCookieBite aria-hidden="true" className="ck-icon" /> {t('cookies.title')}
         </p>
+        {/* phones show one short sentence (2026-11-29: the full text covered ~40% of the
+            first screen); computers the full one */}
         <p>
-          {t(state.europe ? 'cookies.text' : 'cookies.textWorld')}{' '}
+          <span className="ck-long">{t(state.europe ? 'cookies.text' : 'cookies.textWorld')}</span>
+          <span className="ck-short">
+            {t(state.europe ? 'cookies.shortEurope' : 'cookies.shortWorld')}
+          </span>{' '}
           <LangLink href="/privacy" className="ck-link">
             {t('cookies.privacy')}
           </LangLink>

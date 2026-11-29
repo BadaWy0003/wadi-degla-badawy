@@ -38,6 +38,26 @@ export default function AppShell({ children, lang, messages }) {
     return () => window.removeEventListener(SHOW_TOASTS_EVENT, show);
   }, []);
 
+  // The cookie bar and the chat button are added once the page has loaded and the browser is
+  // idle (2026-11-29: they used to start during the page's start-up work, which made phones
+  // busy longer; competitor benchmark). Neither is in the built HTML anyway.
+  const [extras, setExtras] = useState(false);
+  useEffect(() => {
+    let idle;
+    const show = () => {
+      idle = window.requestIdleCallback
+        ? window.requestIdleCallback(() => setExtras(true), { timeout: 2000 })
+        : window.setTimeout(() => setExtras(true), 300);
+    };
+    if (document.readyState === 'complete') show();
+    else window.addEventListener('load', show, { once: true });
+    return () => {
+      window.removeEventListener('load', show);
+      if (idle && window.cancelIdleCallback) window.cancelIdleCallback(idle);
+      else window.clearTimeout(idle);
+    };
+  }, []);
+
   // Count WhatsApp / call / email / directions taps in Google Analytics
   useEffect(() => startEnquiryTracking(), []);
 
@@ -70,8 +90,8 @@ export default function AppShell({ children, lang, messages }) {
               <div className="route-wrapper">{children}</div>
             </div>
             <Footer />
-            <CookieBanner />
-            <ChatLauncher />
+            {extras && <CookieBanner />}
+            {extras && <ChatLauncher />}
           </div>
         </GlobalStateProvider>
       </I18nextProvider>

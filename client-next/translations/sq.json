@@ -1421,6 +1421,8 @@
     "title": "Cookies në këtë faqe",
     "text": "Përdorim cookies statistikore (Google Analytics) për të parë cilat faqe dhe gurë shikojnë blerësit, që të përmirësojmë faqen. Ruhen vetëm nëse pranoni.",
     "textWorld": "Përdorim cookie statistikore (Google Analytics) për të parë cilat faqe dhe gurë shikojnë blerësit, që ta përmirësojmë faqen. Mund t'i çaktivizoni në çdo kohë.",
+    "shortEurope": "Përdorim cookies statistikore (Google Analytics) vetëm nëse pranoni.",
+    "shortWorld": "Përdorim cookies statistikore (Google Analytics). Mund t'i çaktivizoni.",
     "privacy": "Privatësia dhe cookies",
     "decline": "Refuzo",
     "accept": "Prano",

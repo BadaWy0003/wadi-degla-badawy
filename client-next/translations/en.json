@@ -1421,6 +1421,8 @@
     "title": "Cookies on this website",
     "text": "We use statistics cookies (Google Analytics) to see which pages and stones buyers look at, so we can improve the site. They are only stored if you accept.",
     "textWorld": "We use statistics cookies (Google Analytics) to see which pages and stones buyers look at, so we can improve the site. You can turn them off at any time.",
+    "shortEurope": "We use statistics cookies (Google Analytics) only if you accept.",
+    "shortWorld": "We use statistics cookies (Google Analytics). You can turn them off.",
     "privacy": "Privacy & cookies",
     "decline": "Decline",
     "accept": "Accept",

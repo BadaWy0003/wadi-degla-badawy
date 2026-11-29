@@ -844,6 +844,17 @@ html[dir='rtl'] .cx-page .cx-file-chosen {
   line-height: 1.5;
 }
 
+/* the "Privacy" link: gold like the page's other links (it showed the browser's blue) */
+.cx-page .cx-privacy a {
+  color: var(--cx-gold-hi);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.cx-page .cx-privacy a:hover {
+  color: var(--cx-text);
+}
+
 .cx-page .cx-spinner {
   width: 16px;
   height: 16px;
