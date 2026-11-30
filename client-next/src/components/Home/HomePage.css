@@ -207,14 +207,16 @@ html[dir='rtl'] .hp-hero {
 }
 
 .hp-hero-title .hp-eyebrow {
-  font-size: clamp(1.1rem, 1.6vw, 1.4rem);
+  /* computers: name bigger, headline smaller (client chose option C, 2026-11-30:
+     32 px / 44 px at 1440 px; was 22 px / 54 px) */
+  font-size: clamp(1.3rem, 2.2vw, 2rem);
   letter-spacing: 0.16em;
   font-weight: 600;
 }
 
 .hp-hero-headline {
   /* thin & elegant (client chose option D, 2026-11-27; was 4.4rem / 600) */
-  font-size: clamp(2.2rem, 4vw, 3.4rem);
+  font-size: clamp(2rem, 3.2vw, 2.75rem);
   line-height: 1.1;
   font-weight: 300;
   text-wrap: balance; /* even lines, never "1980" alone on the last one */
@@ -847,7 +849,7 @@ html[dir='rtl'] .hp-hero {
   }
 
   .hp-hero-headline {
-    font-size: 1.55rem;
+    font-size: 1.35rem; /* a bit smaller (owner, 2026-11-30; was 1.55rem) */
   }
 
   .hp-hero-text {
