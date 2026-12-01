@@ -128,9 +128,6 @@ export default function TopicPage({
               </a>
             ))}
           </div>
-          <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" className="tp-btn">
-            {tr('productDetails.ctaPrice')}
-          </a>
         </aside>
 
         <div className="tp-main">

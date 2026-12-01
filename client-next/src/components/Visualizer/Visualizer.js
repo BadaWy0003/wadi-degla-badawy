@@ -523,21 +523,13 @@ export default function Visualizer({ initialStones = [] }) {
     ));
   };
 
-  // "Get a price" (WhatsApp) and "Free sample" (the sample form, for the stone's own finish)
+  // "Free sample" (the sample form, for the stone's own finish); the "Get a price" WhatsApp
+  // button beside it was removed (owner, 2026-12-01)
   const actions = (s) =>
     s && (
       <>
-        <a
-          href={WHATSAPP_URL}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="vz-btn"
-          data-wa={s.name}
-        >
-          <FaWhatsapp aria-hidden="true" /> {t('productDetails.ctaPriceShort')}
-        </a>
         {s.finish && (
-          <button type="button" className="vz-btn vz-btn-line" onClick={() => setSampleFor(s)}>
+          <button type="button" className="vz-btn" onClick={() => setSampleFor(s)}>
             {t('productDetails.ctaSampleShort')}
           </button>
         )}
