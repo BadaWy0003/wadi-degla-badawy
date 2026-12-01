@@ -267,11 +267,6 @@ h2 {
   }
 }
 
-/* Keep GlobeChart in LTR even when Arabic is selected */
-#chartdiv {
-  direction: ltr !important;
-}
-
 .react-tel-input{
   direction: ltr !important;
 }
