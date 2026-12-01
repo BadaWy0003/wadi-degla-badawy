@@ -729,6 +729,7 @@ html[dir='rtl'] .spd-tech td[dir='ltr'] {
   }
 
   .spd-sticky .spd-btn {
+    flex: 1;
     min-height: 48px;
     font-size: 14px;
     padding: 0 12px;

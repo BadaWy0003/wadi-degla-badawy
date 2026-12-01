@@ -494,9 +494,9 @@ export default function ProductDetails({ initialProduct = null, seo = null }) {
       </div>
 
       {/* phones: price / sample buttons stay at the bottom of the screen */}
+      {/* phones: only the sample button stays fixed (the WhatsApp one was removed, owner 2026-12-01) */}
       <div className="spd-sticky">
-        {whatsapp(k('ctaPriceShort'), 'spd-btn spd-btn-gold')}
-        <button type="button" className="spd-btn spd-btn-line" onClick={openSample}>
+        <button type="button" className="spd-btn spd-btn-gold" onClick={openSample}>
           {k('ctaSampleShort')}
         </button>
       </div>

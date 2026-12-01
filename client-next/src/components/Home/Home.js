@@ -176,8 +176,8 @@ export default function Home({ featured = [] }) {
           </h1>
           <p className="hp-hero-text">{t('home.heroWelcome')}</p>
           <div className="hp-actions">
-            <WhatsAppButton label={t('home.ctaWhatsapp')} />
-            <LangLink href="/products" className="hp-btn hp-btn-ghost">
+            {/* no WhatsApp button here (owner, 2026-12-01): "Explore products" is the main one */}
+            <LangLink href="/products" className="hp-btn hp-btn-gold">
               {t('home.ourProducts')}
             </LangLink>
             <LangLink href="/history" className="hp-text-link">
@@ -438,7 +438,6 @@ export default function Home({ featured = [] }) {
       <section className="hp-section hp-faq">
         <div className="hp-reveal">
           <h2>{t('home.faqTitle')}</h2>
-          <WhatsAppButton label={t('home.ctaWhatsapp')} className="hp-btn hp-btn-ghost" />
         </div>
         <div className="hp-faq-list">
           {faqs.map((f, i) => (
