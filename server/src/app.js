@@ -45,7 +45,9 @@ const server = app.listen(port, async () => {
     .then(() => require('./services/product-details.service').setMediumTraffic())
     .catch((error) => console.error('[stone-details] medium traffic failed:', error.message))
     .then(() => require('./services/product-details.service').importImportedTech())
-    .catch((error) => console.error('[stone-details] imported data sheet failed:', error.message));
+    .catch((error) => console.error('[stone-details] imported data sheet failed:', error.message))
+    .then(() => require('./services/product-details.service').setLimestoneMedium())
+    .catch((error) => console.error('[stone-details] limestone medium traffic failed:', error.message));
   // One-time: the website audit fixes of 2026-11-25 (audit-fixes.service.js).
   require('./services/audit-fixes.service')
     .apply()
