@@ -68,45 +68,149 @@
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
-    gap: 1rem;
-    margin-bottom: 1.5rem;
+    gap: 10px;
+    margin-bottom: 1rem;
 }
 
 .country-list button {
     background-color: transparent;
-    border: solid 1px var(--whiteColor);
-    border-radius: 10px;
+    border: 1px solid rgba(173, 149, 113, 0.45);
+    border-radius: 999px;
     color: var(--whiteColor);
     display: flex;
-    flex-direction: row;
-    justify-content: center;
-    align-items: flex-start;
-    gap: 0.5rem;
-    padding: 0.7rem 1rem;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 16px;
+    font-size: 0.95rem;
     cursor: pointer;
     transition: 0.3s;
 }
 
+.country-list button i {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--goldColor);
+}
+
 .country-list button:hover {
-    color: var(--goldColor);
     border-color: var(--goldColor);
 }
 
 .country-list button.active {
-    color: var(--whiteColor);
+    color: #14110d;
     border-color: var(--goldColor);
     background-color: var(--goldColor);
 }
 
-.country-flag {
-    width: 20px;
-    height: 15px;
+.country-list button.active i {
+    background: #14110d;
 }
 
-#chartdiv {
-    width: 50vw;
-    height: 50vh;
-    max-width: 100%;
+/* Dotted world map with routes from Egypt (OurMarkets.js) */
+.om-map {
+    position: relative;
+    width: 100%;
+    max-width: 1200px;
+    overflow: hidden;
+}
+
+.om-map-inner {
+    position: relative;
+    transition: transform 0.6s ease;
+}
+
+.om-map img,
+.om-map svg {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.om-map svg {
+    position: absolute;
+    inset: 0;
+    overflow: visible;
+}
+
+.om-route {
+    fill: none;
+    stroke: var(--goldColor);
+    stroke-width: 1.2;
+    stroke-dasharray: 4 5;
+    opacity: 0.45;
+}
+
+.om-pin {
+    cursor: pointer;
+}
+
+.om-halo {
+    fill: rgba(205, 180, 139, 0.15);
+    stroke: rgba(205, 180, 139, 0.5);
+}
+
+.om-dot,
+.om-home {
+    fill: #cdb48b;
+}
+
+.om-pin.is-on .om-route {
+    stroke: #cdb48b;
+    stroke-width: 2;
+    stroke-dasharray: 1;
+    stroke-dashoffset: 1;
+    opacity: 1;
+    filter: drop-shadow(0 0 4px rgba(205, 180, 139, 0.7));
+    animation: om-draw 1.1s ease-out forwards;
+}
+
+.om-pin.is-on .om-halo {
+    fill: rgba(205, 180, 139, 0.28);
+    stroke: #cdb48b;
+}
+
+.om-ship {
+    fill: #fff;
+    filter: drop-shadow(0 0 5px #cdb48b);
+}
+
+.om-label {
+    fill: var(--whiteColor);
+    font-size: 13px;
+    font-weight: 500;
+    text-anchor: middle;
+    paint-order: stroke;
+    stroke: #0c0b0a;
+    stroke-width: 4px;
+}
+
+.om-home-label {
+    fill: #cdb48b;
+    text-anchor: start;
+}
+
+.om-home-ring {
+    fill: none;
+    stroke: #cdb48b;
+    stroke-width: 1.5;
+    animation: om-pulse 2.4s ease-out infinite;
+}
+
+@keyframes om-draw {
+    to { stroke-dashoffset: 0; }
+}
+
+@keyframes om-pulse {
+    from { r: 5; opacity: 1; }
+    to { r: 26; opacity: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .om-ship,
+    .om-home-ring { display: none; }
+    .om-pin.is-on .om-route { animation: none; stroke-dashoffset: 0; }
+    .om-map-inner { transition: none; }
 }
 
 @media screen and (max-width: 768px) {
@@ -132,8 +236,24 @@
         font-size: 16px;
     }
 
-    #chartdiv {
+    .country-list button {
+        font-size: 0.85rem;
+        padding: 7px 13px;
+    }
+
+    /* phones: the map is shown larger, centred between Egypt and the chosen market */
+    .om-map {
         width: 100vw;
+        max-width: none;
+    }
+
+    .om-map-inner {
+        width: 190%;
+        transform: translateX(calc(var(--om-shift, 0) * -100%));
+    }
+
+    .om-label {
+        font-size: 17px;
     }
 }
 

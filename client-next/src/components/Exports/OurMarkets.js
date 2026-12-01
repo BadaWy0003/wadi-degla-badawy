@@ -1,122 +1,221 @@
 'use client';
-import React, { useState } from "react";
+import React, { useState } from 'react';
 import './Exports.css';
 import { useTranslation } from 'react-i18next';
 
-import GlobeChart from "./LazyGlobeChart"; // amCharts globe, loaded when scrolled into view
+// "Global Markets" (home + Exports pages): a dotted gold world map with shipping routes from
+// Egypt to each market (owner, 2026-12-01; replaced the amCharts globe). The dots are one small
+// static file, `world-dots.svg`, made by tools/make-world-dots.js with the same MAP numbers.
+const MAP = { w: 1000, h: 470, west: -168, east: 192, north: 80, south: -58 };
+const xy = ([lon, lat]) => [
+  (((lon < MAP.west ? lon + 360 : lon) - MAP.west) / (MAP.east - MAP.west)) * MAP.w,
+  ((MAP.north - lat) / (MAP.north - MAP.south)) * MAP.h,
+];
 
+// Egyptian ports: Alexandria for the Mediterranean, Europe, the Americas and West Africa;
+// Ain Sokhna (Red Sea) for the Gulf, Asia, East Africa and Australia.
+const PORTS = { alex: [29.9, 31.2], sokhna: [32.35, 29.6] };
 
+// [lon, lat] of each market's main city or port, and the Egyptian port its route starts from
+const PLACES = {
+  US: [[-74, 40.7], 'alex'],
+  GB: [[-0.1, 51.5], 'alex'],
+  RO: [[28.6, 44.2], 'alex'],
+  TR: [[29, 41], 'alex'],
+  AL: [[19.45, 41.3], 'alex'],
+  MX: [[-96.1, 19.2], 'alex'],
+  BR: [[-46.3, -23.95], 'alex'],
+  PA: [[-79.5, 8.98], 'alex'],
+  VE: [[-66.9, 10.6], 'alex'],
+  BS: [[-77.35, 25.05], 'alex'],
+  BG: [[27.9, 43.2], 'alex'],
+  XK: [[21.17, 42.67], 'alex'],
+  SK: [[17.1, 48.15], 'alex'],
+  SI: [[13.73, 45.55], 'alex'],
+  DE: [[10, 53.55], 'alex'],
+  MT: [[14.5, 35.9], 'alex'],
+  GR: [[23.6, 37.95], 'alex'],
+  LB: [[35.5, 33.9], 'alex'],
+  LY: [[13.2, 32.9], 'alex'],
+  SN: [[-17.45, 14.7], 'alex'],
+  GM: [[-16.58, 13.45], 'alex'],
+  RU: [[37.6, 55.75], 'alex'],
+  CN: [[121.5, 31.2], 'sokhna'],
+  KR: [[129, 35.1], 'sokhna'],
+  KW: [[47.98, 29.37], 'sokhna'],
+  JO: [[35, 29.5], 'sokhna'],
+  IQ: [[44.4, 33.3], 'sokhna'],
+  SA: [[39.2, 21.5], 'sokhna'],
+  AE: [[55.3, 25.27], 'sokhna'],
+  KE: [[39.67, -4.05], 'sokhna'],
+  AU: [[151.2, -33.87], 'sokhna'],
+};
 
+const c = (name, code, key) => ({ name, code, translationKey: `countries.${key}` });
+const continentData = {
+  // Core markets first (owner, 2026-11-25; 2026-11-27: USA, UK, Romania, Turkey, Albania, Mexico)
+  'Core markets': [
+    c('USA', 'US', 'usa'),
+    c('United Kingdom', 'GB', 'unitedKingdom'),
+    c('Romania', 'RO', 'romania'),
+    c('Turkey', 'TR', 'turkey'),
+    c('Albania', 'AL', 'albania'),
+    c('Mexico', 'MX', 'mexico'),
+  ],
+  'North & South America': [
+    c('USA', 'US', 'usa'),
+    c('Brazil', 'BR', 'brazil'),
+    c('Panama', 'PA', 'panama'),
+    c('Venezuela', 'VE', 'venezuela'),
+    c('Mexico', 'MX', 'mexico'),
+    c('Bahamas', 'BS', 'bahamas'),
+  ],
+  Europe: [
+    c('Romania', 'RO', 'romania'),
+    c('Albania', 'AL', 'albania'),
+    c('Bulgaria', 'BG', 'bulgaria'),
+    c('Kosovo', 'XK', 'kosovo'),
+    c('Slovakia', 'SK', 'slovakia'),
+    c('Slovenia', 'SI', 'slovenia'),
+    c('Germany', 'DE', 'germany'),
+    c('Malta', 'MT', 'malta'),
+    c('Turkey', 'TR', 'turkey'),
+    c('Greece', 'GR', 'greece'),
+    c('United Kingdom', 'GB', 'unitedKingdom'),
+  ],
+  Asia: [
+    c('China', 'CN', 'china'),
+    c('South Korea', 'KR', 'southKorea'),
+    c('Russia', 'RU', 'russia'),
+    c('Lebanon', 'LB', 'lebanon'),
+    c('Kuwait', 'KW', 'kuwait'),
+    c('Jordan', 'JO', 'jordan'),
+    c('Iraq', 'IQ', 'iraq'),
+    c('Saudi Arabia', 'SA', 'saudiArabia'),
+    c('UAE', 'AE', 'uae'),
+  ],
+  Africa: [
+    c('Senegal', 'SN', 'senegal'),
+    c('Kenya', 'KE', 'kenya'),
+    c('Gambia', 'GM', 'gambia'),
+    c('Libya', 'LY', 'libya'),
+  ],
+  Australia: [c('Australia', 'AU', 'australia')],
+};
 
-export default function OurMarkets(){
-        const { t } = useTranslation();
-        // opens on the core markets (owner, 2026-11-27: USA, UK, Romania, Turkey, Albania, Mexico; Dominican Republic removed)
-        const [selectedContinent, setSelectedContinent] = useState("Core markets");
-        const [selectedCountry, setSelectedCountry] = useState(null);
-      
-    
-    
-      // 🌍 Data: Continents, Countries & Flags
-      const continentData = {
-        // Core markets first (owner, 2026-11-25); they are also listed in their own continent
-        "Core markets": [
-          { name: "USA", code: "US", flag: "/Assets/Icons/flags/us.svg", translationKey: "countries.usa" },
-          { name: "United Kingdom", code: "GB", flag: "/Assets/Icons/flags/gb.svg", translationKey: "countries.unitedKingdom" },
-          { name: "Romania", code: "RO", flag: "/Assets/Icons/flags/ro.svg", translationKey: "countries.romania" },
-          { name: "Turkey", code: "TR", flag: "/Assets/Icons/flags/tr.svg", translationKey: "countries.turkey" },
-          { name: "Albania", code: "AL", flag: "/Assets/Icons/flags/al.svg", translationKey: "countries.albania" },
-          { name: "Mexico", code: "MX", flag: "/Assets/Icons/flags/mx.svg", translationKey: "countries.mexico" }
-        ],
-        "North & South America": [
-          { name: "USA", code: "US", flag: "/Assets/Icons/flags/us.svg", translationKey: "countries.usa" },
-          { name: "Brazil", code: "BR", flag: "/Assets/Icons/flags/br.svg", translationKey: "countries.brazil" },
-          { name: "Panama", code: "PA", flag: "/Assets/Icons/flags/pa.svg", translationKey: "countries.panama" },
-          { name: "Venezuela", code: "VE", flag: "/Assets/Icons/flags/ve.svg", translationKey: "countries.venezuela" },
-          { name: "Mexico", code: "MX", flag: "/Assets/Icons/flags/mx.svg", translationKey: "countries.mexico" },
-          { name: "Bahamas", code: "BS", flag: "/Assets/Icons/flags/bs.svg", translationKey: "countries.bahamas" }
-        ],
-        Europe: [
-          { name: "Romania", code: "RO", flag: "/Assets/Icons/flags/ro.svg", translationKey: "countries.romania" },
-          { name: "Albania", code: "AL", flag: "/Assets/Icons/flags/al.svg", translationKey: "countries.albania" },
-          { name: "Bulgaria", code: "BG", flag: "/Assets/Icons/flags/bg.svg", translationKey: "countries.bulgaria" },
-          { name: "Kosovo", code: "XK", flag: "/Assets/Icons/flags/xk.svg", translationKey: "countries.kosovo" },
-          { name: "Slovakia", code: "SK", flag: "/Assets/Icons/flags/sk.svg", translationKey: "countries.slovakia" },
-          { name: "Slovenia", code: "SI", flag: "/Assets/Icons/flags/si.svg", translationKey: "countries.slovenia" },
-          { name: "Germany", code: "DE", flag: "/Assets/Icons/flags/de.svg", translationKey: "countries.germany" },
-          { name: "Malta", code: "MT", flag: "/Assets/Icons/flags/mt.svg", translationKey: "countries.malta" },
-          { name: "Turkey", code: "TR", flag: "/Assets/Icons/flags/tr.svg", translationKey: "countries.turkey" },
-          { name: "Greece", code: "GR", flag: "/Assets/Icons/flags/gr.svg", translationKey: "countries.greece" },
-          { name: "United Kingdom", code: "GB", flag: "/Assets/Icons/flags/gb.svg", translationKey: "countries.unitedKingdom" }
-        ],
-        Asia: [
-          { name: "China", code: "CN", flag: "/Assets/Icons/flags/cn.svg", translationKey: "countries.china" },
-          { name: "South Korea", code: "KR", flag: "/Assets/Icons/flags/kr.svg", translationKey: "countries.southKorea" },
-          { name: "Russia", code: "RU", flag: "/Assets/Icons/flags/ru.svg", translationKey: "countries.russia" },
-          { name: "Lebanon", code: "LB", flag: "/Assets/Icons/flags/lb.svg", translationKey: "countries.lebanon" },
-          { name: "Kuwait", code: "KW", flag: "/Assets/Icons/flags/kw.svg", translationKey: "countries.kuwait" },
-          { name: "Jordan", code: "JO", flag: "/Assets/Icons/flags/jo.svg", translationKey: "countries.jordan" },
-          { name: "Iraq", code: "IQ", flag: "/Assets/Icons/flags/iq.svg", translationKey: "countries.iraq" },
-          { name: "Saudi Arabia", code: "SA", flag: "/Assets/Icons/flags/sa.svg", translationKey: "countries.saudiArabia" },
-          { name: "UAE", code: "AE", flag: "/Assets/Icons/flags/ae.svg", translationKey: "countries.uae" }
-        ],
-        Africa: [
-          { name: "Senegal", code: "SN", flag: "/Assets/Icons/flags/sn.svg", translationKey: "countries.senegal" },
-          { name: "Kenya", code: "KE", flag: "/Assets/Icons/flags/ke.svg", translationKey: "countries.kenya" },
-          { name: "Gambia", code: "GM", flag: "/Assets/Icons/flags/gm.svg", translationKey: "countries.gambia" },
-          { name: "Libya", code: "LY", flag: "/Assets/Icons/flags/ly.svg", translationKey: "countries.libya" }
-        ],
-        Australia: [
-          { name: "Australia", code: "AU", flag: "/Assets/Icons/flags/au.svg", translationKey: "countries.australia" }
-        ]
-      };
-    
-      // Handle continent click
-      const handleContinentClick = (continent) => {
-        setSelectedContinent(continent === selectedContinent ? null : continent);
-      };
-    
-      // Handle country click
-      const handleCountryClick = (countryCode) => {
-        setSelectedCountry(countryCode);
-      };
-    
-    return(
-                        <section className="our-markets" aria-label={t('exports.marketsAlt')}>
-                            <h2>{t('exports.marketsTitle')}</h2>
-                            <p className="our-markets-sub-1">{t('exports.marketsDescription1')}</p>
-                            {/* 🌍 Continent Buttons */}
-                            <div className="continent-buttons">
-                                {Object.keys(continentData).map((continent, index) => (
-                                <button
-                                    key={index}
-                                    className={selectedContinent === continent ? "active" : ""}
-                                    onClick={() => handleContinentClick(continent)}
-                                >
-                                    {t(`exports.continents.${continent}`)}
-                                </button>
-                                ))}
-                            </div>
-        
-                        {/* 🏳️ Country List (Shows when a continent is clicked) */}
-                        {selectedContinent && (
-                            <div className="country-list">
-                                {continentData[selectedContinent].map((country, index) => (
-                                    <button 
-                                        key={index} 
-                                        onClick={() => handleCountryClick(country.code)}
-                                        className={selectedCountry === country.code ? "active" : ""} // ✅ Add active class
-                                    >
-                                        <img loading="lazy" src={country.flag} alt={t(`exports.${country.translationKey}Flag`)} className="country-flag" />
-                                        {t(`exports.${country.translationKey}`)}
-                                    </button>
-                                ))}
-                            </div>
-                        )}
-                                    <p className="our-markets-sub-2">{t('exports.marketsDescription2')}</p>
+// a curved route from the Egyptian port to the market, bending north like a flight path
+function route(code) {
+  const [at, port] = PLACES[code];
+  const a = xy(PORTS[port]);
+  const b = xy(at);
+  const dist = Math.hypot(b[0] - a[0], b[1] - a[1]);
+  const mx = (a[0] + b[0]) / 2;
+  const my = (a[1] + b[1]) / 2 - Math.max(12, dist * 0.32);
+  return {
+    d: `M${a[0].toFixed(1)} ${a[1].toFixed(1)}Q${mx.toFixed(1)} ${my.toFixed(1)} ${b[0].toFixed(1)} ${b[1].toFixed(1)}`,
+    b,
+  };
+}
 
-                        {/* 🌐 Interactive Globe */}
-                        <GlobeChart selectedCountry={selectedCountry} />
-                        </section>
-        
-    );
+const EGYPT = xy(PORTS.sokhna);
+const VIEW = 1 / 1.9; // share of the map shown on phones (see .om-map-inner in Exports.css)
+
+export default function OurMarkets() {
+  const { t } = useTranslation();
+  const [continent, setContinent] = useState('Core markets');
+  const [selected, setSelected] = useState('US');
+  const countries = continentData[continent];
+
+  const pickContinent = (name) => {
+    setContinent(name);
+    setSelected(continentData[name][0].code);
+  };
+
+  // phones show part of the map: centre it between Egypt and the chosen market
+  const target = xy(PLACES[selected][0])[0] / MAP.w;
+  const centre = (target + EGYPT[0] / MAP.w) / 2;
+  const shift = Math.min(Math.max(centre - VIEW / 2, 0), 1 - VIEW);
+  const name = (code) =>
+    t(`exports.${continentData[continent].find((x) => x.code === code).translationKey}`);
+  const sel = route(selected);
+
+  return (
+    <section className="our-markets" aria-label={t('exports.marketsAlt')}>
+      <h2>{t('exports.marketsTitle')}</h2>
+      <p className="our-markets-sub-1">{t('exports.marketsDescription1')}</p>
+      <div className="continent-buttons">
+        {Object.keys(continentData).map((name) => (
+          <button
+            type="button"
+            key={name}
+            className={continent === name ? 'active' : ''}
+            aria-pressed={continent === name}
+            onClick={() => pickContinent(name)}
+          >
+            {t(`exports.continents.${name}`)}
+          </button>
+        ))}
+      </div>
+      <div className="country-list">
+        {countries.map((country) => (
+          <button
+            type="button"
+            key={country.code}
+            onClick={() => setSelected(country.code)}
+            className={selected === country.code ? 'active' : ''}
+            aria-pressed={selected === country.code}
+          >
+            <i aria-hidden="true" />
+            {t(`exports.${country.translationKey}`)}
+          </button>
+        ))}
+      </div>
+      <p className="our-markets-sub-2">{t('exports.marketsDescription2')}</p>
+
+      <div className="om-map" dir="ltr">
+        <div className="om-map-inner" style={{ '--om-shift': shift.toFixed(3) }}>
+          <img
+            src="/Assets/Media/Exports/world-dots.svg"
+            alt=""
+            width={MAP.w}
+            height={MAP.h}
+            loading="lazy"
+            decoding="async"
+          />
+          <svg viewBox={`0 0 ${MAP.w} ${MAP.h}`} aria-hidden="true">
+            {countries
+              .filter((x) => x.code !== selected)
+              .map((x) => {
+                const r = route(x.code);
+                return (
+                  <g key={x.code} className="om-pin" onClick={() => setSelected(x.code)}>
+                    <path className="om-route" d={r.d} />
+                    <circle className="om-halo" cx={r.b[0]} cy={r.b[1]} r="8" />
+                    <circle className="om-dot" cx={r.b[0]} cy={r.b[1]} r="3.4" />
+                  </g>
+                );
+              })}
+            <g key={selected} className="om-pin is-on">
+              <path id="om-active" className="om-route" d={sel.d} pathLength="1" />
+              <circle className="om-ship" r="3">
+                <animateMotion dur="3.2s" repeatCount="indefinite">
+                  <mpath href="#om-active" />
+                </animateMotion>
+              </circle>
+              <circle className="om-halo" cx={sel.b[0]} cy={sel.b[1]} r="10" />
+              <circle className="om-dot" cx={sel.b[0]} cy={sel.b[1]} r="4" />
+              <text className="om-label" x={sel.b[0]} y={sel.b[1] - 15}>
+                {name(selected)}
+              </text>
+            </g>
+            <circle className="om-home-ring" cx={EGYPT[0]} cy={EGYPT[1]} r="5" />
+            <circle className="om-home" cx={EGYPT[0]} cy={EGYPT[1]} r="4.5" />
+            <text className="om-label om-home-label" x={EGYPT[0] + 9} y={EGYPT[1] + 20}>
+              {t('exports.countries.egypt')}
+            </text>
+          </svg>
+        </div>
+      </div>
+    </section>
+  );
 }
