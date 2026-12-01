@@ -165,6 +165,26 @@ ProductDetailsService.setMediumTraffic = async () => {
   console.log(`[stone-details] medium traffic set on ${updated} stones`);
 };
 
+// One-time job (owner, 2026-11-30, flag site_meta/news.limestoneMediumAt): every Egyptian
+// limestone goes from "light" to "medium" floor traffic (only while it is still "light").
+ProductDetailsService.setLimestoneMedium = async () => {
+  const meta = await SiteMeta.get();
+  if (meta.limestoneMediumAt) return;
+  const products = await materialsCol().get();
+  let updated = 0;
+  for (const product of products.docs) {
+    if (String(product.data().type || '').trim() !== 'Egyptian Limestone') continue;
+    const ref = detailsCol().doc(product.id);
+    const doc = await ref.get();
+    if (!doc.exists || doc.data().traffic !== 'light') continue;
+    await ref.set({ traffic: 'medium', updatedAt: Date.now(), updatedBy: 'limestone medium traffic' }, { merge: true });
+    updated += 1;
+  }
+  await SiteMeta.set({ limestoneMediumAt: Date.now() });
+  if (updated) await SiteMeta.markChanged('limestone medium traffic');
+  console.log(`[stone-details] limestone medium traffic set on ${updated} stones`);
+};
+
 // One-time job (owner, 2026-11-29, flag site_meta/news.importedTechAt): the technical data of
 // the imported stones from the client's "Imported Marble & Granite Technical Data Sheets" (v4,
 // published reference values per stone; server/src/data/imported-tech-2026-11-29.json, by
