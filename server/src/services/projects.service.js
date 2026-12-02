@@ -337,7 +337,7 @@ ProjectsService.importExisting = async (by) => {
 // photos of project 1 (Viva Miches By Wyndham), saved in the website's own files
 // (client-next/public/Assets/Media/Projects/wyndham-30..). Adds the ones the project doesn't have,
 // at the end, with alt texts numbered like the others.
-const VIVA_MICHES_PHOTOS = [30, 31, 32, 33, 34].map((n) => `/Assets/Media/Projects/wyndham-${n}.webp`);
+const VIVA_MICHES_PHOTOS = [30, 31, 32, 33, 34, 35].map((n) => `/Assets/Media/Projects/wyndham-${n}.webp`);
 ProjectsService.addVivaMichesPhotos = async () => {
   const meta = await SiteMeta.get();
   if (meta.vivaMichesPhotosAt) return;

@@ -1,18 +1,21 @@
 /* "Related pages" chips at the end of content pages (RelatedPages.js). Every page that
    uses it places it inside its own content column (.fa-wrap, .pk-wrap...), so it takes that
-   column's width and edges, no side padding of its own (else it sits further in). */
+   column's width and edges, no side padding of its own (else it sits further in).
+   The rules start with "section." so they beat the pages' own resets (".fa h2 { margin: 0 }"):
+   after moving between pages inside the site the CSS files load in another order, and with the
+   same weight the page's reset won (white title touching the links on Fairs, 2026-12-02). */
 .related-pages {
   margin: 0;
   padding: 3rem 0 4rem;
 }
 
-.related-pages h2 {
+section.related-pages h2 {
   color: var(--goldColor);
   margin: 0 0 1.25rem;
   font-size: 22px;
 }
 
-.related-pages ul {
+section.related-pages ul {
   list-style: none;
   padding: 0;
   margin: 0;
@@ -21,7 +24,7 @@
   gap: 0.75rem;
 }
 
-.related-pages a {
+section.related-pages a {
   display: inline-block;
   color: var(--goldColor);
   border: 1px solid rgba(173, 149, 113, 0.5);
@@ -30,7 +33,7 @@
   text-decoration: none;
 }
 
-.related-pages a:hover {
+section.related-pages a:hover {
   background: var(--goldColor);
   color: var(--whiteColor);
 }
@@ -40,11 +43,11 @@
     padding: 2rem 0 2.5rem;
   }
 
-  .related-pages h2 {
+  section.related-pages h2 {
     font-size: 20px;
   }
 
-  .related-pages a {
+  section.related-pages a {
     padding: 0.55rem 1rem;
     font-size: 14px;
   }
