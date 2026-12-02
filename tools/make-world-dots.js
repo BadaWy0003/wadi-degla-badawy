@@ -11,7 +11,7 @@ const GEO = require.resolve('@amcharts/amcharts5-geodata/worldLow.js', {
 });
 const OUT = path.join(__dirname, '../client-next/public/Assets/Media/Exports/world-dots.svg');
 // every country in OurMarkets.js (brighter dots)
-const EXPORT = new Set('AE AL AU BG BR BS CN DE GB GM GR IQ JO KE KR KW LB LY MT MX PA RO RU SA SI SK SN TR US VE XK'.split(' '));
+const EXPORT = new Set('AE AL AU BG BR BS CN DE DO GB GM GR IQ JO KE KR KW LB LY MT MX PA RO RU SA SI SK SN TR US VE XK'.split(' '));
 const W = 1000, H = 470, L0 = -168, L1 = 192, T = 80, B = -58, STEP = 1.8;
 
 const src = fs.readFileSync(GEO, 'utf8').replace(/^const map =/, 'return ').replace(/export default map;?\s*$/, '');

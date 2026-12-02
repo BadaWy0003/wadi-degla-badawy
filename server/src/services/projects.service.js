@@ -333,4 +333,31 @@ ProjectsService.importExisting = async (by) => {
   return { imported: importData.projects.length, countries: importData.countries.length };
 };
 
+// One-time job (owner, 2026-12-02, flag site_meta/news.vivaMichesPhotosAt): the client's new
+// photos of project 1 (Viva Miches By Wyndham), saved in the website's own files
+// (client-next/public/Assets/Media/Projects/wyndham-30..). Adds the ones the project doesn't have,
+// at the end, with alt texts numbered like the others.
+const VIVA_MICHES_PHOTOS = [30, 31, 32, 33, 34, 35].map((n) => `/Assets/Media/Projects/wyndham-${n}.webp`);
+ProjectsService.addVivaMichesPhotos = async () => {
+  const meta = await SiteMeta.get();
+  if (meta.vivaMichesPhotosAt) return;
+  const ref = projectsCol().doc('1');
+  const doc = await ref.get();
+  if (!doc.exists) return;
+  const project = doc.data();
+  const images = Array.isArray(project.images) ? [...project.images] : [];
+  const have = new Set(images.map((img) => img.src));
+  const name = (project.name && project.name.en) || 'Viva Miches By Wyndham';
+  let added = 0;
+  for (const src of VIVA_MICHES_PHOTOS) {
+    if (have.has(src)) continue;
+    images.push({ src, alt: `${name} image ${images.length + 1}` });
+    added += 1;
+  }
+  if (added) await ref.set({ images, updatedAt: Date.now(), updatedBy: 'viva miches photos' }, { merge: true });
+  await SiteMeta.set({ vivaMichesPhotosAt: Date.now() });
+  if (added) await SiteMeta.markChanged('viva miches photos');
+  console.log(`[projects] viva miches: ${added} photos added`);
+};
+
 module.exports = ProjectsService;

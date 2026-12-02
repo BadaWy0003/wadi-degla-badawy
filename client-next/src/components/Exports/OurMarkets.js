@@ -28,6 +28,7 @@ const PLACES = {
   PA: [[-79.5, 8.98], 'alex'],
   VE: [[-66.9, 10.6], 'alex'],
   BS: [[-77.35, 25.05], 'alex'],
+  DO: [[-69.9, 18.47], 'alex'],
   BG: [[27.9, 43.2], 'alex'],
   XK: [[21.17, 42.67], 'alex'],
   SK: [[17.1, 48.15], 'alex'],
@@ -69,6 +70,7 @@ const continentData = {
     c('Venezuela', 'VE', 'venezuela'),
     c('Mexico', 'MX', 'mexico'),
     c('Bahamas', 'BS', 'bahamas'),
+    c('Dominican Republic', 'DO', 'dominicanRepublic'),
   ],
   Europe: [
     c('Romania', 'RO', 'romania'),

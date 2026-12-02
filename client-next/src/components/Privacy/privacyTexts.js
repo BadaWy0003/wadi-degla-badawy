@@ -4,7 +4,7 @@
 // Only state what the website really does (see CLAUDE.md: enquiries, alerts, consent).
 export const PRIVACY_UPDATED = '2026-11-27';
 // Privacy requests go to the tech team (owner, 2026-11-21).
-export const PRIVACY_EMAIL = 'tech@wadidegla-eg.com';
+export const PRIVACY_EMAIL = 'info@wadidegla-eg.com';
 
 export const PRIVACY = {
   en: {
