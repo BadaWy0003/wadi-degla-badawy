@@ -112,6 +112,8 @@ export default function News({ articles = [] }) {
               <p className="nw-empty">{t('news.noResults').replace('%s', query)}</p>
             )}
 
+            {/* a heading before the featured card's title, for screen readers (heading order) */}
+            {featured && <h2 className="sr-only">{t('news.featured')}</h2>}
             {featured && <NewsCard article={featured} featured />}
 
             {rest.length > 0 && (

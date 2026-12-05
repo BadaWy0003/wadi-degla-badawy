@@ -98,7 +98,8 @@ export default function LanguageSelector({ up = false }) {
         type="button"
         className="lang-btn"
         aria-expanded={open}
-        aria-label={t('navigation.language')}
+        // the spoken name includes the visible text ("EN"), as screen-reader users hear it
+        aria-label={`${t('navigation.language')}: ${current.toUpperCase()}`}
         onClick={() => setOpen((o) => !o)}
       >
         <FaGlobe aria-hidden="true" />

@@ -182,7 +182,7 @@ html[dir='rtl'] .pj-crumb span[aria-hidden] {
 }
 
 .pj-chip.is-on i {
-  color: #3b3226;
+  color: #2a241b; /* 5.3:1 on the gold (was 4.4:1, under the 4.5 minimum) */
 }
 
 /* ---------- project cards ---------- */
