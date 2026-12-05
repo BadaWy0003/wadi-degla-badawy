@@ -1,6 +1,6 @@
 import { t, listText, buildAlternates, buildSocial } from '../../../src/util/meta';
 import Fairs from '../../../src/components/Fairs/Fairs';
-import { FAIRS, FAQ_KEYS } from '../../../src/components/Fairs/FairsData';
+import { FAIRS, FAQ_KEYS, fairLabels } from '../../../src/components/Fairs/FairsData';
 import RelatedPages from '../../../src/components/RelatedPages/RelatedPages';
 
 export async function generateMetadata(props) {
@@ -29,6 +29,8 @@ export default async function FairsPage(props) {
   const texts = Object.fromEntries(
     FAIRS.map((f) => [f.id, listText(f.text, lang, `fairs.items.${f.id}`)]),
   );
+  // each fair's place and date in this language, made here (see fairLabels)
+  const labels = fairLabels(FAIRS, lang);
   // the questions & answers shown on the page, for Google
   const faq = {
     '@context': 'https://schema.org',
@@ -45,7 +47,7 @@ export default async function FairsPage(props) {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faq) }}
       />
-      <Fairs texts={texts}>
+      <Fairs texts={texts} labels={labels}>
         <RelatedPages lang={lang} page="fairs" />
       </Fairs>
     </>

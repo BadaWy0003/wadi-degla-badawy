@@ -59,6 +59,21 @@ export default async function ProductsPage(props) {
     // the stone finder's colour / use / origin (from the stone details)
     facets: stoneFacets(details[id], type),
   }));
+  // The finder's origin countries, named and ordered here at build time (Egypt first): the
+  // browser's own country names and sort order can differ from the build's (Chrome has no
+  // Albanian names; Arabic/Chinese browsers sort differently), which made React redraw the page.
+  let regionName = (code) => code;
+  try {
+    const names = new Intl.DisplayNames([lang], { type: 'region' });
+    regionName = (code) => names.of(code) || code;
+  } catch {
+    // keep the codes
+  }
+  const regions = [...new Set(cards.flatMap((c) => c.facets?.origins || []))]
+    .map((code) => ({ code, name: regionName(code) }))
+    .sort((a, b) =>
+      a.code === 'EG' ? -1 : b.code === 'EG' ? 1 : a.name.localeCompare(b.name, lang),
+    );
   return (
     <>
       {products.length > 0 && (
@@ -67,7 +82,7 @@ export default async function ProductsPage(props) {
           dangerouslySetInnerHTML={{ __html: JSON.stringify(buildItemListSchema(lang, products)) }}
         />
       )}
-      <Products initialProducts={cards} />
+      <Products initialProducts={cards} regions={regions} />
     </>
   );
 }
