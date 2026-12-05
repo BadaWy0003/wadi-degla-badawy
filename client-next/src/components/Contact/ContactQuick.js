@@ -65,7 +65,18 @@ export default function ContactQuick() {
               <span className="cx-quick-text">
                 <span className="cx-quick-title">{item.title}</span>
                 <span className="cx-quick-hint" dir={item.ltr ? 'ltr' : undefined}>
-                  {item.hint}
+                  {/* an email may wrap after the "@" instead of being cut off */}
+                  {typeof item.hint === 'string' && item.hint.includes('@') ? (
+                    <>
+                      {item.hint.slice(0, item.hint.indexOf('@') + 1)}
+                      <wbr />
+                      <span className="cx-nowrap">
+                        {item.hint.slice(item.hint.indexOf('@') + 1)}
+                      </span>
+                    </>
+                  ) : (
+                    item.hint
+                  )}
                 </span>
               </span>
               <Icon name="arrow" className="cx-quick-arrow" />
