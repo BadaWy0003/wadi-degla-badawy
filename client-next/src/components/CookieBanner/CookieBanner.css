@@ -157,6 +157,13 @@
   body:has(.spd-sticky) .ck-fab {
     bottom: calc(84px + env(safe-area-inset-bottom));
   }
+
+  /* stone pages: the bar sits above the fixed "Free sample" bar instead of covering its
+     button until the visitor answers (2026-12-05) */
+  body:has(.spd-sticky) .ck {
+    bottom: calc(69px + env(safe-area-inset-bottom));
+    padding-bottom: 10px;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {

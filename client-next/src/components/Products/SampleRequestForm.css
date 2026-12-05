@@ -8,7 +8,9 @@
     display: flex;
     justify-content: center;
     align-items: center;
-    z-index: 1000;
+    /* above the header (9999), the chat button (9990) and the cookie bar (10000): on phones the
+       cookie bar covered the form's Submit button until answered (2026-12-05) */
+    z-index: 10100;
 }
 
 .sample-request-modal {
