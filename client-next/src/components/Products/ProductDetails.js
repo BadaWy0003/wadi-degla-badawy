@@ -27,7 +27,7 @@ import Product from './Product';
 import NearImg from '../NearImg';
 import AddToQuote from '../Quote/AddToQuote';
 import { trackEvent } from '../../util/analytics';
-import { cardImageProps, smallestStonePhoto } from '../../util/responsive-img';
+import { cardImageProps, smallestStonePhoto, srcsetUrl } from '../../util/responsive-img';
 import { normalizeProducts } from '../../util/product-types';
 import { EXPORT_COUNTRIES_LABEL } from '../../util/company';
 
@@ -222,7 +222,7 @@ export default function ProductDetails({ initialProduct = null, seo = null }) {
                 // phones download the small copy (640 px) when there is one
                 {...(shown?.thumb
                   ? {
-                      srcSet: `${shown.thumb} 640w, ${shown.link} 1600w`,
+                      srcSet: `${srcsetUrl(shown.thumb)} 640w, ${srcsetUrl(shown.link)} 1600w`,
                       sizes: '(max-width: 768px) 100vw, 55vw',
                     }
                   : {})}
@@ -256,7 +256,12 @@ export default function ProductDetails({ initialProduct = null, seo = null }) {
                     onClick={() => setRoomPhoto(room)}
                     aria-label={room.label}
                   >
-                    <img loading="lazy" fetchPriority="low" src={smallestStonePhoto(room)} alt={`${heading} – ${room.label}`} />
+                    <img
+                      loading="lazy"
+                      fetchPriority="low"
+                      src={smallestStonePhoto(room)}
+                      alt={`${heading} – ${room.label}`}
+                    />
                   </button>
                 ))}
               </div>
@@ -439,7 +444,7 @@ export default function ProductDetails({ initialProduct = null, seo = null }) {
                     src={room.link}
                     {...(room.thumb
                       ? {
-                          srcSet: `${room.thumb} 640w, ${room.link} 1920w`,
+                          srcSet: `${srcsetUrl(room.thumb)} 640w, ${srcsetUrl(room.link)} 1920w`,
                           sizes: '(max-width: 768px) 100vw, 50vw',
                         }
                       : {})}

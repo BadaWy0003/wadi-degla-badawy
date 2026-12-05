@@ -52,7 +52,8 @@ const order = (a, b) => {
   const fa = FIRST.indexOf(a.name);
   const fb = FIRST.indexOf(b.name);
   if (fa !== fb) return (fa === -1 ? 99 : fa) - (fb === -1 ? 99 : fb);
-  return a.name.localeCompare(b.name);
+  // a fixed language, so the build and every browser give the same order (else React redraws)
+  return a.name.localeCompare(b.name, 'en');
 };
 // the card photo: Honed, else Polished, else the first finish
 const cardPhoto = (item) =>
@@ -71,7 +72,8 @@ const finishCount = (item) =>
 // initialProducts comes from the build (the page fetches the API), so the product cards are
 // in the static HTML for Google. The list is refreshed from the API in the browser, so
 // admin-panel changes show up without a redeploy.
-export default function Products({ initialProducts = [] }) {
+// regions: the origin countries named and ordered at build time ([{code, name}], Egypt first).
+export default function Products({ initialProducts = [], regions = [] }) {
   const { t, i18n } = useTranslation();
   const [query, setQuery] = useState('');
   const [filters, setFilters] = useState({});
@@ -128,10 +130,18 @@ export default function Products({ initialProducts = [] }) {
     } catch {
       // older browsers: the country code
     }
+    // names and order from the build (see the page), so the browser shows the same as the HTML
+    const built = new Map(regions.map((r, i) => [r.code, { name: r.name, i }]));
     const origins = [...new Set(listed.flatMap((p) => p.facets?.origins || []))]
-      .map((code) => ({ value: code, label: regionName(code), count: count('origin', code) }))
-      .sort((a, b) =>
-        a.value === 'EG' ? -1 : b.value === 'EG' ? 1 : a.label.localeCompare(b.label),
+      .map((code) => ({
+        value: code,
+        label: built.get(code)?.name || regionName(code),
+        count: count('origin', code),
+      }))
+      .sort(
+        (a, b) =>
+          (built.get(a.value)?.i ?? 999) - (built.get(b.value)?.i ?? 999) ||
+          a.label.localeCompare(b.label, 'en'),
       );
     return {
       colour: COLOURS.map((c) => ({
@@ -147,7 +157,7 @@ export default function Products({ initialProducts = [] }) {
       })),
       origin: origins,
     };
-  }, [data, filters, t, i18n.language]);
+  }, [data, filters, t, i18n.language, regions]);
 
   const groups = useMemo(() => {
     const q = query.trim().toLowerCase();

@@ -91,6 +91,15 @@
   body:has(.spd-sticky) .wc-launch-wrap {
     bottom: calc(84px + env(safe-area-inset-bottom));
   }
+
+  /* while the cookie bar is open (.ck is only in the page then), the button waits above it */
+  body:has(.ck) .wc-launch-wrap {
+    bottom: calc(112px + env(safe-area-inset-bottom));
+  }
+
+  body:has(.spd-sticky):has(.ck) .wc-launch-wrap {
+    bottom: calc(181px + env(safe-area-inset-bottom));
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {

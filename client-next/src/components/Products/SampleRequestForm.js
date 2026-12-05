@@ -24,6 +24,15 @@ export default function SampleRequestForm({
     name: '',
     email: '',
   });
+  // Esc closes the form, like the site's other windows
+  useEffect(() => {
+    const onKey = (e) => {
+      if (e.key === 'Escape') onClose();
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [onClose]);
+
   // Pre-fill form for logged-in users
   useEffect(() => {
     if (!loading && globalState.isLoggedIn) {

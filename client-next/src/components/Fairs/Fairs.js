@@ -14,7 +14,7 @@ import LangLink from '../LangLink';
 import { WHATSAPP_URL } from '../Contact/contactData';
 import useReveal from '../News/useReveal';
 import usePhotoZoom from '../usePhotoZoom';
-import { FAIRS, FAQ_KEYS } from './FairsData';
+import { FAIRS, FAQ_KEYS, fairLabels } from './FairsData';
 import './FairsPage.css';
 import { coverStyle } from '../../util/page-covers';
 import CoverPreload from '../PhotoCover/CoverPreload';
@@ -35,36 +35,19 @@ function photoClass(n) {
   return c.filter(Boolean).join(' ');
 }
 
-// "Italy" / "إيطاليا"… and "2026" / "April 2024" in the page's language
-function useFormat(lang) {
-  let regions = null;
-  try {
-    regions = new Intl.DisplayNames([lang], { type: 'region' });
-  } catch {
-    regions = null;
-  }
-  return {
-    country: (code) => regions?.of(code) || code,
-    date: (fair) =>
-      fair.month
-        ? new Intl.DateTimeFormat(lang, { year: 'numeric', month: 'long' }).format(
-            new Date(Date.UTC(fair.year, fair.month - 1, 15)),
-          )
-        : String(fair.year),
-  };
-}
-
 // texts: each fair's text in the page's language (by id), from the page (build time).
-export default function Fairs({ children, texts = {} }) {
+// labels: each fair's place and date in the page's language, made at build time (fairLabels).
+export default function Fairs({ children, texts = {}, labels = null }) {
   const { t, i18n } = useTranslation();
   const pageRef = useRef(null);
   const [openPhoto, zoom] = usePhotoZoom();
   useReveal(pageRef, [], 'fa');
-  const fmt = useFormat(i18n.language || 'en');
+  const lab = labels || fairLabels(FAIRS, i18n.language || 'en');
 
   const countries = new Set(FAIRS.map((f) => f.country)).size;
   const continents = new Set(FAIRS.map((f) => f.continent)).size;
-  const place = (f) => (f.city ? `${f.city}, ${fmt.country(f.country)}` : fmt.country(f.country));
+  const place = (f) => lab[f.id]?.place || f.city || f.country;
+  const dateOf = (f) => lab[f.id]?.date || String(f.year);
   const flag = (f) => (
     <img
       className="fa-flag"
@@ -124,7 +107,7 @@ export default function Fairs({ children, texts = {} }) {
                   <small>
                     {flag(f)} <bdi>{place(f)}</bdi>
                   </small>
-                  <em>{fmt.date(f)}</em>
+                  <em>{dateOf(f)}</em>
                 </a>
               </li>
             ))}
@@ -168,7 +151,7 @@ export default function Fairs({ children, texts = {} }) {
                 <bdi>{f.name}</bdi>
               </h2>
               <p>{texts[f.id] ?? t(`fairs.items.${f.id}`)}</p>
-              <p className="fa-when">{t('fairs.visited', { date: fmt.date(f) })}</p>
+              <p className="fa-when">{t('fairs.visited', { date: dateOf(f) })}</p>
             </div>
           </section>
         ))}

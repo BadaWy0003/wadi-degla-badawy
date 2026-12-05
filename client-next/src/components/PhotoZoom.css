@@ -1,0 +1,6 @@
+/* The zoom viewer above the cookie bar (z-index 10000), which covered its bottom until
+   answered; the viewer's own default is 9999 (2026-12-05). Two parts, so it wins whatever order
+   the CSS files load in. */
+body .yarl__portal {
+  z-index: 10100;
+}

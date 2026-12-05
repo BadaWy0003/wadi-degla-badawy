@@ -5,6 +5,7 @@ import React from 'react';
 import Lightbox from 'yet-another-react-lightbox';
 import Zoom from 'yet-another-react-lightbox/plugins/zoom';
 import 'yet-another-react-lightbox/styles.css';
+import './PhotoZoom.css';
 
 export default function PhotoZoom({ open, close, slides, index = 0 }) {
   return (

@@ -862,3 +862,9 @@ html[dir='rtl'] .wn-all span {
   line-height: 17px;
   text-align: center;
 }
+
+/* the open phone menu above the cookie bar (z-index 10000), which covered its Language and
+   Login buttons until answered (2026-12-05) */
+.wn.is-open {
+  z-index: 10060;
+}

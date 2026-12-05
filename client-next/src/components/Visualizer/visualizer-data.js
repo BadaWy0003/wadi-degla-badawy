@@ -25,7 +25,7 @@ export function visualizerStones(products = []) {
   for (const type of PRODUCT_CATEGORIES) {
     products
       .filter((p) => p.type === type)
-      .sort((a, b) => String(a.name).trim().localeCompare(String(b.name).trim()))
+      .sort((a, b) => String(a.name).trim().localeCompare(String(b.name).trim(), 'en'))
       .forEach((p) => {
         const finishes = p.finishes || [];
         const inside = findFinish(finishes, INSIDE);

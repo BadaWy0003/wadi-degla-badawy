@@ -102,3 +102,30 @@ export const fairsForAdmin = (textOf) =>
 // The questions & answers on the page (fairs.faq<Key>Q / A), also used by the page's FAQPage
 // JSON-LD in app/[lang]/fairs/page.js (this file is not a client component, so both can import it).
 export const FAQ_KEYS = ['Attend', 'Meet', 'Samples', 'Export'];
+
+// Each fair's place ("Verona, Italy") and date ("September 2026" / "2026") in the page's
+// language. Made at build time by the page and passed to Fairs.js: browsers don't all have every
+// language's country and month names (Chrome has no Albanian ones), and a different text in the
+// browser than in the built HTML made React redraw the page (2026-12-05).
+export function fairLabels(fairs, lang) {
+  let regions = null;
+  try {
+    regions = new Intl.DisplayNames([lang], { type: 'region' });
+  } catch {
+    regions = null;
+  }
+  const country = (code) => regions?.of(code) || code;
+  return Object.fromEntries(
+    fairs.map((f) => [
+      f.id,
+      {
+        place: f.city ? `${f.city}, ${country(f.country)}` : country(f.country),
+        date: f.month
+          ? new Intl.DateTimeFormat(lang, { year: 'numeric', month: 'long' }).format(
+              new Date(Date.UTC(f.year, f.month - 1, 15)),
+            )
+          : String(f.year),
+      },
+    ]),
+  );
+}
