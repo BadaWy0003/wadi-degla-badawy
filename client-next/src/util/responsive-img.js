@@ -4,6 +4,14 @@
 // Other photos (e.g. uploads in Firebase Storage) are returned unchanged.
 const HAS_SMALL = /^\/Assets\/Media\/(Quarries|Projects)\/.+(?<!-sm)\.webp$/;
 
+// A photo address inside a srcset must not contain a space or a comma: the browser reads a space
+// as the end of the address and drops that size (old uploads are named "BLACK ASWAN.webp", so on
+// 51 stone pages the full-size photo was never used on big screens; found 2026-12-05).
+export const srcsetUrl = (u) =>
+  String(u || '')
+    .replace(/ /g, '%20')
+    .replace(/,/g, '%2C');
+
 export function cardImageProps(src, sizes = '(max-width: 768px) 50vw, 400px') {
   if (!src || !HAS_SMALL.test(src)) return { src };
   return {
@@ -20,7 +28,7 @@ export function stoneImgProps(f, sizes) {
   if (!f) return {};
   const src = f.thumb || f.link;
   if (!f.mini || !f.thumb) return { src };
-  return { src, srcSet: `${f.mini} 320w, ${f.thumb} 640w`, sizes };
+  return { src, srcSet: `${srcsetUrl(f.mini)} 320w, ${srcsetUrl(f.thumb)} 640w`, sizes };
 }
 
 export const smallestStonePhoto = (f) => f?.mini || f?.thumb || f?.link;
