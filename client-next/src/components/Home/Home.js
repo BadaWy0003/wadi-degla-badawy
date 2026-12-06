@@ -179,6 +179,10 @@ export default function Home({ featured = [] }) {
             {/* no WhatsApp button here (owner, 2026-12-01): "Explore products" is the main one */}
             <LangLink href="/products" className="hp-btn hp-btn-gold">
               {t('home.ourProducts')}
+              {/* the arrow shows on phones only (option A, owner 2026-12-06) */}
+              <span className="hp-hero-btn-arrow">
+                <Arrow />
+              </span>
             </LangLink>
             <LangLink href="/history" className="hp-text-link">
               {t('home.ourHistory')}
@@ -464,7 +468,6 @@ export default function Home({ featured = [] }) {
           </LangLink>
         </div>
       </section>
-
     </div>
   );
 }

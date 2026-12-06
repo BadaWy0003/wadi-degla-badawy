@@ -118,6 +118,11 @@
   font-size: 1.25rem;
 }
 
+/* the hero button's arrow is shown on phones only (see the phone rules) */
+.hp-hero-btn-arrow {
+  display: none;
+}
+
 .hp-btn-gold {
   background: var(--hp-gold);
   color: var(--hp-on-gold) !important;
@@ -859,6 +864,37 @@ html[dir='rtl'] .hp-hero {
   .hp-actions .hp-btn {
     flex: 1 1 100%;
     justify-content: center;
+  }
+
+  /* hero: a smaller gold button with an arrow, "Our history" beside it (option A, owner
+     2026-12-06; it was a full-width bar) */
+  /* longer languages / small phones: "Our history" drops under the button */
+  .hp-hero .hp-actions {
+    align-items: center;
+    gap: 14px 18px;
+  }
+
+  .hp-hero .hp-actions .hp-btn {
+    flex: 0 0 auto;
+    min-height: 46px;
+    padding: 0 16px 0 20px;
+    gap: 8px;
+    font-size: 0.85rem;
+    white-space: nowrap;
+    box-shadow: 0 8px 24px rgba(173, 149, 113, 0.25);
+  }
+
+  html[dir='rtl'] .hp-hero .hp-actions .hp-btn {
+    padding: 0 20px 0 16px;
+  }
+
+  .hp-hero .hp-hero-btn-arrow {
+    display: inline-flex;
+  }
+
+  .hp-hero .hp-actions .hp-text-link {
+    white-space: nowrap;
+    font-size: 0.85rem;
   }
 
   .hp-trust {
