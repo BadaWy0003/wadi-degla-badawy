@@ -28,6 +28,8 @@ import apiClient from '../../util/client';
 import { SITE_URL } from '../../util/news';
 import { colors } from '../../theme';
 import StonePhotos from './StonePhotos';
+import { countryName } from '../website/Inputs';
+import { COUNTRY_CODES } from '../../util/website';
 import {
   CATEGORIES,
   FORMS,
@@ -38,6 +40,7 @@ import {
   EMPTY_DETAILS,
   DEFAULT_COLOURS,
   MAX_FILTER_COLOURS,
+  MAX_FILTER_ORIGINS,
   detailsFromServer,
   stoneSlug,
 } from './stone-fields';
@@ -68,6 +71,10 @@ export default function StoneEditor({ open, stone, onClose, onSaved, allStones }
   const [translated, setTranslated] = useState(0);
   const [stoneId, setStoneId] = useState(stone?.id || null);
   const [loading, setLoading] = useState(false);
+  const countryOptions = useMemo(
+    () => COUNTRY_CODES.map(code => ({ code, name: countryName(code) })).sort((a, b) => a.name.localeCompare(b.name, 'en')),
+    [],
+  );
   // the filter's colour buttons: the client's list (Website → Stone colours), else the defaults
   const [colourList, setColourList] = useState(DEFAULT_COLOURS);
   useEffect(() => {
@@ -100,7 +107,7 @@ export default function StoneEditor({ open, stone, onClose, onSaved, allStones }
     apiClient
       .get(`/api/storage/admin/details/${stone.id}`)
       .then(({ data: res }) => {
-        const d = detailsFromServer(res.data);
+        const d = detailsFromServer(res.data, stone.type);
         setDetails(d);
         setSavedDetails(d);
         setTranslated(OTHER_LANGS.filter(l => res.data?.description?.[l]).length);
@@ -180,7 +187,7 @@ export default function StoneEditor({ open, stone, onClose, onSaved, allStones }
       }
       if (detailsChanged && id) {
         const { data: res } = await apiClient.put(`/api/storage/admin/details/${id}`, details);
-        const d = detailsFromServer(res.data);
+        const d = detailsFromServer(res.data, basics.type);
         setDetails(d);
         setSavedDetails(d);
         setTranslated(OTHER_LANGS.filter(l => res.data?.description?.[l]).length);
@@ -481,6 +488,28 @@ export default function StoneEditor({ open, stone, onClose, onSaved, allStones }
             {!details.filterColours.some(id => colourList.some(x => x.id === id)) && (
               <Typography variant="body2" color="error" sx={{ mb: 3 }}>
                 No colour picked: this stone won't show when a visitor picks a colour.
+              </Typography>
+            )}
+
+            <Typography sx={{ fontWeight: 650 }}>Filter country</Typography>
+            <Typography variant="body2" color="text.secondary" sx={{ mb: 1 }}>
+              Pick 1 or 2: where the stone comes from. "Find your stone" shows it under these countries.
+            </Typography>
+            <Autocomplete
+              multiple
+              size="small"
+              options={countryOptions}
+              value={countryOptions.filter(o => details.filterOrigins.includes(o.code))}
+              onChange={(e, list) => setDetails(d => ({ ...d, filterOrigins: list.map(o => o.code).slice(0, MAX_FILTER_ORIGINS) }))}
+              getOptionLabel={o => o.name}
+              getOptionDisabled={o => details.filterOrigins.length >= MAX_FILTER_ORIGINS && !details.filterOrigins.includes(o.code)}
+              isOptionEqualToValue={(a, b) => a.code === b.code}
+              renderInput={params => <TextField {...params} placeholder={details.filterOrigins.length ? '' : 'Type a country'} />}
+              sx={{ mb: details.filterOrigins.length ? 3 : 0.5, maxWidth: 480 }}
+            />
+            {!details.filterOrigins.length && (
+              <Typography variant="body2" color="error" sx={{ mb: 3 }}>
+                No country picked: this stone won't show when a visitor picks a country.
               </Typography>
             )}
 

@@ -42,6 +42,11 @@ const filterColoursOf = (body, before) => {
   return { filterColours: [...new Set(body.filterColours.map(String))].filter((c) => COLOUR_ID.test(c)).slice(0, 2) };
 };
 
+const filterOriginsOf = (body, before) => {
+  if (!Array.isArray(body.filterOrigins)) return Array.isArray(before.filterOrigins) ? { filterOrigins: before.filterOrigins } : {};
+  return { filterOrigins: [...new Set(body.filterOrigins.map((c) => String(c).toUpperCase()))].filter((c) => /^[A-Z]{2}$/.test(c)).slice(0, 2) };
+};
+
 const clean = (body, before = {}) => {
   // Description: English and Arabic come from the form. The translations stay only while
   // the English text they were made from is unchanged; if English changes, they are
@@ -76,6 +81,8 @@ const clean = (body, before = {}) => {
     // not sent (older panel) = keep the saved ones; never saved = the website guesses them
     // from the colour text
     ...filterColoursOf(body, before),
+    // the filter's origin countries (2-letter codes, 1-2, 2026-12-07), same rules
+    ...filterOriginsOf(body, before),
     tech,
   };
 };
