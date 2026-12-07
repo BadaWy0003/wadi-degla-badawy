@@ -11,7 +11,6 @@ import { getApiClient } from '../../util/api-lazy';
 import { WHATSAPP_URL } from '../Contact/contactData';
 import { PRODUCT_TYPE_KEYS, PRODUCT_CATEGORIES, normalizeProducts } from '../../util/product-types';
 import { CATEGORY_TOPIC } from '../../util/topic-pages';
-import { finishLabel } from '../../util/finishes';
 import { visualizerStones, roomsOf, roomFor, hasRoom, firstStone } from './visualizer-data';
 
 // Visualizer (redesigned 2026-11-13, design A "Studio"): one big room photo with every stone
@@ -855,7 +854,7 @@ export default function Visualizer({ initialStones = [] }) {
           onClose={() => setSampleFor(null)}
           productName={sampleFor.name}
           productFinish={sampleFor.finish}
-          productFinishLabel={finishLabel(t, sampleFor.finish)}
+          photo={sampleFor.swatch}
         />
       )}
     </div>

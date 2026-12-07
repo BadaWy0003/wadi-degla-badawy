@@ -991,9 +991,16 @@
     "productFinish": "Finisaj Produs",
     "yourName": "Numele Dumneavoastră*",
     "yourEmail": "Emailul Dumneavoastră*",
-    "submit": "Trimiteți Solicitarea",
+    "submit": "Cereți mostra",
     "errorGeneric": "Cererea nu a putut fi trimisă. Vă rugăm să încercați din nou.",
-    "errorNetwork": "Eroare de rețea. Vă rugăm să încercați mai târziu."
+    "errorNetwork": "Eroare de rețea. Vă rugăm să încercați mai târziu.",
+    "eyebrow": "Mostră gratuită",
+    "intro": "Vă trimitem o bucată mică de piatră, ca să vedeți culoarea și finisajul reale.",
+    "address": "Adresa de livrare a mostrei",
+    "notes": "Observații",
+    "notesPlaceholder": "Proiect, cantitate, orice ar trebui să știm…",
+    "successTitle": "Cerere primită",
+    "successText": "Vă mulțumim. Echipa noastră vă va contacta pentru a trimite mostra."
   },
   "visualizer": {
     "heroTitle": "Vizualizator de Marmoră și Granit",

@@ -991,9 +991,16 @@
     "productFinish": "Product Finish",
     "yourName": "Your Name*",
     "yourEmail": "Your Email*",
-    "submit": "Submit Request",
+    "submit": "Request the sample",
     "errorGeneric": "Failed to send request. Please try again.",
-    "errorNetwork": "Network error. Please try again later."
+    "errorNetwork": "Network error. Please try again later.",
+    "eyebrow": "Free sample",
+    "intro": "We send a small piece of the stone, so you can see its real colour and finish.",
+    "address": "Delivery address for the sample",
+    "notes": "Notes",
+    "notesPlaceholder": "Project, quantity, anything we should know…",
+    "successTitle": "Request received",
+    "successText": "Thank you. Our team will contact you to arrange your sample."
   },
   "visualizer": {
     "heroTitle": "Marble & Granite Visualizer",

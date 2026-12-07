@@ -991,9 +991,16 @@
     "productFinish": "Finition du Produit",
     "yourName": "Votre Nom*",
     "yourEmail": "Votre E-mail*",
-    "submit": "Soumettre la Demande",
+    "submit": "Demander l’échantillon",
     "errorGeneric": "Échec de l'envoi de la demande. Veuillez réessayer.",
-    "errorNetwork": "Erreur réseau. Veuillez réessayer plus tard."
+    "errorNetwork": "Erreur réseau. Veuillez réessayer plus tard.",
+    "eyebrow": "Échantillon gratuit",
+    "intro": "Nous vous envoyons un petit morceau de la pierre pour voir sa vraie couleur et sa finition.",
+    "address": "Adresse de livraison de l’échantillon",
+    "notes": "Remarques",
+    "notesPlaceholder": "Projet, quantité, tout ce que nous devons savoir…",
+    "successTitle": "Demande reçue",
+    "successText": "Merci. Notre équipe vous contactera pour organiser l’envoi de votre échantillon."
   },
   "visualizer": {
     "heroTitle": "Visualiseur de Marbre et Granit",

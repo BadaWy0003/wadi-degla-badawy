@@ -130,8 +130,8 @@ const fromForm = (body, { name, email, message, extraFields, subject }) => {
     port: pick('port'),
     product: items.length ? items.map((i) => i.name).join(', ').slice(0, 200) : pick('product'),
     finish: pick('finish', 80),
-    // the sample form has no message of its own (it only repeats the stone and finish)
-    message: kind === 'sample' ? '' : htmlToText(message).slice(0, 5000),
+    // a sample request's message is only the visitor's own notes (the rest repeats the fields)
+    message: kind === 'sample' ? clean(body.notes, 1000) : htmlToText(message).slice(0, 5000),
     page: clean(body.page, 300),
     lang: clean(body.lang, 5),
     source: readSource(body.source),

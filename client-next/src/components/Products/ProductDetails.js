@@ -511,7 +511,10 @@ export default function ProductDetails({ initialProduct = null, seo = null }) {
         onClose={() => setIsFormOpen(false)}
         productName={product.name}
         productFinish={selectedFinish?.finish}
-        productFinishLabel={finishLabel(t, selectedFinish?.finish)}
+        finishes={(product.finishes || [])
+          .map((f) => f.finish)
+          .filter((f) => f && !ROOM_FINISHES.includes(f))}
+        photo={smallestStonePhoto(selectedFinish)}
       />
     </div>
   );

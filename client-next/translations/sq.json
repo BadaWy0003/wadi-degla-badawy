@@ -991,9 +991,16 @@
     "productFinish": "Përfundimi i Produktit",
     "yourName": "Emri Juaj*",
     "yourEmail": "Email-i Juaj*",
-    "submit": "Dërgo Kërkesën",
+    "submit": "Kërko mostrën",
     "errorGeneric": "Kërkesa nuk u dërgua. Ju lutemi provoni përsëri.",
-    "errorNetwork": "Gabim rrjeti. Ju lutemi provoni më vonë."
+    "errorNetwork": "Gabim rrjeti. Ju lutemi provoni më vonë.",
+    "eyebrow": "Mostër falas",
+    "intro": "Ju dërgojmë një copë të vogël guri, që të shihni ngjyrën dhe përfundimin e vërtetë.",
+    "address": "Adresa e dërgimit të mostrës",
+    "notes": "Shënime",
+    "notesPlaceholder": "Projekti, sasia, çdo gjë që duhet të dimë…",
+    "successTitle": "Kërkesa u mor",
+    "successText": "Faleminderit. Ekipi ynë do t’ju kontaktojë për të dërguar mostrën."
   },
   "visualizer": {
     "heroTitle": "Vizualizatori i Marmorit dhe Granitit",

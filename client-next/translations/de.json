@@ -991,9 +991,16 @@
     "productFinish": "Produkt-Finish",
     "yourName": "Ihr Name*",
     "yourEmail": "Ihre E-Mail*",
-    "submit": "Anfrage Senden",
+    "submit": "Muster anfordern",
     "errorGeneric": "Die Anfrage konnte nicht gesendet werden. Bitte versuchen Sie es erneut.",
-    "errorNetwork": "Netzwerkfehler. Bitte versuchen Sie es später erneut."
+    "errorNetwork": "Netzwerkfehler. Bitte versuchen Sie es später erneut.",
+    "eyebrow": "Kostenloses Muster",
+    "intro": "Wir senden Ihnen ein kleines Stück des Steins, damit Sie Farbe und Oberfläche wirklich sehen.",
+    "address": "Lieferadresse für das Muster",
+    "notes": "Hinweise",
+    "notesPlaceholder": "Projekt, Menge, alles, was wir wissen sollten…",
+    "successTitle": "Anfrage erhalten",
+    "successText": "Vielen Dank. Unser Team meldet sich, um den Versand Ihres Musters zu organisieren."
   },
   "visualizer": {
     "heroTitle": "Marmor- und Granit-Visualisierer",
