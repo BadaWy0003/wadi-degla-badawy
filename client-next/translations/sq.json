@@ -889,9 +889,11 @@
     "colour_grey": "Gri",
     "colour_black": "E zezë & e errët",
     "colour_brown": "Kafe",
-    "colour_red": "E kuqe & rozë",
+    "colour_red": "E kuqe",
+    "colour_pink": "Rozë",
     "colour_gold": "Ari & e verdhë",
     "colour_green": "Jeshile",
+    "colour_blue": "Blu",
     "catalogue": "Shkarko katalogun e gurëve (PDF, anglisht)",
     "profile": "Shkarko profilin e kompanisë (PDF, anglisht)"
   },

@@ -19,7 +19,7 @@ const GROUPS = [
   { title: 'Main pages', ids: ['home', 'about', 'contactPage'] },
   {
     title: 'Stones & products',
-    ids: ['productsList', 'stonePage', 'visualizerPage', 'inspiration', 'gallery', 'stoneCreations', 'cobbles', 'kerbstone', 'patterns'],
+    ids: ['productsList', 'stoneColours', 'stonePage', 'visualizerPage', 'inspiration', 'gallery', 'stoneCreations', 'cobbles', 'kerbstone', 'patterns'],
   },
   { title: 'Stone guides', prefix: 'topic' },
   { title: 'Company pages', ids: ['history', 'quarries', 'machinery', 'packing', 'exports', 'certificates', 'fairs', 'partners'] },

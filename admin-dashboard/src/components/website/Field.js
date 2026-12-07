@@ -43,6 +43,22 @@ export function renderInput(f, value, onChange, showErrors, taken) {
       return <SelectInput value={value} onChange={onChange} field={f} />;
     case 'country':
       return <CountryInput value={value} onChange={onChange} />;
+    case 'color':
+      return (
+        <Box sx={{ display: 'flex', alignItems: 'center', gap: 1.5 }}>
+          <Box
+            component="input"
+            type="color"
+            aria-label={f.label}
+            value={/^#[0-9a-f]{6}$/i.test(value || '') ? value : '#999999'}
+            onChange={e => onChange(e.target.value)}
+            sx={{ width: 52, height: 40, p: 0.25, border: 1, borderColor: 'divider', borderRadius: 1, bgcolor: 'background.paper', cursor: 'pointer' }}
+          />
+          <Typography variant="body2" color="text.secondary" sx={{ fontFamily: 'monospace' }}>
+            {value || 'Pick a colour'}
+          </Typography>
+        </Box>
+      );
     case 'projects':
       return <ProjectsInput value={value} onChange={onChange} />;
     case 'products':
@@ -104,7 +120,7 @@ export default function Field({ field: f, value, onChange, defaults, showErrors,
         />
       </Box>
     );
-  } else if (['image', 'images', 'i18n', 'select', 'country', 'projects', 'products', 'list'].includes(f.type)) {
+  } else if (['image', 'images', 'i18n', 'select', 'country', 'color', 'projects', 'products', 'list'].includes(f.type)) {
     input = renderInput(f, value, onChange, showErrors, taken);
   } else if (f.type === 'days') {
     input = (

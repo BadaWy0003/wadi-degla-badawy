@@ -889,9 +889,11 @@
     "colour_grey": "灰色",
     "colour_black": "黑色和深色",
     "colour_brown": "棕色",
-    "colour_red": "红色和粉色",
+    "colour_red": "红色",
+    "colour_pink": "粉色",
     "colour_gold": "金色和黄色",
     "colour_green": "绿色",
+    "colour_blue": "蓝色",
     "catalogue": "下载石材目录（PDF，英文）",
     "profile": "下载公司简介（PDF，英文）"
   },

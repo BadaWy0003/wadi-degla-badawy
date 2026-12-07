@@ -106,6 +106,9 @@ const CHECKS = [
   ['GET', '/api/content/admin/blocks', 'ADMIN', 200],
   ['GET', '/api/content/admin/blocks/stonePage', 'ADMIN', 200],
   ['GET', '/api/content/admin/blocks/nope!', 'ADMIN', 400],
+  // the stone filter's colour list (2026-12-07): a colour needs a name and a #rrggbb dot
+  ['PUT', '/api/content/admin/blocks/stoneColours', 'ADMIN', 400, { texts: {}, data: { colours: [{ id: 'purple', name: 'Purple', swatch: 'purple' }] } }],
+  ['PUT', '/api/content/admin/blocks/stoneColours', 'ADMIN', 200, { texts: {}, data: { colours: [{ id: 'purple', name: 'Purple', nameAr: 'بنفسجي', swatch: '#7b4f9e' }] } }],
   // PDF upload for the company profile / catalogue (2026-11-25): admins only; no file -> 400
   ['POST', '/api/content/admin/files', 'MODERATOR', 403],
   ['POST', '/api/content/admin/files', 'ADMIN', 400],

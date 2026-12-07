@@ -889,9 +889,11 @@
     "colour_grey": "Grau",
     "colour_black": "Schwarz & dunkel",
     "colour_brown": "Braun",
-    "colour_red": "Rot & Rosa",
+    "colour_red": "Rot",
+    "colour_pink": "Rosa",
     "colour_gold": "Gold & Gelb",
     "colour_green": "Grün",
+    "colour_blue": "Blau",
     "catalogue": "Steinkatalog herunterladen (PDF, Englisch)",
     "profile": "Unternehmensprofil herunterladen (PDF, Englisch)"
   },

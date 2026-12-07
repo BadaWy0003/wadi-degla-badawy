@@ -28,7 +28,7 @@ const STATIC_PAGES = [
   },
   {
     path: '/products',
-    blocks: ['productsList'],
+    blocks: ['productsList', 'stoneColours'],
     priority: 0.9,
     changeFrequency: 'weekly',
     sections: ['products'],

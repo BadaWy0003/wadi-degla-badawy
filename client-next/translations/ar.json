@@ -889,9 +889,11 @@
     "colour_grey": "رمادي",
     "colour_black": "أسود وداكن",
     "colour_brown": "بني",
-    "colour_red": "أحمر ووردي",
+    "colour_red": "أحمر",
+    "colour_pink": "وردي",
     "colour_gold": "ذهبي وأصفر",
     "colour_green": "أخضر",
+    "colour_blue": "أزرق",
     "catalogue": "تحميل كتالوج الأحجار (PDF)",
     "profile": "تحميل ملف الشركة (PDF)"
   },

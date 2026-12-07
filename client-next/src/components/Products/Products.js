@@ -14,7 +14,7 @@ import { finishLabel } from '../../util/finishes';
 import { WHATSAPP_URL } from '../Contact/contactData';
 import { COMPANY, EXPORT_COUNTRIES_LABEL } from '../../util/company';
 import { stoneImgProps } from '../../util/responsive-img';
-import { COLOURS, USES } from '../../util/stone-facets';
+import { USES } from '../../util/stone-facets';
 import { coverStyle } from '../../util/page-covers';
 import CoverPreload from '../PhotoCover/CoverPreload';
 import '../PhotoCover/PhotoCover.css';
@@ -73,7 +73,8 @@ const finishCount = (item) =>
 // in the static HTML for Google. The list is refreshed from the API in the browser, so
 // admin-panel changes show up without a redeploy.
 // regions: the origin countries named and ordered at build time ([{code, name}], Egypt first).
-export default function Products({ initialProducts = [], regions = [] }) {
+// colours: the colour buttons, named at build time ([{id, label, swatch}]).
+export default function Products({ initialProducts = [], regions = [], colours = [] }) {
   const { t, i18n } = useTranslation();
   const [query, setQuery] = useState('');
   const [filters, setFilters] = useState({});
@@ -144,9 +145,9 @@ export default function Products({ initialProducts = [], regions = [] }) {
           a.label.localeCompare(b.label, 'en'),
       );
     return {
-      colour: COLOURS.map((c) => ({
+      colour: colours.map((c) => ({
         value: c.id,
-        label: t(`products.colour_${c.id}`),
+        label: c.label,
         swatch: c.swatch,
         count: count('colour', c.id),
       })),
@@ -157,7 +158,7 @@ export default function Products({ initialProducts = [], regions = [] }) {
       })),
       origin: origins,
     };
-  }, [data, filters, t, i18n.language, regions]);
+  }, [data, filters, t, i18n.language, regions, colours]);
 
   const groups = useMemo(() => {
     const q = query.trim().toLowerCase();

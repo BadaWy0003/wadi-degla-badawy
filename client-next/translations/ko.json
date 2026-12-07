@@ -889,9 +889,11 @@
     "colour_grey": "그레이",
     "colour_black": "블랙 & 다크",
     "colour_brown": "브라운",
-    "colour_red": "레드 & 핑크",
+    "colour_red": "레드",
+    "colour_pink": "핑크",
     "colour_gold": "골드 & 옐로",
     "colour_green": "그린",
+    "colour_blue": "블루",
     "catalogue": "석재 카탈로그 다운로드 (PDF, 영어)",
     "profile": "회사 소개서 다운로드 (PDF, 영어)"
   },
