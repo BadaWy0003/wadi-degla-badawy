@@ -1000,7 +1000,9 @@
     "notes": "Hinweise",
     "notesPlaceholder": "Projekt, Menge, alles, was wir wissen sollten…",
     "successTitle": "Anfrage erhalten",
-    "successText": "Vielen Dank. Unser Team meldet sich, um den Versand Ihres Musters zu organisieren."
+    "successText": "Vielen Dank. Unser Team meldet sich, um den Versand Ihres Musters zu organisieren.",
+    "pieces": "Stück",
+    "piecesMax": "max. 5"
   },
   "visualizer": {
     "heroTitle": "Marmor- und Granit-Visualisierer",

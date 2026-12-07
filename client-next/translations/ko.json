@@ -1000,7 +1000,9 @@
     "notes": "메모",
     "notesPlaceholder": "프로젝트, 수량 등 알려 주실 내용…",
     "successTitle": "요청이 접수되었습니다",
-    "successText": "감사합니다. 샘플 발송을 위해 담당자가 연락드리겠습니다."
+    "successText": "감사합니다. 샘플 발송을 위해 담당자가 연락드리겠습니다.",
+    "pieces": "개",
+    "piecesMax": "최대 5개"
   },
   "visualizer": {
     "heroTitle": "대리석 및 화강암 시각화 도구",

@@ -1000,7 +1000,9 @@
     "notes": "Notas",
     "notesPlaceholder": "Proyecto, cantidad, cualquier cosa que debamos saber…",
     "successTitle": "Solicitud recibida",
-    "successText": "Gracias. Nuestro equipo se pondrá en contacto para organizar el envío de su muestra."
+    "successText": "Gracias. Nuestro equipo se pondrá en contacto para organizar el envío de su muestra.",
+    "pieces": "piezas",
+    "piecesMax": "máx. 5"
   },
   "visualizer": {
     "heroTitle": "Visualizador de Mármol y Granito",

@@ -57,7 +57,7 @@ const readLabelled = (html) => {
 };
 
 // Quantity units and shipping terms the quote list offers (2026-11-25); anything else is dropped.
-const UNITS = ['m²', 'sq ft', 'containers'];
+const UNITS = ['m²', 'sq ft', 'containers', 'pieces'];
 const INCOTERMS = ['FOB', 'CFR', 'CIF', 'EXW'];
 
 // A quote request's stones (the website's quote list): [{ name, finish, size, thickness, quantity,
@@ -115,7 +115,22 @@ const fromForm = (body, { name, email, message, extraFields, subject }) => {
   const pick = (k, max = 200) => clean(body[k], max) || parsed[k] || '';
   let kind = clean(body.kind, 20);
   if (!KINDS.includes(kind)) kind = /sample/i.test(subject) ? 'sample' : 'contact';
-  const items = kind === 'quote' ? readItems(body.items) : [];
+  let items = kind === 'quote' ? readItems(body.items) : [];
+  // a sample request's size, thickness and pieces (website form, 2026-12-07): kept as one stone
+  // line, so the admin panel shows them in its stones table (like a chat sample request)
+  if (kind === 'sample' && (body.size || body.thickness || body.quantity)) {
+    const qty = Math.min(5, Math.max(1, parseInt(body.quantity, 10) || 1));
+    items = readItems([
+      {
+        name: body.product,
+        finish: body.finish,
+        size: body.size,
+        thickness: body.thickness,
+        quantity: String(qty),
+        unit: 'pieces',
+      },
+    ]);
+  }
   if (kind === 'quote' && !items.length) kind = 'contact'; // nothing chosen: a plain message
   return {
     kind,

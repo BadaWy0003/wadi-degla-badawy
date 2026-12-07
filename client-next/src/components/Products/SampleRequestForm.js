@@ -6,6 +6,7 @@ import { trackEvent } from '../../util/analytics';
 import { useTranslation } from 'react-i18next';
 import { sourceForForm } from '../../util/visit-source';
 import { finishLabel } from '../../util/finishes';
+import { thicknessText } from '../../util/quote-list';
 import LangLink from '../LangLink';
 
 // The "Request a free sample" window (stone page and Visualizer). Redesigned 2026-12-07 (owner):
@@ -13,7 +14,12 @@ import LangLink from '../LangLink';
 // WhatsApp, company, country, delivery address and notes. The finish goes to the company in
 // English (finish names in the admin panel are English); the form shows it translated.
 // finishes: the stone's finish names (English); productFinish: the one shown on the page.
+// Since 2026-12-07 (owner) also the sample's size (the stone's own sizes in cm, "Slabs", or
+// "Other size" to type one, like the quote list), thickness (typed in cm) and quantity in pieces
+// (1-5: the samples are free); all three optional.
 const OTHER = '__other';
+const SLABS = 'Slabs';
+const MAX_PIECES = 5;
 const EMAIL_RE = /^[^\s@<>"]+@[^\s@<>"]+\.[a-z]{2,}$/i;
 const esc = (s) =>
   String(s || '').replace(
@@ -38,12 +44,20 @@ export default function SampleRequestForm({
   productFinish,
   finishes = [],
   photo,
+  sizes = [],
+  slabs = false,
 }) {
   const { globalState, loading } = useGlobalState();
   const { t } = useTranslation();
   const choices = finishes.length ? finishes : productFinish ? [productFinish] : [];
   const [finish, setFinish] = useState(productFinish || choices[0] || '');
   const [other, setOther] = useState(!choices.length);
+  const sizeChoices = (sizes || []).map((x) => `${x} cm`);
+  const hasSizes = sizeChoices.length > 0 || !!slabs;
+  const [size, setSize] = useState('');
+  const [sizeOther, setSizeOther] = useState(false);
+  const [thickness, setThickness] = useState('');
+  const [pieces, setPieces] = useState('1');
   const [form, setForm] = useState(EMPTY);
   const [errors, setErrors] = useState({});
   const [state, setState] = useState('idle'); // idle | sending | sent | error
@@ -54,6 +68,10 @@ export default function SampleRequestForm({
     if (!isOpen) return;
     setFinish(productFinish || choices[0] || '');
     setOther(!choices.length);
+    setSize('');
+    setSizeOther(false);
+    setThickness('');
+    setPieces('1');
     setState('idle');
     setErrors({});
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -98,6 +116,9 @@ export default function SampleRequestForm({
     setErrors(next);
     if (Object.keys(next).length) return;
     const chosen = (finish || '').trim();
+    const sizeSent = size.trim();
+    const thickSent = thicknessText(thickness);
+    const qty = Math.min(MAX_PIECES, Math.max(1, parseInt(pieces, 10) || 1));
     setState('sending');
     const line = (label, value) =>
       value ? `<li><strong>${label}:</strong> ${esc(value)}</li>` : '';
@@ -113,6 +134,9 @@ export default function SampleRequestForm({
         <ul>
           <li>Product: <strong>${esc(productName)}</strong></li>
           <li>Finish: <strong>${esc(chosen || '-')}</strong></li>
+          ${sizeSent ? `<li>Size: <strong>${esc(sizeSent)}</strong></li>` : ''}
+          ${thickSent ? `<li>Thickness: <strong>${esc(thickSent)}</strong></li>` : ''}
+          <li>Quantity: <strong>${qty} piece${qty === 1 ? '' : 's'}</strong></li>
         </ul>
         <ul>
           ${line('WhatsApp', form.whatsapp.trim())}
@@ -127,6 +151,9 @@ export default function SampleRequestForm({
         kind: 'sample',
         product: productName,
         finish: chosen,
+        size: sizeSent,
+        thickness: thickSent,
+        quantity: String(qty),
         whatsapp: form.whatsapp.trim(),
         company: form.company.trim(),
         country: form.country.trim(),
@@ -286,6 +313,92 @@ export default function SampleRequestForm({
                       onChange={(e) => setFinish(e.target.value)}
                     />
                   )}
+                </div>
+              </div>
+              <div className="srf-sample">
+                <div className="srf-field srf-size">
+                  <label htmlFor="srf-size">
+                    {t('quote.size')}
+                    <span className="srf-opt"> · {t('contactForm.optional')}</span>
+                  </label>
+                  <div className="srf-finish">
+                    {hasSizes && (
+                      <select
+                        id={sizeOther ? undefined : 'srf-size'}
+                        aria-label={sizeOther ? t('quote.size') : undefined}
+                        value={sizeOther ? OTHER : size}
+                        onChange={(e) => {
+                          const v = e.target.value;
+                          setSizeOther(v === OTHER);
+                          setSize(v === OTHER ? '' : v);
+                        }}
+                      >
+                        <option value="">{t('quote.sizeChoose')}</option>
+                        {sizeChoices.map((c) => (
+                          <option key={c} value={c}>
+                            {/* kept left to right on the Arabic page */}
+                            {`\u2066${c}\u2069`}
+                          </option>
+                        ))}
+                        {slabs && <option value={SLABS}>{t('productDetails.form_slabs')}</option>}
+                        <option value={OTHER}>{t('quote.sizeOther')}</option>
+                      </select>
+                    )}
+                    {(!hasSizes || sizeOther) && (
+                      <input
+                        id="srf-size"
+                        type="text"
+                        value={size}
+                        maxLength={60}
+                        dir="auto"
+                        placeholder={t('quote.sizePlaceholder')}
+                        onChange={(e) => setSize(e.target.value)}
+                      />
+                    )}
+                  </div>
+                </div>
+                <div className="srf-field">
+                  <label htmlFor="srf-thickness">
+                    {t('quote.thickness')}
+                    <span className="srf-opt"> · {t('contactForm.optional')}</span>
+                  </label>
+                  <div className="srf-unit" dir="ltr">
+                    <input
+                      id="srf-thickness"
+                      type="text"
+                      inputMode="decimal"
+                      dir="ltr"
+                      value={thickness}
+                      maxLength={10}
+                      placeholder={t('quote.thicknessPlaceholder')}
+                      onChange={(e) => setThickness(e.target.value)}
+                    />
+                    <span aria-hidden="true">cm</span>
+                  </div>
+                </div>
+                <div className="srf-field">
+                  <label htmlFor="srf-pieces">
+                    {t('quote.quantity')}
+                    <span className="srf-opt"> · {t('sampleRequestForm.piecesMax')}</span>
+                  </label>
+                  <div className="srf-unit" dir="ltr">
+                    <input
+                      id="srf-pieces"
+                      type="text"
+                      inputMode="numeric"
+                      dir="ltr"
+                      value={pieces}
+                      maxLength={1}
+                      onChange={(e) => {
+                        const d = e.target.value.replace(/\D/g, '').slice(-1);
+                        setPieces(d === '' ? '' : String(Math.min(MAX_PIECES, Math.max(1, +d))));
+                      }}
+                      onBlur={() => {
+                        if (!pieces) setPieces('1');
+                      }}
+                    />
+                    <span aria-hidden="true">{t('sampleRequestForm.pieces')}</span>
+                  </div>
                 </div>
               </div>
               {field('name', t('contactForm.fullName'), {

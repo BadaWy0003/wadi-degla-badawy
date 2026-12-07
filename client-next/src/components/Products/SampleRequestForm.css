@@ -282,7 +282,41 @@ html[dir='rtl'] .srf select {
 }
 
 /* Phones: a full-screen sheet, one column */
+/* the sample's size, thickness and quantity (2026-12-07): one row under the finish */
+.srf-sample {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr) minmax(0, 1fr);
+  gap: 14px;
+}
+
+.srf-unit {
+  position: relative;
+}
+
+.srf .srf-unit input {
+  padding-inline-end: 64px;
+}
+
+.srf-unit span {
+  position: absolute;
+  inset-inline-end: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #cdb48b;
+  font-size: 14px;
+  pointer-events: none;
+}
+
 @media (max-width: 600px) {
+  .srf-sample {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+
+  .srf-sample .srf-size {
+    grid-column: 1 / -1;
+  }
+
   .srf {
     padding: 0;
     align-items: stretch;

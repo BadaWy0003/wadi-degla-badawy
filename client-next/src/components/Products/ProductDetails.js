@@ -554,6 +554,8 @@ export default function ProductDetails({ initialProduct = null, seo = null }) {
           .map((f) => f.finish)
           .filter((f) => f && !ROOM_FINISHES.includes(f))}
         photo={smallestStonePhoto(selectedFinish)}
+        sizes={seo?.details?.sizeChoices}
+        slabs={seo?.details?.slabs}
       />
     </div>
   );

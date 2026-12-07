@@ -1000,7 +1000,9 @@
     "notes": "Notes",
     "notesPlaceholder": "Project, quantity, anything we should know…",
     "successTitle": "Request received",
-    "successText": "Thank you. Our team will contact you to arrange your sample."
+    "successText": "Thank you. Our team will contact you to arrange your sample.",
+    "pieces": "pieces",
+    "piecesMax": "max 5"
   },
   "visualizer": {
     "heroTitle": "Marble & Granite Visualizer",
