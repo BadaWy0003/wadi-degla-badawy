@@ -1000,7 +1000,9 @@
     "notes": "Note",
     "notesPlaceholder": "Progetto, quantità, tutto ciò che dovremmo sapere…",
     "successTitle": "Richiesta ricevuta",
-    "successText": "Grazie. Il nostro team la contatterà per organizzare l’invio del campione."
+    "successText": "Grazie. Il nostro team la contatterà per organizzare l’invio del campione.",
+    "pieces": "pezzi",
+    "piecesMax": "max 5"
   },
   "visualizer": {
     "heroTitle": "Visualizzatore di Marmo e Granito",

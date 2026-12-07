@@ -1000,7 +1000,9 @@
     "notes": "備考",
     "notesPlaceholder": "プロジェクト、数量など、お知らせいただきたいこと…",
     "successTitle": "リクエストを受け付けました",
-    "successText": "ありがとうございます。サンプル発送の手配のため担当者よりご連絡します。"
+    "successText": "ありがとうございます。サンプル発送の手配のため担当者よりご連絡します。",
+    "pieces": "個",
+    "piecesMax": "最大5個"
   },
   "visualizer": {
     "heroTitle": "大理石と花崗岩ビジュアライザー",

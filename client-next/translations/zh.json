@@ -1000,7 +1000,9 @@
     "notes": "备注",
     "notesPlaceholder": "项目、数量或其他需要我们知道的信息…",
     "successTitle": "已收到您的请求",
-    "successText": "谢谢。我们的团队会联系您安排寄送样品。"
+    "successText": "谢谢。我们的团队会联系您安排寄送样品。",
+    "pieces": "件",
+    "piecesMax": "最多5件"
   },
   "visualizer": {
     "heroTitle": "大理石与花岗岩可视化工具",

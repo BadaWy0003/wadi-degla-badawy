@@ -1000,7 +1000,9 @@
     "notes": "Shënime",
     "notesPlaceholder": "Projekti, sasia, çdo gjë që duhet të dimë…",
     "successTitle": "Kërkesa u mor",
-    "successText": "Faleminderit. Ekipi ynë do t’ju kontaktojë për të dërguar mostrën."
+    "successText": "Faleminderit. Ekipi ynë do t’ju kontaktojë për të dërguar mostrën.",
+    "pieces": "copë",
+    "piecesMax": "deri në 5"
   },
   "visualizer": {
     "heroTitle": "Vizualizatori i Marmorit dhe Granitit",

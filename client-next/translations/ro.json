@@ -1000,7 +1000,9 @@
     "notes": "Observații",
     "notesPlaceholder": "Proiect, cantitate, orice ar trebui să știm…",
     "successTitle": "Cerere primită",
-    "successText": "Vă mulțumim. Echipa noastră vă va contacta pentru a trimite mostra."
+    "successText": "Vă mulțumim. Echipa noastră vă va contacta pentru a trimite mostra.",
+    "pieces": "bucăți",
+    "piecesMax": "max. 5"
   },
   "visualizer": {
     "heroTitle": "Vizualizator de Marmoră și Granit",

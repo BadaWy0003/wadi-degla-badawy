@@ -1000,7 +1000,9 @@
     "notes": "Remarques",
     "notesPlaceholder": "Projet, quantité, tout ce que nous devons savoir…",
     "successTitle": "Demande reçue",
-    "successText": "Merci. Notre équipe vous contactera pour organiser l’envoi de votre échantillon."
+    "successText": "Merci. Notre équipe vous contactera pour organiser l’envoi de votre échantillon.",
+    "pieces": "pièces",
+    "piecesMax": "max. 5"
   },
   "visualizer": {
     "heroTitle": "Visualiseur de Marbre et Granit",
