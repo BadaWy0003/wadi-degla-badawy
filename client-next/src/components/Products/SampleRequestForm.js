@@ -242,6 +242,8 @@ export default function SampleRequestForm({
           ×
         </button>
 
+        {/* photo strip of stone samples (2026-12-07, owner) */}
+        <div className="srf-banner" aria-hidden="true" />
         <div className="srf-head">
           {photo && <img src={photo} alt="" width="64" height="64" className="srf-photo" />}
           <div>

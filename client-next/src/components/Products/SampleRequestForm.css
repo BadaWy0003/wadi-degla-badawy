@@ -55,10 +55,29 @@
   cursor: pointer;
 }
 
+.srf-close {
+  z-index: 2;
+  background: rgba(21, 19, 15, 0.72);
+}
+
 .srf-close:hover,
 .srf-close:focus-visible {
   border-color: #ad9571;
   color: #f3eee6;
+}
+
+.srf-banner {
+  height: 150px;
+  margin: -28px -28px 0;
+  /* fades into the card at the bottom, so the title stays easy to read */
+  background:
+    linear-gradient(to bottom, rgba(21, 19, 15, 0.05) 20%, rgba(21, 19, 15, 0.75) 70%, #15130f),
+    url('/Assets/Media/Hero/sample-window.webp') center 45% / cover no-repeat;
+}
+
+.srf-banner + .srf-head {
+  position: relative;
+  margin-top: -34px;
 }
 
 .srf-head {
@@ -309,6 +328,11 @@ html[dir='rtl'] .srf select {
 }
 
 @media (max-width: 600px) {
+  .srf-banner {
+    height: 120px;
+    margin: calc(-20px - env(safe-area-inset-top)) -18px 0;
+  }
+
   .srf-sample {
     grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   }
