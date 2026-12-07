@@ -88,7 +88,7 @@
   }
 
   /* stone pages: above the fixed "Get a price / Free sample" bar */
-  body:has(.spd-sticky) .wc-launch-wrap {
+  body:has(.spd-sticky.is-on) .wc-launch-wrap {
     bottom: calc(84px + env(safe-area-inset-bottom));
   }
 
@@ -97,7 +97,7 @@
     bottom: calc(112px + env(safe-area-inset-bottom));
   }
 
-  body:has(.spd-sticky):has(.ck) .wc-launch-wrap {
+  body:has(.spd-sticky.is-on):has(.ck) .wc-launch-wrap {
     bottom: calc(181px + env(safe-area-inset-bottom));
   }
 }
