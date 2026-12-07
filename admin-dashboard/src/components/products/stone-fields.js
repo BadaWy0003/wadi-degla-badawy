@@ -83,6 +83,35 @@ export const guessColours = text => {
   return main.length ? main : find(all);
 };
 
+// The filter's origin countries, guessed from the origin text like the website does
+// (client-next/src/util/stone-facets.js COUNTRIES); Egyptian categories count as Egypt.
+export const MAX_FILTER_ORIGINS = 2;
+const ORIGIN_WORDS = {
+  egypt: 'EG',
+  italy: 'IT',
+  spain: 'ES',
+  turkey: 'TR',
+  iran: 'IR',
+  china: 'CN',
+  india: 'IN',
+  greece: 'GR',
+  norway: 'NO',
+  finland: 'FI',
+  brazil: 'BR',
+  portugal: 'PT',
+  oman: 'OM',
+  pakistan: 'PK',
+  vietnam: 'VN',
+};
+export const guessOrigins = (text, type) => {
+  const t = String(text || '').toLowerCase();
+  const found = Object.keys(ORIGIN_WORDS)
+    .filter(w => new RegExp(`\\b${w}\\b`).test(t))
+    .map(w => ORIGIN_WORDS[w]);
+  if (!found.length && /^Egyptian/.test(String(type || '').trim())) found.push('EG');
+  return found;
+};
+
 export const EMPTY_DETAILS = {
   description: { en: '', ar: '' },
   otherNames: [],
@@ -92,12 +121,13 @@ export const EMPTY_DETAILS = {
   thicknesses: '',
   sizes: '',
   filterColours: [],
+  filterOrigins: [],
   uses: [],
   traffic: '',
   tech: Object.fromEntries(TECH.map(([k]) => [k, ''])),
 };
 
-export const detailsFromServer = d => ({
+export const detailsFromServer = (d, type) => ({
   description: { en: d?.description?.en || '', ar: d?.description?.ar || '' },
   otherNames: d?.otherNames || [],
   origin: { en: d?.origin?.en || '', ar: d?.origin?.ar || '' },
@@ -109,6 +139,7 @@ export const detailsFromServer = d => ({
   traffic: d?.traffic || '',
   // never picked: start from what the website's filter shows now (its guess from the colour text)
   filterColours: Array.isArray(d?.filterColours) ? d.filterColours : guessColours(d?.colour?.en),
+  filterOrigins: Array.isArray(d?.filterOrigins) ? d.filterOrigins : guessOrigins(d?.origin?.en, type),
   tech: Object.fromEntries(TECH.map(([k]) => [k, d?.tech?.[k] ?? ''])),
 });
 

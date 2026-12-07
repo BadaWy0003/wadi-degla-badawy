@@ -83,6 +83,9 @@ export function stoneFacets(details, category) {
       ? details.filterColours
       : stoneColours(details?.colour?.en),
     uses: USES.filter((u) => details?.uses?.includes(u)),
-    origins: stoneOrigins(details?.origin?.en, category),
+    // picked in the admin panel (filterOrigins, 2026-12-07), else guessed from the origin text
+    origins: Array.isArray(details?.filterOrigins)
+      ? details.filterOrigins
+      : stoneOrigins(details?.origin?.en, category),
   };
 }

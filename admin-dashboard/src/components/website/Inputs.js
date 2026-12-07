@@ -29,7 +29,7 @@ import { COUNTRY_CODES, checkAny, newItemId, uploadWebsitePhotos } from '../../u
 
 // Inputs for the field types used in lists and photos (Field.js handles the simple ones).
 
-const countryName = (() => {
+export const countryName = (() => {
   let names = null;
   try {
     names = new Intl.DisplayNames(['en'], { type: 'region' });
