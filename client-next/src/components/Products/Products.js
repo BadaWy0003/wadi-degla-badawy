@@ -1,5 +1,6 @@
 'use client';
 import React, { useState, useEffect, useMemo } from 'react';
+import { CheckIcon, ShareIcon } from '../icons';
 import './ProductsList.css';
 import { useTranslation } from 'react-i18next';
 import { FaWhatsapp, FaFilePdf } from 'react-icons/fa';
@@ -74,6 +75,43 @@ const finishCount = (item) =>
 // admin-panel changes show up without a redeploy.
 // regions: the origin countries named and ordered at build time ([{code, name}], Egypt first).
 // colours: the colour buttons, named at build time ([{id, label, swatch}]).
+// Share one stone (2026-12-07, owner): a small round button on the card's photo that copies the
+// stone page's link (on phones: the share sheet). It sits next to the card's link, not inside it.
+function CardShare({ name, t }) {
+  const [copied, setCopied] = useState(false);
+  const share = async (e) => {
+    const url = e.currentTarget.parentElement.querySelector('a')?.href;
+    if (!url) return;
+    try {
+      if (navigator.share && window.matchMedia('(pointer: coarse)').matches) {
+        await navigator.share({ title: name, url });
+        return;
+      }
+      await navigator.clipboard.writeText(url);
+      setCopied(true);
+      setTimeout(() => setCopied(false), 2000);
+    } catch (err) {
+      // the visitor closed the share sheet, or the browser refused the clipboard
+    }
+  };
+  return (
+    <button
+      type="button"
+      className={`pl-share${copied ? ' is-copied' : ''}`}
+      onClick={share}
+      aria-label={`${t('visualizer.share')}: ${name}`}
+      title={copied ? t('visualizer.linkCopied') : t('visualizer.share')}
+    >
+      {copied ? <CheckIcon /> : <ShareIcon />}
+      {copied && (
+        <span className="pl-share-tip" role="status">
+          {t('visualizer.linkCopied')}
+        </span>
+      )}
+    </button>
+  );
+}
+
 export default function Products({ initialProducts = [], regions = [], colours = [] }) {
   const { t, i18n } = useTranslation();
   const [query, setQuery] = useState('');
@@ -368,25 +406,24 @@ export default function Products({ initialProducts = [], regions = [], colours =
                   const photo = cardPhoto(item);
                   const count = finishCount(item);
                   return (
-                    <LangLink
-                      key={item.id}
-                      href={`/products/${productSlug(item.name)}`}
-                      className="pl-card"
-                    >
-                      <span className="pl-card-img">
-                        <img
-                          loading="lazy"
-                          {...stoneImgProps(photo, '(max-width: 768px) 45vw, 220px')}
-                          alt={`${item.name} - ${finishLabel(t, photo.finish)}`}
-                        />
-                      </span>
-                      <span className="pl-card-name">{item.name}</span>
-                      <span className="pl-card-meta">
-                        {count === 1
-                          ? t('products.finishOne')
-                          : t('productDetails.finishesCount').replace('{{count}}', count)}
-                      </span>
-                    </LangLink>
+                    <div className="pl-item" key={item.id}>
+                      <LangLink href={`/products/${productSlug(item.name)}`} className="pl-card">
+                        <span className="pl-card-img">
+                          <img
+                            loading="lazy"
+                            {...stoneImgProps(photo, '(max-width: 768px) 45vw, 220px')}
+                            alt={`${item.name} - ${finishLabel(t, photo.finish)}`}
+                          />
+                        </span>
+                        <span className="pl-card-name">{item.name}</span>
+                        <span className="pl-card-meta">
+                          {count === 1
+                            ? t('products.finishOne')
+                            : t('productDetails.finishesCount').replace('{{count}}', count)}
+                        </span>
+                      </LangLink>
+                      <CardShare name={item.name} t={t} />
+                    </div>
                   );
                 })}
               </div>
