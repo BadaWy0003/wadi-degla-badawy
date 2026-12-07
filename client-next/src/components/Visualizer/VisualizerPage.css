@@ -626,7 +626,8 @@ html[dir='rtl'] .vz-glint {
 }
 
 .vz-tools button span {
-  font-size: 16px;
+  display: flex;
+  font-size: 17px;
   line-height: 1;
 }
 

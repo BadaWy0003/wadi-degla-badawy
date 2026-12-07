@@ -1,5 +1,6 @@
 'use client';
 import React, { useEffect, useMemo, useRef, useState } from 'react';
+import { CheckIcon, CompareIcon, ExpandIcon, ShareIcon } from '../icons';
 import dynamic from 'next/dynamic';
 import './VisualizerPage.css';
 import { useTranslation } from 'react-i18next';
@@ -643,7 +644,9 @@ export default function Visualizer({ initialStones = [] }) {
                 aria-valuenow={Math.round(split)}
                 onKeyDown={onSliderKey}
               >
-                <span aria-hidden="true">⇆</span>
+                <span aria-hidden="true">
+                  <CompareIcon />
+                </span>
               </div>
               <p className="vz-tag is-a">
                 <bdi>{vs.name}</bdi>
@@ -681,11 +684,15 @@ export default function Visualizer({ initialStones = [] }) {
                   onClick={toggleCompare}
                   title={t('visualizer.compare')}
                 >
-                  <span aria-hidden="true">⇆</span>
+                  <span aria-hidden="true">
+                    <CompareIcon />
+                  </span>
                   <em>{t('visualizer.compare')}</em>
                 </button>
                 <button type="button" onClick={fullScreen} title={t('visualizer.fullScreen')}>
-                  <span aria-hidden="true">⤢</span>
+                  <span aria-hidden="true">
+                    <ExpandIcon />
+                  </span>
                   <em>{t('visualizer.fullScreen')}</em>
                 </button>
                 <button
@@ -694,7 +701,7 @@ export default function Visualizer({ initialStones = [] }) {
                   title={t('visualizer.share')}
                   className={`vz-share${copied ? ' is-copied' : ''}`}
                 >
-                  <span aria-hidden="true">{copied ? '✓' : '↗'}</span>
+                  <span aria-hidden="true">{copied ? <CheckIcon /> : <ShareIcon />}</span>
                   <em aria-live="polite">
                     {copied ? t('visualizer.linkCopied') : t('visualizer.share')}
                   </em>

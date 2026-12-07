@@ -319,6 +319,68 @@ html[dir='rtl'] .pl-crumb span[aria-hidden] {
   margin-top: 2px;
 }
 
+/* share one stone (2026-12-07): round button on the photo's top corner */
+.pl-item {
+  position: relative;
+  min-width: 0;
+}
+
+.pl-share {
+  position: absolute;
+  top: 8px;
+  inset-inline-end: 8px;
+  width: 34px;
+  height: 34px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 50%;
+  background: rgba(20, 18, 15, 0.62);
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
+  color: #f3eee6;
+  font-size: 15px;
+  cursor: pointer;
+  transition:
+    background 0.2s,
+    color 0.2s,
+    border-color 0.2s;
+}
+
+.pl-share:hover,
+.pl-share:focus-visible {
+  background: var(--pl-gold);
+  border-color: var(--pl-gold);
+  color: #16130f;
+}
+
+.pl-share:focus-visible {
+  outline: 2px solid var(--pl-gold-hi);
+  outline-offset: 2px;
+}
+
+.pl-share.is-copied {
+  background: var(--pl-gold);
+  border-color: var(--pl-gold);
+  color: #16130f;
+}
+
+.pl-share-tip {
+  position: absolute;
+  top: calc(100% + 6px);
+  inset-inline-end: 0;
+  padding: 4px 9px;
+  border-radius: 999px;
+  background: var(--pl-gold);
+  color: #16130f;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
 /* final call to action */
 .pl-band {
   margin-top: 88px;
