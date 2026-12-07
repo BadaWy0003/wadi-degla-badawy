@@ -889,9 +889,11 @@
     "colour_grey": "Gri",
     "colour_black": "Negru și închis",
     "colour_brown": "Maro",
-    "colour_red": "Roșu și roz",
+    "colour_red": "Roșu",
+    "colour_pink": "Roz",
     "colour_gold": "Auriu și galben",
     "colour_green": "Verde",
+    "colour_blue": "Albastru",
     "catalogue": "Descarcă catalogul de pietre (PDF, engleză)",
     "profile": "Descarcă profilul companiei (PDF, engleză)"
   },

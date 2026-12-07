@@ -889,9 +889,11 @@
     "colour_grey": "Серый",
     "colour_black": "Чёрный и тёмный",
     "colour_brown": "Коричневый",
-    "colour_red": "Красный и розовый",
+    "colour_red": "Красный",
+    "colour_pink": "Розовый",
     "colour_gold": "Золотой и жёлтый",
     "colour_green": "Зелёный",
+    "colour_blue": "Синий",
     "catalogue": "Скачать каталог камня (PDF, англ.)",
     "profile": "Скачать профиль компании (PDF, англ.)"
   },

@@ -16,7 +16,7 @@
 // image ({ src, width, height }, uploaded in the admin panel; + ratio [min, max] of width/height
 // and ratioHelp when a place needs a given shape), images (list of images),
 // i18n ({ en, ar } inside a list item; + multiline, optional, max), select (+ options),
-// country (2-letter code), projects (list of project numbers), products (list of product
+// color (a "#rrggbb" colour, picked in the panel), country (2-letter code), projects (list of project numbers), products (list of product
 // ids, in order; + min, max), list (+ fields, itemLabel,
 // titleField, min, max: repeatable items, each with an id).
 
@@ -1221,6 +1221,35 @@ const BLOCKS = [
         fields: [
           { type: 'text', key: 'products.pageTitle', label: "Google title", max: 60 },
           { type: 'text', key: 'products.metaDescription', label: "Google description", multiline: true, max: 155 },
+        ],
+      },
+    ],
+  },
+  {
+    id: 'stoneColours',
+    title: 'Stone colours (filter)',
+    description: 'The colour buttons of the "Find your stone" filter on the products page. Each stone\'s colours are chosen in Stones → open the stone → Specifications & uses.',
+    usedOn: ['Products'],
+    sections: [
+      {
+        id: 'list',
+        title: 'Colours',
+        help: 'In the order shown on the website. A removed colour is also taken off the stones that had it. A new colour shows its English name in the other 10 languages.',
+        fields: [
+          {
+            type: 'list',
+            name: 'colours',
+            label: 'Colours',
+            itemLabel: 'colour',
+            titleField: 'name',
+            min: 1,
+            max: 20,
+            fields: [
+              { type: 'line', name: 'name', label: 'Name (English)', max: 30 },
+              { type: 'line', name: 'nameAr', label: 'Name (Arabic)', optional: true, max: 30, help: 'Empty: the Arabic page shows the English name.' },
+              { type: 'color', name: 'swatch', label: 'Colour dot' },
+            ],
+          },
         ],
       },
     ],

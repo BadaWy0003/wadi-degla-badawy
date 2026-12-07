@@ -74,6 +74,8 @@ const checkMore = (f, value) => {
       return (f.options || []).some(o => String(o.value) === String(value)) ? '' : 'Choose one.';
     case 'country':
       return /^[A-Z]{2}$/.test(String(value || '')) ? '' : 'Choose a country.';
+    case 'color':
+      return /^#[0-9a-f]{6}$/i.test(String(value || '')) ? '' : 'Pick a colour.';
     case 'projects':
       return (value || []).length || f.optional ? '' : 'Choose at least one project.';
     case 'products': {

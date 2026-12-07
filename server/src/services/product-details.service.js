@@ -36,6 +36,12 @@ const ProductDetailsService = { LANGS, FORMS, USES, TECH, TRAFFIC };
 const text = (v) => String(v ?? '').trim();
 const pick = (obj, keys) => Object.fromEntries(keys.map((k) => [k, text(obj?.[k])]));
 
+const COLOUR_ID = /^[a-z0-9-]{1,60}$/;
+const filterColoursOf = (body, before) => {
+  if (!Array.isArray(body.filterColours)) return Array.isArray(before.filterColours) ? { filterColours: before.filterColours } : {};
+  return { filterColours: [...new Set(body.filterColours.map(String))].filter((c) => COLOUR_ID.test(c)).slice(0, 2) };
+};
+
 const clean = (body, before = {}) => {
   // Description: English and Arabic come from the form. The translations stay only while
   // the English text they were made from is unchanged; if English changes, they are
@@ -66,6 +72,10 @@ const clean = (body, before = {}) => {
     sizes: text(body.sizes),
     uses: USES.filter((u) => (body.uses || []).includes(u)),
     traffic: TRAFFIC.includes(body.traffic) ? body.traffic : '',
+    // the products page filter's colours (ids of the "stoneColours" list, 1-2, 2026-12-07);
+    // not sent (older panel) = keep the saved ones; never saved = the website guesses them
+    // from the colour text
+    ...filterColoursOf(body, before),
     tech,
   };
 };

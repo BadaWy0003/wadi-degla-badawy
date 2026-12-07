@@ -146,6 +146,11 @@ const cleanData = (value, field) => {
       if (/[<>]/.test(v)) throw bad('< and > are not allowed.');
       return v;
     }
+    case 'color': {
+      const v = String(value || '').trim().toLowerCase();
+      if (!/^#[0-9a-f]{6}$/.test(v)) throw bad('choose a colour.');
+      return v;
+    }
     case 'image':
       return cleanImage(value, bad, field);
     case 'images': {

@@ -30,6 +30,7 @@ import { PATTERNS_PHOTOS_DEFAULTS } from '../../../src/components/Patterns/patte
 import { getGalleryItems, getProducts } from '../../../src/util/product-slugs';
 import { galleryGroupsDefaults } from '../../../src/components/Gallery/galleryGroups';
 import { PAGE_COVERS, coverDefault } from '../../../src/util/page-covers';
+import { colourList } from '../../../src/util/stone-facets';
 
 export const dynamic = 'force-static';
 export const dynamicParams = false;
@@ -134,6 +135,13 @@ export async function GET(request, props) {
     home: { ...HOME_PHOTOS_DEFAULTS, featured: featured.map(String) },
     certificates: CERTIFICATES_DEFAULTS,
     fairs: { fairs: fairsForAdmin((id) => textOf(`fairs.items.${id}`)) },
+    // the website's own colour buttons (the client's saved list is not used here)
+    stoneColours: {
+      colours: colourList(null, (id) => {
+        const n = textOf(`products.colour_${id}`);
+        return { name: n.en, nameAr: n.ar };
+      }),
+    },
     patterns: { ...patterns, ...asPhotos(PATTERNS_PHOTOS_DEFAULTS) },
     gallery: galleryGroupsDefaults(galleryItems),
     partners: {

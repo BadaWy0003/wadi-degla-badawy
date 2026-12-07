@@ -21,6 +21,8 @@ const productDetailsReqSchema = {
       .items(Joi.string().valid(...USES))
       .max(USES.length),
     traffic: Joi.string().valid('', ...TRAFFIC),
+    // the products page filter's colours (ids of the Stone colours list, at most 2)
+    filterColours: Joi.array().items(Joi.string().pattern(/^[a-z0-9-]{1,60}$/)).max(2),
     tech: Joi.object(Object.fromEntries(TECH.map((k) => [k, Joi.number().min(0).max(100000).allow(null, '')]))),
   }).required(),
 };

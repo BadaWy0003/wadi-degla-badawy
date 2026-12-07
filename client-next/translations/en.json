@@ -889,9 +889,11 @@
     "colour_grey": "Grey",
     "colour_black": "Black & dark",
     "colour_brown": "Brown",
-    "colour_red": "Red & pink",
+    "colour_red": "Red",
+    "colour_pink": "Pink",
     "colour_gold": "Gold & yellow",
     "colour_green": "Green",
+    "colour_blue": "Blue",
     "catalogue": "Download the stone catalogue (PDF)",
     "profile": "Download the company profile (PDF)"
   },

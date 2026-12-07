@@ -889,9 +889,11 @@
     "colour_grey": "Grigio",
     "colour_black": "Nero e scuro",
     "colour_brown": "Marrone",
-    "colour_red": "Rosso e rosa",
+    "colour_red": "Rosso",
+    "colour_pink": "Rosa",
     "colour_gold": "Oro e giallo",
     "colour_green": "Verde",
+    "colour_blue": "Blu",
     "catalogue": "Scarica il catalogo delle pietre (PDF, inglese)",
     "profile": "Scarica il profilo aziendale (PDF, inglese)"
   },

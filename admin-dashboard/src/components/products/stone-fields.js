@@ -60,6 +60,29 @@ export const TRAFFIC = [
 ];
 export const OTHER_LANGS = ['fr', 'es', 'de', 'it', 'ro', 'ko', 'sq', 'ru', 'ja', 'zh'];
 
+// The products page filter's colour buttons: the client's list (Website → Stone colours) when
+// saved, else these (same as the website's client-next/src/util/stone-facets.js COLOURS, with
+// the same words for guessing a stone's colours from its colour text).
+export const DEFAULT_COLOURS = [
+  { id: 'white', name: 'White', swatch: '#efece6', words: ['white'] },
+  { id: 'beige', name: 'Beige & cream', swatch: '#d9c6a3', words: ['beige', 'cream', 'honey', 'amber'] },
+  { id: 'grey', name: 'Grey', swatch: '#9a9892', words: ['grey', 'gray', 'silver'] },
+  { id: 'black', name: 'Black & dark', swatch: '#1f1e1c', words: ['black'] },
+  { id: 'brown', name: 'Brown', swatch: '#7a5638', words: ['brown'] },
+  { id: 'red', name: 'Red', swatch: '#a9473f', words: ['red', 'burgundy'] },
+  { id: 'pink', name: 'Pink', swatch: '#d98c9a', words: ['pink', 'rose', 'purple'] },
+  { id: 'gold', name: 'Gold & yellow', swatch: '#c9a24a', words: ['gold', 'yellow'] },
+  { id: 'green', name: 'Green', swatch: '#4f6b4a', words: ['green'] },
+  { id: 'blue', name: 'Blue', swatch: '#4a6fa5', words: ['blue'] },
+];
+export const MAX_FILTER_COLOURS = 2;
+export const guessColours = text => {
+  const all = String(text || '').toLowerCase();
+  const find = t => DEFAULT_COLOURS.filter(c => c.words.some(w => new RegExp(`\\b${w}`).test(t))).map(c => c.id);
+  const main = find(all.split(/\swith\s/)[0]);
+  return main.length ? main : find(all);
+};
+
 export const EMPTY_DETAILS = {
   description: { en: '', ar: '' },
   otherNames: [],
@@ -68,6 +91,7 @@ export const EMPTY_DETAILS = {
   forms: [],
   thicknesses: '',
   sizes: '',
+  filterColours: [],
   uses: [],
   traffic: '',
   tech: Object.fromEntries(TECH.map(([k]) => [k, ''])),
@@ -83,6 +107,8 @@ export const detailsFromServer = d => ({
   sizes: d?.sizes || '',
   uses: d?.uses || [],
   traffic: d?.traffic || '',
+  // never picked: start from what the website's filter shows now (its guess from the colour text)
+  filterColours: Array.isArray(d?.filterColours) ? d.filterColours : guessColours(d?.colour?.en),
   tech: Object.fromEntries(TECH.map(([k]) => [k, d?.tech?.[k] ?? ''])),
 });
 

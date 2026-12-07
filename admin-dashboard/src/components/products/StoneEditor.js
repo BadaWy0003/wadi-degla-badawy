@@ -28,7 +28,19 @@ import apiClient from '../../util/client';
 import { SITE_URL } from '../../util/news';
 import { colors } from '../../theme';
 import StonePhotos from './StonePhotos';
-import { CATEGORIES, FORMS, USES, TECH, TRAFFIC, OTHER_LANGS, EMPTY_DETAILS, detailsFromServer, stoneSlug } from './stone-fields';
+import {
+  CATEGORIES,
+  FORMS,
+  USES,
+  TECH,
+  TRAFFIC,
+  OTHER_LANGS,
+  EMPTY_DETAILS,
+  DEFAULT_COLOURS,
+  MAX_FILTER_COLOURS,
+  detailsFromServer,
+  stoneSlug,
+} from './stone-fields';
 
 // One page for everything about a stone (redesign step 2, 2026-11-24): Photos, Description
 // (English + Arabic) and Specifications & uses, with one Save. Replaces the old Add, Edit,
@@ -56,6 +68,18 @@ export default function StoneEditor({ open, stone, onClose, onSaved, allStones }
   const [translated, setTranslated] = useState(0);
   const [stoneId, setStoneId] = useState(stone?.id || null);
   const [loading, setLoading] = useState(false);
+  // the filter's colour buttons: the client's list (Website → Stone colours), else the defaults
+  const [colourList, setColourList] = useState(DEFAULT_COLOURS);
+  useEffect(() => {
+    if (!open) return;
+    apiClient
+      .get('/api/content')
+      .then(({ data: res }) => {
+        const saved = res?.data?.stoneColours?.data?.colours;
+        if (Array.isArray(saved) && saved.length) setColourList(saved);
+      })
+      .catch(() => {});
+  }, [open]);
   const [saving, setSaving] = useState(false);
   const [error, setError] = useState('');
   const [done, setDone] = useState('');
@@ -417,6 +441,48 @@ export default function StoneEditor({ open, stone, onClose, onSaved, allStones }
                 />
               ))}
             </FormGroup>
+
+            <Typography sx={{ fontWeight: 650 }}>Filter colour</Typography>
+            <Typography variant="body2" color="text.secondary" sx={{ mb: 1 }}>
+              Pick 1 or 2. The products page's "Find your stone" shows this stone under these colours. To add a colour: Website → Stone colours.
+            </Typography>
+            <Box sx={{ display: 'flex', flexWrap: 'wrap', gap: 1, mb: details.filterColours.length ? 3 : 0.5 }}>
+              {colourList.map(c => {
+                // (a colour removed from the list no longer counts)
+                const picked = details.filterColours.filter(id => colourList.some(x => x.id === id));
+                const on = picked.includes(c.id);
+                const full = !on && picked.length >= MAX_FILTER_COLOURS;
+                return (
+                  <Chip
+                    key={c.id}
+                    label={c.name}
+                    clickable
+                    disabled={full}
+                    color={on ? 'primary' : 'default'}
+                    variant={on ? 'filled' : 'outlined'}
+                    aria-pressed={on}
+                    onClick={() =>
+                      setDetails(d => ({
+                        ...d,
+                        filterColours: on ? picked.filter(x => x !== c.id) : [...picked, c.id],
+                      }))
+                    }
+                    icon={
+                      <Box
+                        component="span"
+                        sx={{ width: 16, height: 16, borderRadius: '50%', bgcolor: c.swatch, border: '1px solid rgba(0,0,0,.25)', ml: '6px !important' }}
+                      />
+                    }
+                    sx={{ minHeight: 36, fontWeight: on ? 600 : 400 }}
+                  />
+                );
+              })}
+            </Box>
+            {!details.filterColours.some(id => colourList.some(x => x.id === id)) && (
+              <Typography variant="body2" color="error" sx={{ mb: 3 }}>
+                No colour picked: this stone won't show when a visitor picks a colour.
+              </Typography>
+            )}
 
             <TextField
               select

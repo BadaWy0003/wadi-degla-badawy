@@ -480,7 +480,9 @@ export function ListInput({ value, onChange, field, renderInput, showErrors }) {
               ? sub.options[0].value
               : sub.type === 'image'
                 ? null
-                : '';
+                : sub.type === 'color'
+                  ? '#999999'
+                  : '';
     }
     onChange([blank, ...items]);
     setOpen(new Set([...open, blank.id]));
@@ -510,6 +512,7 @@ export function ListInput({ value, onChange, field, renderInput, showErrors }) {
         const problem = field.fields.map(sub => checkAny(sub, item[sub.name])).find(Boolean);
         const cover = field.fields.find(sub => sub.type === 'image' || sub.type === 'images');
         const coverPhoto = cover && (cover.type === 'image' ? item[cover.name] : item[cover.name]?.[0]);
+        const dot = field.fields.find(sub => sub.type === 'color');
         return (
           <Card key={item.id} variant="outlined" sx={{ borderColor: showErrors && problem ? 'error.main' : 'divider' }}>
             <Box sx={{ display: 'flex', alignItems: 'center', gap: 1, p: 1, pl: 1.5, cursor: 'pointer' }} onClick={() => toggle(item.id)}>
@@ -520,6 +523,8 @@ export function ListInput({ value, onChange, field, renderInput, showErrors }) {
                   alt=""
                   sx={{ width: 44, height: 44, objectFit: 'cover', borderRadius: 1, bgcolor: '#2b2824' }}
                 />
+              ) : dot ? (
+                <Box sx={{ width: 32, height: 32, mx: '6px', borderRadius: '50%', bgcolor: item[dot.name] || 'action.hover', border: 1, borderColor: 'divider' }} />
               ) : (
                 <Box sx={{ width: 44, height: 44, borderRadius: 1, bgcolor: 'action.hover' }} />
               )}

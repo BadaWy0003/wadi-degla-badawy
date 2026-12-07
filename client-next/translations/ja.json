@@ -889,9 +889,11 @@
     "colour_grey": "グレー",
     "colour_black": "ブラック・ダーク",
     "colour_brown": "ブラウン",
-    "colour_red": "レッド・ピンク",
+    "colour_red": "レッド",
+    "colour_pink": "ピンク",
     "colour_gold": "ゴールド・イエロー",
     "colour_green": "グリーン",
+    "colour_blue": "ブルー",
     "catalogue": "石材カタログをダウンロード（PDF・英語）",
     "profile": "会社案内をダウンロード（PDF・英語）"
   },

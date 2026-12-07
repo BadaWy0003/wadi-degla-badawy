@@ -1,6 +1,7 @@
 import { t, buildAlternates, buildSocial } from '../../../src/util/meta';
 import { getProducts, getProductDetailsMap, productSlug } from '../../../src/util/product-slugs';
-import { stoneFacets } from '../../../src/util/stone-facets';
+import { stoneFacets, colourList } from '../../../src/util/stone-facets';
+import { siteData } from '../../../src/util/site-content';
 import Products from '../../../src/components/Products/Products';
 
 const BASE = 'https://www.wadidegla-eg.com';
@@ -74,6 +75,20 @@ export default async function ProductsPage(props) {
     .sort((a, b) =>
       a.code === 'EG' ? -1 : b.code === 'EG' ? 1 : a.name.localeCompare(b.name, lang),
     );
+  // The finder's colour buttons (the client's list from the admin panel, else the website's),
+  // named here in the page's language: English and Arabic as written in the panel; the other
+  // languages keep their translation while the English name is the original one.
+  const colours = colourList(siteData('stoneColours').colours, (id) => ({
+    name: t('en', `products.colour_${id}`, id),
+    nameAr: t('ar', `products.colour_${id}`, ''),
+  })).map((c) => {
+    const key = `products.colour_${c.id}`;
+    const original = t('en', key, '');
+    let label = c.name;
+    if (lang === 'ar' && c.nameAr) label = c.nameAr;
+    else if (lang !== 'en' && original && c.name === original) label = t(lang, key, c.name);
+    return { id: c.id, label, swatch: c.swatch };
+  });
   return (
     <>
       {products.length > 0 && (
@@ -82,7 +97,7 @@ export default async function ProductsPage(props) {
           dangerouslySetInnerHTML={{ __html: JSON.stringify(buildItemListSchema(lang, products)) }}
         />
       )}
-      <Products initialProducts={cards} regions={regions} />
+      <Products initialProducts={cards} regions={regions} colours={colours} />
     </>
   );
 }
