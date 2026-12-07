@@ -991,9 +991,16 @@
     "productFinish": "Finitura Prodotto",
     "yourName": "Il Tuo Nome*",
     "yourEmail": "La Tua Email*",
-    "submit": "Invia Richiesta",
+    "submit": "Richiedi il campione",
     "errorGeneric": "Invio della richiesta non riuscito. Riprova.",
-    "errorNetwork": "Errore di rete. Riprova più tardi."
+    "errorNetwork": "Errore di rete. Riprova più tardi.",
+    "eyebrow": "Campione gratuito",
+    "intro": "Le inviamo un piccolo pezzo della pietra per vederne il colore e la finitura reali.",
+    "address": "Indirizzo di consegna del campione",
+    "notes": "Note",
+    "notesPlaceholder": "Progetto, quantità, tutto ciò che dovremmo sapere…",
+    "successTitle": "Richiesta ricevuta",
+    "successText": "Grazie. Il nostro team la contatterà per organizzare l’invio del campione."
   },
   "visualizer": {
     "heroTitle": "Visualizzatore di Marmo e Granito",

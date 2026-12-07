@@ -991,9 +991,16 @@
     "productFinish": "Acabado del producto",
     "yourName": "Tu nombre*",
     "yourEmail": "Tu correo electrónico*",
-    "submit": "Enviar solicitud",
+    "submit": "Solicitar la muestra",
     "errorGeneric": "No se pudo enviar la solicitud. Inténtalo de nuevo.",
-    "errorNetwork": "Error de conexión. Inténtalo más tarde."
+    "errorNetwork": "Error de conexión. Inténtalo más tarde.",
+    "eyebrow": "Muestra gratuita",
+    "intro": "Le enviamos una pequeña pieza de la piedra para que vea su color y acabado reales.",
+    "address": "Dirección de envío de la muestra",
+    "notes": "Notas",
+    "notesPlaceholder": "Proyecto, cantidad, cualquier cosa que debamos saber…",
+    "successTitle": "Solicitud recibida",
+    "successText": "Gracias. Nuestro equipo se pondrá en contacto para organizar el envío de su muestra."
   },
   "visualizer": {
     "heroTitle": "Visualizador de Mármol y Granito",

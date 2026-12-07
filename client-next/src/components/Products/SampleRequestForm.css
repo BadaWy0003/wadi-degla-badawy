@@ -1,96 +1,327 @@
-.sample-request-overlay {
-    position: fixed;
-    top: 0;
-    left: 0;
-    right: 0;
-    bottom: 0;
-    background-color: rgba(0, 0, 0, 0.5);
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    /* above the header (9999), the chat button (9990) and the cookie bar (10000): on phones the
-       cookie bar covered the form's Submit button until answered (2026-12-05) */
-    z-index: 10100;
+/* "Request a free sample" window (SampleRequestForm.js), redesigned 2026-12-07: dark + gold like
+   the quote page and the chat window. Scoped under .srf. */
+.srf {
+  position: fixed;
+  inset: 0;
+  /* above the header (9999), the chat button (9990) and the cookie bar (10000): on phones the
+     cookie bar covered the form's Submit button until answered (2026-12-05) */
+  z-index: 10100;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px 16px;
+  background: rgba(8, 7, 6, 0.72);
+  backdrop-filter: blur(3px);
+  -webkit-backdrop-filter: blur(3px);
 }
 
-.sample-request-modal {
-    background: white;
-    padding: 2rem;
-    border-radius: 8px;
-    width: 90%;
-    max-width: 500px;
-    position: relative;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-}
-
-.close-button {
-    position: absolute;
-    right: 1rem;
-    top: 1rem;
-    border: none;
-    background: none;
-    font-size: 1.5rem;
-    cursor: pointer;
-    color: var(--goldColor);
-}
-
-.sample-request-modal h2 {
-    color: var(--blueColor);
-}
-
-.sample-request-modal form label {
-    color: var(--blueColor);
-}
-
-.form-group {
-    margin-bottom: 1rem;
-}
-
-.form-group label {
-    display: block;
-    margin-bottom: 0.5rem;
-}
-
-.form-group input {
-    width: 100%;
-    padding: 0.5rem;
-    border: 1px solid #ccc;
-    border-radius: 4px;
-}
-
-
-.form-group input:disabled {
-    background-color: #f0f0f0;
-}
-
-
-@media (max-height: 550px) {
-    .sample-request-modal form label, .sample-request-modal h2 {
-        font-size: 14px !important;
-    }
-
-    .sample-request-modal {
-        padding: 1rem;
-    }
-
-    .form-group {
-        margin-bottom: 2px;
-    }
-
-
-}
-/* "We only use your details…" + Privacy link under the send button */
-.srf-privacy {
-  margin: 12px 0 0;
-  font-size: 12.5px;
+.srf-card {
+  position: relative;
+  width: min(620px, 100%);
+  max-height: calc(100dvh - 48px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 28px 28px 22px;
+  border: 1px solid rgba(232, 214, 186, 0.18);
+  border-radius: 20px;
+  background: #15130f;
+  color: #f3eee6;
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.55);
+  font-size: 15px;
   line-height: 1.5;
-  opacity: 0.75;
+  text-align: start;
+  animation: srf-in 0.25s ease both;
+}
+
+@keyframes srf-in {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+}
+
+.srf-close {
+  position: absolute;
+  top: 14px;
+  inset-inline-end: 14px;
+  width: 38px;
+  height: 38px;
+  border: 1px solid rgba(232, 214, 186, 0.2);
+  border-radius: 999px;
+  background: transparent;
+  color: #cdb48b;
+  font-size: 22px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.srf-close:hover,
+.srf-close:focus-visible {
+  border-color: #ad9571;
+  color: #f3eee6;
+}
+
+.srf-head {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding-inline-end: 44px;
+  margin-bottom: 10px;
+}
+
+.srf-photo {
+  width: 64px;
+  height: 64px;
+  flex: none;
+  border-radius: 12px;
+  object-fit: cover;
+  border: 1px solid rgba(232, 214, 186, 0.25);
+}
+
+.srf .srf-eyebrow {
+  margin: 0 0 2px;
+  color: #cdb48b;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.srf h2 {
+  margin: 0;
+  color: #f3eee6;
+  font-family: inherit;
+  font-weight: 300;
+  font-size: clamp(1.5rem, 3vw, 1.9rem);
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+  text-transform: none;
+}
+
+.srf .srf-intro {
+  margin: 0 0 18px;
+  color: #a8a196;
+}
+
+.srf-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px 14px;
+}
+
+.srf-field {
+  display: grid;
+  gap: 6px;
+  min-width: 0;
+}
+
+.srf-field.is-wide {
+  grid-column: 1 / -1;
+}
+
+.srf-field label {
+  color: #d6d0c6;
+  font-size: 13.5px;
+  font-weight: 500;
+}
+
+.srf-opt {
+  color: #8f877b;
+  font-weight: 400;
+}
+
+.srf input,
+.srf select,
+.srf textarea {
+  width: 100%;
+  box-sizing: border-box;
+  min-height: 46px;
+  padding: 10px 14px;
+  border: 1px solid rgba(232, 214, 186, 0.22);
+  border-radius: 12px;
+  background: #1d1a16;
+  color: #f3eee6;
+  font: inherit;
+  font-size: 15px;
+}
+
+.srf textarea {
+  resize: vertical;
+  min-height: 84px;
+}
+
+.srf input::placeholder,
+.srf textarea::placeholder {
+  color: #7d766b;
+}
+
+.srf input:focus,
+.srf select:focus,
+.srf textarea:focus {
+  outline: none;
+  border-color: #ad9571;
+  box-shadow: 0 0 0 3px rgba(173, 149, 113, 0.22);
+}
+
+.srf input[aria-invalid='true'] {
+  border-color: #e0806a;
+}
+
+/* the finish choice draws its own gold arrow, like the quote page */
+.srf select {
+  appearance: none;
+  -webkit-appearance: none;
+  padding-inline-end: 42px;
+  background-image:
+    linear-gradient(45deg, transparent 50%, #cdb48b 50%),
+    linear-gradient(135deg, #cdb48b 50%, transparent 50%);
+  background-position:
+    calc(100% - 22px) 50%,
+    calc(100% - 16px) 50%;
+  background-size: 6px 6px;
+  background-repeat: no-repeat;
+  cursor: pointer;
+}
+
+html[dir='rtl'] .srf select {
+  background-position:
+    16px 50%,
+    22px 50%;
+}
+
+.srf select option {
+  background: #1d1a16;
+  color: #f3eee6;
+}
+
+.srf-finish {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 10px;
+}
+
+.srf-error {
+  color: #f0a08c;
+  font-size: 13px;
+}
+
+.srf .srf-alert {
+  margin: 16px 0 0;
+  padding: 10px 14px;
+  border-radius: 10px;
+  background: rgba(224, 128, 106, 0.12);
+  color: #f0a08c;
+}
+
+.srf-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 50px;
+  margin-top: 20px;
+  border: 0;
+  border-radius: 999px;
+  background: #ad9571;
+  color: #16130f;
+  font: inherit;
+  font-weight: 600;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.srf-btn:hover,
+.srf-btn:focus-visible {
+  background: #cdb48b;
+}
+
+.srf-btn:disabled {
+  opacity: 0.7;
+  cursor: wait;
+}
+
+.srf .srf-privacy {
+  margin: 12px 0 0;
+  color: #8f877b;
+  font-size: 13px;
+  text-align: center;
 }
 
 .srf-privacy a {
-  color: inherit;
-  text-decoration: underline;
+  color: #cdb48b;
+}
+
+.srf-done {
+  padding: 18px 0 4px;
+  text-align: center;
+}
+
+.srf-tick {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  border-radius: 999px;
+  background: rgba(173, 149, 113, 0.16);
+  color: #cdb48b;
+  font-size: 26px;
+}
+
+.srf-done h3 {
+  margin: 14px 0 6px;
+  color: #f3eee6;
+  font-weight: 500;
+  font-size: 1.25rem;
+}
+
+.srf-done p {
+  margin: 0;
+  color: #a8a196;
+}
+
+/* Phones: a full-screen sheet, one column */
+@media (max-width: 600px) {
+  .srf {
+    padding: 0;
+    align-items: stretch;
+  }
+
+  .srf-card {
+    width: 100%;
+    max-height: none;
+    height: 100dvh;
+    border: 0;
+    border-radius: 0;
+    padding: calc(20px + env(safe-area-inset-top)) 18px calc(24px + env(safe-area-inset-bottom));
+  }
+
+  .srf-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .srf input,
+  .srf select,
+  .srf textarea {
+    font-size: 16px; /* no iPhone zoom */
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .srf-card {
+    animation: none;
+  }
+}
+
+/* the hidden spam-trap field keeps its screen-reader-only size (the input rules above widened it) */
+.srf input.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
 }

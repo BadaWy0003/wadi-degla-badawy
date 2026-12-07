@@ -991,9 +991,16 @@
     "productFinish": "产品饰面",
     "yourName": "您的姓名*",
     "yourEmail": "您的电子邮件*",
-    "submit": "提交申请",
+    "submit": "申请样品",
     "errorGeneric": "请求发送失败，请重试。",
-    "errorNetwork": "网络错误，请稍后再试。"
+    "errorNetwork": "网络错误，请稍后再试。",
+    "eyebrow": "免费样品",
+    "intro": "我们会寄给您一小块石材，让您看到真实的颜色和表面处理。",
+    "address": "样品寄送地址",
+    "notes": "备注",
+    "notesPlaceholder": "项目、数量或其他需要我们知道的信息…",
+    "successTitle": "已收到您的请求",
+    "successText": "谢谢。我们的团队会联系您安排寄送样品。"
   },
   "visualizer": {
     "heroTitle": "大理石与花岗岩可视化工具",

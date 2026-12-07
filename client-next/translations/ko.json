@@ -991,9 +991,16 @@
     "productFinish": "제품 마감",
     "yourName": "귀하의 이름*",
     "yourEmail": "귀하의 이메일*",
-    "submit": "요청 제출",
+    "submit": "샘플 요청하기",
     "errorGeneric": "요청을 보내지 못했습니다. 다시 시도해 주세요.",
-    "errorNetwork": "네트워크 오류입니다. 잠시 후 다시 시도해 주세요."
+    "errorNetwork": "네트워크 오류입니다. 잠시 후 다시 시도해 주세요.",
+    "eyebrow": "무료 샘플",
+    "intro": "실제 색상과 마감을 확인하실 수 있도록 석재 샘플을 보내 드립니다.",
+    "address": "샘플 배송 주소",
+    "notes": "메모",
+    "notesPlaceholder": "프로젝트, 수량 등 알려 주실 내용…",
+    "successTitle": "요청이 접수되었습니다",
+    "successText": "감사합니다. 샘플 발송을 위해 담당자가 연락드리겠습니다."
   },
   "visualizer": {
     "heroTitle": "대리석 및 화강암 시각화 도구",
