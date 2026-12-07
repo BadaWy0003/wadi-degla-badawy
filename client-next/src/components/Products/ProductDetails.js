@@ -1,5 +1,5 @@
 'use client';
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useRef, useCallback } from 'react';
 import './Products.css';
 import './ProductDetailsPage.css';
 import { WHATSAPP_URL } from '../Contact/contactData';
@@ -70,6 +70,34 @@ export default function ProductDetails({ initialProduct = null, seo = null }) {
   const [product, setProduct] = useState(initialProduct);
   const [loading, setLoading] = useState(!initialProduct);
   const [selectedFinish, setSelectedFinish] = useState(() => defaultFinish(initialProduct));
+  // phones: the fixed "Free sample" bar shows only once the page's own sample button has
+  // scrolled up out of view, so the same button is never on screen twice (owner, 2026-12-07).
+  // A ref callback, so it starts watching whenever that button appears; checked on every scroll
+  // (once per frame), since a quick jump past the button never crosses the screen edge.
+  const [stickyOn, setStickyOn] = useState(false);
+  const watcher = useRef(null);
+  const sampleBtn = useCallback((el) => {
+    watcher.current?.();
+    watcher.current = null;
+    if (!el) return;
+    let frame = 0;
+    const check = () => {
+      frame = 0;
+      setStickyOn(el.getBoundingClientRect().bottom < 0);
+    };
+    const onScroll = () => {
+      if (!frame) frame = requestAnimationFrame(check);
+    };
+    window.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('resize', onScroll);
+    check();
+    watcher.current = () => {
+      window.removeEventListener('scroll', onScroll);
+      window.removeEventListener('resize', onScroll);
+      if (frame) cancelAnimationFrame(frame);
+    };
+  }, []);
+  useEffect(() => () => watcher.current?.(), []);
   const [specWait, setSpecWait] = useState(false);
   const [isFormOpen, setIsFormOpen] = useState(false);
   // a room photo (interior/exterior) shown in the big frame instead of the finish photo
@@ -180,6 +208,7 @@ export default function ProductDetails({ initialProduct = null, seo = null }) {
           t(`productDetails.applications_${app.name.replace(/\s+/g, '').toLowerCase()}`),
         );
   const openSample = () => setIsFormOpen(true);
+
   const whatsapp = (label, className) => (
     <a
       href={WHATSAPP_URL}
@@ -322,7 +351,12 @@ export default function ProductDetails({ initialProduct = null, seo = null }) {
             )}
 
             {whatsapp(k('ctaPrice'), 'spd-btn spd-btn-gold')}
-            <button type="button" className="spd-btn spd-btn-line" onClick={openSample}>
+            <button
+              type="button"
+              ref={sampleBtn}
+              className="spd-btn spd-btn-line"
+              onClick={openSample}
+            >
               {k('ctaSample')}
             </button>
             <AddToQuote
@@ -500,8 +534,13 @@ export default function ProductDetails({ initialProduct = null, seo = null }) {
 
       {/* phones: price / sample buttons stay at the bottom of the screen */}
       {/* phones: only the sample button stays fixed (the WhatsApp one was removed, owner 2026-12-01) */}
-      <div className="spd-sticky">
-        <button type="button" className="spd-btn spd-btn-gold" onClick={openSample}>
+      <div className={`spd-sticky${stickyOn ? ' is-on' : ''}`} aria-hidden={!stickyOn}>
+        <button
+          type="button"
+          className="spd-btn spd-btn-gold"
+          onClick={openSample}
+          tabIndex={stickyOn ? undefined : -1}
+        >
           {k('ctaSampleShort')}
         </button>
       </div>
