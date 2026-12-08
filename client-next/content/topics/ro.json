@@ -348,5 +348,162 @@
         "a": "Contactați echipa de vânzări cu piatra, cantitățile și destinația, sau solicitați o mostră de pe pagina oricărei pietre."
       }
     ]
+  },
+  "graniteTypes": {
+    "pageTitle": "Tipuri de granit egiptean: culori și date | Wadi Degla",
+    "metaDescription": "Comparați cele 15 granituri egiptene pe care le exportăm: Black Aswan, Red Aswan, Halayeb, Gandolla și altele, cu culori, origine, date de laborator.",
+    "heading": "Tipuri de granit egiptean",
+    "intro": "Egiptul produce unele dintre cele mai dure și rezistente granituri din lume, de la negrul profund al Black Aswan până la punctele albe și negre ale Halayeb. Acest ghid compară cele 15 granituri egiptene pe care le extragem, le debităm și le exportăm, ca să îl alegeți pe cel potrivit pentru proiectul dumneavoastră.\n\nToate cifrele provin din datele și rezultatele noastre de laborator: aceleași valori pe care le găsiți pe pagina și în fișa tehnică a fiecărei pietre.",
+    "sections": [
+      {
+        "title": "De ce granit egiptean",
+        "text": "Granitul este o rocă magmatică: s-a format din magmă răcită, de aceea este mult mai dur și mai puțin poros decât marmura sau calcarul. Majoritatea granitelor noastre absorb mai puțin de 0,2% din greutatea lor în apă, ceea ce le face rezistente la pete, îngheț și trafic intens.\n\nDe aceea fiecare granit egiptean pe care îl furnizăm este clasificat pentru trafic intens și se folosește atât la interior, cât și la exterior: pardoseli foarte circulate, scări, blaturi de bucătărie, fațade, pavaje exterioare, borduri și pavele. Granitul din regiunea Aswan este folosit în Egipt de mii de ani; vechii egipteni și-au cioplit obeliscurile din el."
+      },
+      {
+        "title": "Granituri negre: Black Aswan și Magic Noir",
+        "text": "Black Aswan (numit și Nero Aswan sau Aswan Black) este granitul nostru cel mai dens și mai rezistent: 2.854 kg/m³, o absorbție de apă de 0,03% și o rezistență la compresiune de peste 200 MPa. Fondul său gri închis până la negru, cu puncte fine deschise, se potrivește blaturilor, scărilor, fațadelor și pardoselilor de prestigiu.\n\nMagic Noir este un granit foarte închis, cu aspect mai uniform, ales când se dorește o suprafață neagră și liniștită pentru pardoseli și placări."
+      },
+      {
+        "title": "Granituri roșii și roz: Red Aswan, Royal Red, Rosa El Nasr și altele",
+        "text": "Red Aswan (Rosa Aswan) este granitul roșu egiptean clasic: roșu-rozaliu cu cristale mari gri și negre, din Aswan, în Egiptul de Sus. Royal Red (Red Royal, Imperial Red) și Red Fersan sunt roșii mai intense, iar Rosa El Nasr și Rosa Hoody sunt roz mai blânde. Hoody Dark este un granit roșu-maroniu cu puncte negre.\n\nGraniturile calde sunt căutate pentru pavaje, borduri, scări și placări exterioare, deoarece culoarea lor rămâne stabilă sub soarele puternic."
+      },
+      {
+        "title": "Granituri albe și gri: Halayeb, Gandolla, Karnak Grey",
+        "text": "Halayeb (Bianco Halayeb) este un granit alb-gri cu puncte negre din zona Halayeb, în sud-estul Egiptului; New Halayeb este mai alb, cu puncte negre și gri mai dese. Ambele sunt printre cele mai cerute granituri egiptene pentru pardoseli mari și fațade.\n\nGandolla (Ghiandone Aswan) este gri cu puncte roz și negre, Karnak Grey este un gri liniștit, iar Fantastic White este un granit deschis cu puncte închise. Aceste granituri neutre sunt folosite des pentru spații publice, pavaje și borduri."
+      },
+      {
+        "title": "Maro și verde: Brown Qusair și Verdi Green",
+        "text": "Brown Qusair provine din zona Quseir, pe coasta Mării Roșii, și aduce un ton maro cald, iar Verdi Green este un granit verde pentru proiecte care au nevoie de o culoare deosebită. Ambele au duritatea și potrivirea pentru exterior ale celorlalte granituri ale noastre."
+      },
+      {
+        "title": "Cum alegeți granitul potrivit",
+        "text": "- Pardoseli publice foarte circulate și scări: oricare dintre granitele noastre, toate clasificate pentru trafic intens; Black Aswan și Red Aswan sunt cele mai rezistente.\n- Blaturi de bucătărie: Black Aswan, Halayeb sau New Halayeb, cu finisaj lustruit.\n- Fațade și placări exterioare: Red Aswan, Gandolla, Halayeb sau Royal Red.\n- Pavaje exterioare, borduri și pavele: Red Aswan, Gandolla, Halayeb sau Karnak Grey flambat sau buciardat.\n- Un aspect uniform pe o suprafață mare: comandați dintr-un singur lot și cereți-ne plăci din același bloc."
+      }
+    ],
+    "tableTitle": "Comparați granitele egiptene",
+    "tableNote": "Valori de laborator pentru fiecare piatră, după metode ASTM. Piatra naturală variază: verificați întotdeauna o mostră.",
+    "faq": [
+      {
+        "q": "Care este cel mai dur granit egiptean?",
+        "a": "Black Aswan: are cea mai mare densitate (2.854 kg/m³), cea mai mică absorbție de apă (0,03%) și cele mai mari rezistențe la compresiune și încovoiere dintre granitele noastre."
+      },
+      {
+        "q": "Poate fi folosit granitul egiptean la exterior?",
+        "a": "Da. Toate granitele noastre egiptene sunt clasificate pentru trafic intens și absorb foarte puțină apă, de aceea se folosesc pentru fațade, pavaje exterioare, scări, borduri și pavele."
+      },
+      {
+        "q": "Ce finisaje sunt disponibile?",
+        "a": "Finisajul lustruit este cel standard. Finisajele șlefuit mat, flambat, buciardat și piele pot fi realizate la cerere, în funcție de piatră și utilizare."
+      },
+      {
+        "q": "Pot primi o mostră?",
+        "a": "Da. Mostrele mici sunt gratuite; plătiți doar curierul. Puteți cere una de pe pagina oricărei pietre."
+      }
+    ]
+  },
+  "limestoneCompare": {
+    "pageTitle": "Calcar Galala, Sunny sau Sinai Pearl? | Wadi Degla",
+    "metaDescription": "Comparați cele mai cunoscute trei calcare bej egiptene: Galala, Sunny și Sinai Pearl. Culoare, date de laborator, utilizări și pe care să îl alegeți.",
+    "heading": "Galala, Sunny sau Sinai Pearl",
+    "intro": "Galala, Sunny și Sinai Pearl sunt cele trei calcare bej egiptene despre care cumpărătorii ne întreabă cel mai des. De departe seamănă, dar diferă prin culoare, desen, densitate și absorbția apei, iar aceste diferențe decid care se potrivește pardoselii, peretelui sau fațadei dumneavoastră.\n\nAcest ghid compară cele șapte sortimente pe care le exportăm, cu aceleași valori de laborator ca pe pagina și în fișa tehnică a fiecărei pietre. Galala și Beige Sinai Pearl provin din carierele Wadi Degla.",
+    "sections": [
+      {
+        "title": "Galala: crem-bej liniștit și uniform",
+        "text": "Galala este cel mai cunoscut calcar egiptean: o piatră crem-bej cu textură fină și uniformă și puține vene, extrasă în munții Galala, lângă Golful Suez, unde Wadi Degla și-a deschis prima carieră în 1980. Galala Extra este sortimentul de top: culoarea cea mai uniformă și suprafața cea mai curată.\n\nGalala este dens (2.675 kg/m³) și absoarbe foarte puțină apă (0,17%; Galala Extra 0,12%), cea mai mică valoare dintre cele trei familii. Culoarea sa liniștită și constantă îl face preferat pentru pardoseli mari, holuri de hotel, mall-uri și vile, unde contează un aspect uniform pe mii de metri pătrați. Deși este un calcar, este încă des vândut ca „marmură Galala”."
+      },
+      {
+        "title": "Sunny: bej cald cu urme naturale",
+        "text": "Sunny este unul dintre cele mai folosite calcare egiptene și de obicei cel mai avantajos ca preț dintre cele trei. Fondul său bej cald are urme naturale vizibile, care îl fac mai viu decât Galala. Există trei sortimente: Sunny Light (bej deschis și moale), Sunny Dark (un bej mai intens) și Fantazia Sunny (un aspect variat, cu mai mult desen).\n\nCele trei sortimente Sunny sunt aceeași piatră și au un singur set de rezultate de laborator: 2.618 kg/m³ și 0,29% absorbție de apă. Sunny se potrivește pardoselilor, placărilor de perete, scărilor și glafurilor în locuințe, hoteluri și proiecte comerciale unde bugetul contează și o suprafață naturală, cu personalitate, este binevenită."
+      },
+      {
+        "title": "Sinai Pearl: bej deschis sau gri modern",
+        "text": "Sinai Pearl, vândut anterior ca Triesta, există în două culori. Beige Sinai Pearl este un bej deschis, cu suprafață ușor desenată și vene fine: una dintre pietrele noastre cele mai vândute, aleasă de distribuitori și arhitecți din Regatul Unit, Australia, SUA și din toată Europa. Dark Sinai Pearl este sortimentul său gri-bej, cu un aer mai rece și mai modern.\n\nDark Sinai Pearl este cel mai rezistent din această comparație (137 MPa la compresiune, 38,8 Ha rezistență la abraziune). Beige Sinai Pearl absoarbe mai multă apă (1,31%) decât Galala sau Sunny, așa că recomandăm impregnarea lui în zone umede precum băi, marginile piscinelor și pavaje exterioare."
+      },
+      {
+        "title": "Ce au în comun",
+        "text": "- Toate trei sunt calcare egiptene, nu marmuri, chiar dacă în comerț sunt numite des „marmură egipteană”.\n- Toate sunt clasificate pentru trafic mediu: locuințe, holuri de hotel, magazine și restaurante.\n- Toate se livrează ca blocuri, plăci și dale, în formatele standard 30×60, 40×40, 60×60 și 60×120 cm și în grosimi de 1 până la 8 cm.\n- Toate pot fi lustruite, șlefuite mat, periate, sablate, buciardate, antichizate sau despicate.\n- Toate se folosesc pentru pardoseli, placări de perete, placări exterioare, scări și glafuri."
+      },
+      {
+        "title": "Pe care să îl alegeți?",
+        "text": "- O pardoseală mare și uniformă (hotel, mall, vilă): Galala sau Galala Extra.\n- Cel mai bun raport calitate-preț pentru pardoseli și pereți: Sunny Light sau Sunny Dark.\n- Un aspect viu, cu desen: Fantazia Sunny.\n- Un bej deschis și moale, cu vene fine: Beige Sinai Pearl.\n- Un gri-bej modern sau cea mai rezistentă variantă pentru zone circulate: Dark Sinai Pearl.\n- Placare exterioară: oricare; alegeți Galala sau Sunny acolo unde apa contează, sau impregnați Beige Sinai Pearl.\n- Pentru o culoare uniformă într-un proiect mare, comandați toată cantitatea dintr-un singur lot și cereți-ne plăci din același bloc."
+      }
+    ],
+    "tableTitle": "Comparați Galala, Sunny și Sinai Pearl",
+    "tableNote": "Valori de laborator pentru fiecare piatră, după metode ASTM. Sortimentele Sunny au un singur raport de laborator. Piatra naturală variază: verificați întotdeauna o mostră.",
+    "faq": [
+      {
+        "q": "Galala este marmură sau calcar?",
+        "a": "Galala este un calcar. Este vândut des ca „marmură Galala” pentru că se lustruiește ca marmura, dar geologic este un calcar compact și dens."
+      },
+      {
+        "q": "Care este cel mai ieftin: Galala, Sunny sau Sinai Pearl?",
+        "a": "Sunny este de obicei cel mai avantajos. Prețurile depind de sortiment, finisaj, format și cantitate; cereți-ne o ofertă pentru proiectul dumneavoastră."
+      },
+      {
+        "q": "Care este cel mai bun pentru exterior?",
+        "a": "Galala și Sunny absorb cel mai puțin apă, deci sunt cele mai simple alegeri la exterior. Dark Sinai Pearl este cel mai rezistent. Beige Sinai Pearl merge și la exterior, dar recomandăm impregnarea lui."
+      },
+      {
+        "q": "Sinai Pearl este același lucru cu Triesta?",
+        "a": "Da. Beige Sinai Pearl era vândut ca Triesta Beige, iar Dark Sinai Pearl ca Triesta Grey. S-au schimbat doar numele."
+      },
+      {
+        "q": "Pot primi mostre din toate trei?",
+        "a": "Da. Mostrele mici sunt gratuite; plătiți doar curierul. Cereți una de pe pagina oricărei pietre sau cereți-ne un set din toate trei."
+      }
+    ]
+  },
+  "finishGuide": {
+    "pageTitle": "Piatră șlefuită mat sau lustruită? | Wadi Degla",
+    "metaDescription": "Marmură, calcar și granit șlefuite mat sau lustruite: aspect, alunecare, uzură și ce finisaj alegeți pentru pardoseli, bucătării, băi și exterior.",
+    "heading": "Piatră șlefuită mat sau lustruită",
+    "intro": "Finisajul schimbă aspectul, atingerea și uzura unei pietre la fel de mult ca piatra însăși. Același bloc de Galala poate pleca din fabrica noastră lucios ca o oglindă, moale și mat sau suficient de aspru încât să mergeți pe el lângă o piscină.\n\nAcest ghid explică cele două finisaje între care cumpărătorii ezită cel mai des, șlefuit mat și lustruit, apoi finisajele texturate pe care le oferim pentru scări, fațade și pavaje exterioare și ce finisaj să folosiți unde.",
+    "swatchesTitle": "O piatră, toate finisajele",
+    "swatchesText": "Aceeași piatră, calcarul Galala, în fiecare finisaj pe care îl producem. Observați cum finisajele mate fac culoarea mai deschisă și mai moale, iar cele texturate scot în evidență desenul pietrei.",
+    "swatchesLink": "Vedeți {{name}} și finisajele sale",
+    "sections": [
+      {
+        "title": "Lustruit: lucios și intens",
+        "text": "Un finisaj lustruit se obține cu abrazivi tot mai fini, până când suprafața reflectă lumina ca o oglindă. Lustruirea intensifică culoarea și pune cel mai bine în valoare venele și desenul; de aceea showroom-urile și holurile de hotel îl iubesc.\n\nO suprafață lustruită este cea mai închisă, deci rezistă bine la pete. Dar poate fi alunecoasă când e udă, iar pe marmură și calcar acizii precum sucul de lămâie sau oțetul pot lăsa urme mate (corodări), mai vizibile pe luciu. Granitul lustruit este mult mai puțin sensibil la acizi, de aceea este alegerea clasică pentru blaturile de bucătărie."
+      },
+      {
+        "title": "Șlefuit mat: neted și fără luciu",
+        "text": "Un finisaj șlefuit mat se oprește înainte de ultimele etape ale lustruirii. Suprafața este perfect netedă și plană, dar mată sau satinată, fără reflexii. Culoarea pare mai deschisă și mai liniștită, iar venele mai blânde.\n\nPiatra șlefuită mat ascunde mult mai bine decât cea lustruită zgârieturile mici, urmele de trafic și corodările, și oferă mai multă aderență sub picior. De aceea este alegerea obișnuită pentru pardoselile circulate, băile și bucătăriile din marmură și calcar. Fiind ceva mai deschisă, câștigă de pe urma unei impregnări bune."
+      },
+      {
+        "title": "Șlefuit mat sau lustruit, pe scurt",
+        "text": "- Aspect: lustruitul este lucios și reflectă; șlefuitul mat este mat și moale.\n- Culoare: lustruitul pare mai închis și mai bogat; șlefuitul mat mai deschis și mai liniștit.\n- Aderență: lustruitul poate fi alunecos ud; șlefuitul mat aderă mai bine.\n- Zgârieturi și corodări: mai vizibile pe lustruit; șlefuitul mat le ascunde.\n- Pete: lustruitul le rezistă cel mai bine; șlefuitul mat are nevoie de impregnare.\n- Întreținere: lustruitul trebuie relustruit ca să-și păstreze luciul în zonele circulate; șlefuitul mat îmbătrânește mai frumos.\n- Potrivit pentru: lustruit pe pereți, pardoseli de prestigiu și blaturi din granit; șlefuit mat pe pardoseli circulate, în băi și bucătării din marmură sau calcar."
+      },
+      {
+        "title": "Finisaje texturate pentru scări, fațade și exterior",
+        "text": "- Periat: tratat cu perii abrazive pentru un aspect ușor texturat și patinat, plăcut sub picioarele goale.\n- Finisaj piele: o suprafață ușor texturată, cu un luciu discret, care ascunde amprentele și urmele de apă.\n- Antichizat: un aspect vechi, rulat, pentru un stil clasic sau rustic.\n- Sablat: o granulație fină și uniformă obținută cu nisip sub presiune; aderență bună pentru marginile piscinelor și terase.\n- Buciardat: o suprafață punctată obținută cu ciocanul buciardă; aderență puternică pentru pavaje exterioare, trepte și spații publice.\n- Flambat: o suprafață aspră obținută cu flacără intensă, mai ales pe granit; pentru pavaje exterioare, borduri și pavele.\n- Despicat: o față cioplită în relief pentru pereți decorativi și fațade."
+      },
+      {
+        "title": "Ce finisaj pentru ce loc?",
+        "text": "- Living-uri, holuri de hotel și pereți decorativi: lustruit, sau șlefuit mat pentru un aspect mai discret.\n- Pardoseli circulate în locuințe, magazine și birouri: șlefuit mat.\n- Băi și dușuri: șlefuit mat pe pereți; șlefuit mat, periat sau sablat pe pardoseală.\n- Blaturi de bucătărie: granit lustruit sau cu finisaj piele; șlefuit mat dacă alegeți marmură sau calcar.\n- Scări: șlefuit mat sau periat la interior; sablat sau buciardat la exterior.\n- Margini de piscină, terase și pavaje exterioare: sablat, buciardat sau flambat (granit).\n- Fațade: șlefuit mat sau sablat pentru un aspect curat; despicat pentru textură."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Piatra șlefuită mat este mai puțin alunecoasă decât cea lustruită?",
+        "a": "Da. O suprafață șlefuită mat are mai multă aderență decât una lustruită, mai ales udă. Pentru zone umede sau exterioare, alegeți un finisaj texturat precum sablat sau buciardat."
+      },
+      {
+        "q": "O pardoseală lustruită poate fi șlefuită mat mai târziu, sau invers?",
+        "a": "Da. Un restaurator de piatră poate șlefui mat pe loc o pardoseală lustruită sau poate lustrui una mată. Este o lucrare obișnuită de întreținere a pietrei naturale."
+      },
+      {
+        "q": "Care este cel mai bun finisaj pentru un blat de bucătărie?",
+        "a": "Granitul lustruit sau cu finisaj piele este cel mai tolerant: rezistă la pete, căldură și acizi. Dacă vreți marmură sau calcar, un finisaj șlefuit mat ascunde mai bine decât luciul urmele de lămâie, vin sau oțet."
+      },
+      {
+        "q": "Trebuie să îmi impregnez piatra?",
+        "a": "Impregnarea este recomandată pentru majoritatea pietrelor naturale, mai ales pentru finisajele mate și texturate și pentru pietrele mai absorbante. Refaceți-o cât de des recomandă producătorul substanței."
+      },
+      {
+        "q": "Pot primi mostre în finisaje diferite?",
+        "a": "Da. Mostrele mici sunt gratuite; plătiți doar curierul. Spuneți-ne ce finisaje vreți să comparați când cereți o mostră de pe pagina unei pietre."
+      }
+    ]
   }
 }

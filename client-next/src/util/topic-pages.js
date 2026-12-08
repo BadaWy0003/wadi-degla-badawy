@@ -71,8 +71,6 @@ export const TOPIC_PAGES = {
     table: true,
     guide: true,
     published: '2026-12-08',
-    // written in English and Arabic so far: the other language copies are noindex
-    langs: ['en', 'ar'],
     related: ['egyptianGranite', 'kerbstone', 'cobbles', 'buyGuide'],
   },
   limestoneCompare: {
@@ -82,7 +80,6 @@ export const TOPIC_PAGES = {
     table: true,
     guide: true,
     published: '2026-12-08',
-    langs: ['en', 'ar'],
     related: ['egyptianLimestone', 'galalaMarble', 'quarries', 'buyGuide'],
   },
   finishGuide: {
@@ -93,7 +90,6 @@ export const TOPIC_PAGES = {
     swatches: 'Galala',
     guide: true,
     published: '2026-12-08',
-    langs: ['en', 'ar'],
     related: ['limestoneCompare', 'graniteTypes', 'egyptianMarble', 'buyGuide'],
   },
   buyGuide: {

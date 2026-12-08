@@ -105,7 +105,6 @@ const STATIC_PAGES = [
     changeFrequency: 'monthly',
     topic: 'graniteTypes',
     files: TOPIC_FILES,
-    langs: ['en', 'ar'],
   },
   {
     path: '/guides/galala-vs-sunny-vs-sinai-pearl',
@@ -113,7 +112,6 @@ const STATIC_PAGES = [
     changeFrequency: 'monthly',
     topic: 'limestoneCompare',
     files: TOPIC_FILES,
-    langs: ['en', 'ar'],
   },
   {
     path: '/guides/honed-vs-polished',
@@ -121,7 +119,6 @@ const STATIC_PAGES = [
     changeFrequency: 'monthly',
     topic: 'finishGuide',
     files: TOPIC_FILES,
-    langs: ['en', 'ar'],
   },
   {
     path: '/quarries',
