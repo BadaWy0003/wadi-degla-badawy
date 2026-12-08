@@ -127,6 +127,7 @@ export async function GET() {
     '## Stone guides (articles)',
     '',
     `- [All stone guides](${page('/guides')})`,
+    `- [Granite or marble for kitchen countertops](${page('/guides/granite-vs-marble-countertops')}): ${firstSentence(topicText('en', 'countertopGuide.intro'))} Compares granite and marble for worktops (heat, stains, acids, finish, thickness) with lab results for Black Aswan, Red Aswan, Star Galaxy, Calacatta and more.`,
     `- [Natural stone for hotels and pools](${page('/guides/natural-stone-for-hotels-and-pools')}): ${firstSentence(topicText('en', 'hotelStone.intro'))} Which stones and finishes suit lobbies, rooms, bathrooms, restaurants and pool decks, with the stones of our Viva by Wyndham hotel projects.`,
     `- [Egyptian vs Italian marble](${page('/guides/egyptian-vs-italian-marble')}): ${firstSentence(topicText('en', 'marbleCompare.intro'))} Compares Galala, Sunny and Sinai Pearl with Calacatta, Arabescato and Botticino: look, lab results, uses and supply.`,
     `- [Honed vs polished stone](${page('/guides/honed-vs-polished')}): ${firstSentence(topicText('en', 'finishGuide.intro'))} Explains polished, honed, brushed, leather, antique, sandblasted, bush-hammered, flamed and split-face finishes and which to use where.`,

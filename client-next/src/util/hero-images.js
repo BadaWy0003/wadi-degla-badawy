@@ -21,6 +21,7 @@ export const MOBILE_HEROES = new Set([
   'finishes-hero',
   'marble-compare-hero',
   'hotels-hero',
+  'countertops-hero',
   'guides-hero', // Stone Guides page: the client's stone samples photo
 ]);
 
