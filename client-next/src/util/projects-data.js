@@ -68,7 +68,12 @@ export async function getProjects(lang = 'en') {
       country: pick(p.country?.name, lang),
       countryId: p.country?.id,
       description,
-      metaDescription: shorten(description),
+      // Google's description: the first paragraph (written to fit), only in a language the
+      // text is written in; the other languages keep their translated automatic one.
+      metaDescription:
+        lang === 'en' || (lang === 'ar' && p.description?.ar?.trim())
+          ? shorten(String(description).split(/\n\s*\n/)[0])
+          : '',
       thumbnail: p.thumbnail,
       images: (p.images || []).map((img) => ({ src: img.src, alt: img.alt })),
       materials: (p.materials || [])
