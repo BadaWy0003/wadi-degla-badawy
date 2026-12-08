@@ -26,6 +26,7 @@ import { productSlug } from '../../util/product-slugs';
 import Product from './Product';
 import NearImg from '../NearImg';
 import AddToQuote from '../Quote/AddToQuote';
+import ShareButton from '../ShareButton';
 import { trackEvent } from '../../util/analytics';
 import { cardImageProps, smallestStonePhoto, srcsetUrl } from '../../util/responsive-img';
 import { normalizeProducts } from '../../util/product-types';
@@ -241,6 +242,7 @@ export default function ProductDetails({ initialProduct = null, seo = null }) {
         <div className="spd-top">
           <div className="spd-media">
             <div className="spd-main">
+              <ShareButton title={heading} />
               {/* The page's main photo: loaded first, and width/height (most stone photos are 3:2)
                   reserve its space so the page doesn't jump when it appears */}
               <img

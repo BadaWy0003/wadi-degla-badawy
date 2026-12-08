@@ -97,6 +97,7 @@ html[dir='rtl'] .spd-crumb span[aria-hidden] {
 }
 
 .spd-main {
+  position: relative;
   border-radius: 20px;
   overflow: hidden;
   aspect-ratio: 4 / 3;
