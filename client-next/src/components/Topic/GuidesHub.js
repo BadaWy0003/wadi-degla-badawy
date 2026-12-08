@@ -8,7 +8,7 @@ import HeroPreload from '../HeroPreload';
 import { heroPhoneSrc } from '../../util/hero-images';
 import './TopicPage.css';
 
-export const GUIDES_HERO = '/Assets/Media/Hero/buy-guide-hero.webp';
+export const GUIDES_HERO = '/Assets/Media/Hero/guides-hero.webp';
 
 export default function GuidesHub({ lang }) {
   const c = (path) => topicText(lang, `common.${path}`);

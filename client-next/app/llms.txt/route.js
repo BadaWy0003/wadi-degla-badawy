@@ -119,7 +119,7 @@ export async function GET() {
     '',
     `- [Egyptian marble](${page('/egyptian-marble')}): ${firstSentence(topicText('en', 'egyptianMarble.intro'))}`,
     `- [Egyptian limestone](${page('/egyptian-limestone')}): ${firstSentence(topicText('en', 'egyptianLimestone.intro'))}`,
-    `- [Galala marble (Galala limestone)](${page('/galala-marble')}): ${firstSentence(topicText('en', 'galalaMarble.intro'))}`,
+    `- [Galala limestone (often called Galala marble)](${page('/galala-marble')}): ${firstSentence(topicText('en', 'galalaMarble.intro'))}`,
     `- [Egyptian granite](${page('/egyptian-granite')}): ${firstSentence(topicText('en', 'egyptianGranite.intro'))}`,
     `- [Imported marble](${page('/imported-marble')}): ${firstSentence(topicText('en', 'importedMarble.intro'))}`,
     `- [Imported granite](${page('/imported-granite')}): ${firstSentence(topicText('en', 'importedGranite.intro'))}`,
