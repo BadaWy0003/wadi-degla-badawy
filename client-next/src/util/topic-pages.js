@@ -10,6 +10,13 @@
 import { sitePhoto } from './site-content';
 
 // the stones compared in "Galala vs Sunny vs Sinai Pearl"
+// Egyptian vs Italian marble guide: our best-known Egyptian stones and the Italian marbles.
+const ITALIAN_MARBLES = /^(calacatta italy|calacatta viola|arabescato|botticino classico)$/i;
+const MARBLE_COMPARE =
+  /^(galala|galala extra|sunny light|beige sinai pearl|creamy white pearl|calacatta italy|calacatta viola|arabescato|botticino classico)$/i;
+// Hotels and pools guide: the stones of our hotel and resort projects (Viva by Wyndham...).
+const HOTEL_STONES =
+  /^(galala|sunny light|fantazia sunny|beige sinai pearl|creamy white pearl|melly grey|black aswan|new halayeb)$/i;
 const COMPARE_STONES = /^(galala|sunny|fantazia sunny|(beige|dark) sinai pearl)\b/i;
 
 export const TOPIC_PAGES = {
@@ -92,6 +99,30 @@ export const TOPIC_PAGES = {
     published: '2026-12-08',
     related: ['limestoneCompare', 'graniteTypes', 'egyptianMarble', 'buyGuide'],
   },
+  marbleCompare: {
+    slug: 'guides/egyptian-vs-italian-marble',
+    // Galala, Calacatta Italy, Sunny Light, Arabescato, Botticino (make-topic-heroes.js)
+    hero: '/Assets/Media/Hero/marble-compare-hero.webp',
+    products: (p) => MARBLE_COMPARE.test(String(p.name).trim()),
+    // projects that used Egyptian and Italian stone together first
+    projectIds: ['12', '11', '10', '16'],
+    table: true,
+    guide: true,
+    langs: ['en', 'ar'],
+    published: '2026-12-08',
+    related: ['egyptianLimestone', 'importedMarble', 'limestoneCompare', 'buyGuide'],
+  },
+  hotelStone: {
+    slug: 'guides/natural-stone-for-hotels-and-pools',
+    hero: '/Assets/Media/Hero/hotels-hero.webp', // Viva Tangerine by Wyndham, our project
+    products: (p) => HOTEL_STONES.test(String(p.name).trim()),
+    // the hotel and resort projects first, in this order
+    projectIds: ['1', '2', '15', '14', '13'],
+    guide: true,
+    langs: ['en', 'ar'],
+    published: '2026-12-08',
+    related: ['finishGuide', 'limestoneCompare', 'graniteTypes', 'projects', 'buyGuide'],
+  },
   buyGuide: {
     slug: 'buy-marble-from-egypt',
     hero: '/Assets/Media/Hero/buy-guide-hero.webp', // the client's loading-yard photo (2026-11-15)
@@ -160,6 +191,8 @@ export const CATEGORY_TOPIC = {
 // The Stone Guides page (/guides/, 2026-12-08): every guide, newest articles first. A guide with
 // `langs` is only listed (and indexed) in those languages.
 export const GUIDE_ORDER = [
+  'hotelStone',
+  'marbleCompare',
   'finishGuide',
   'limestoneCompare',
   'graniteTypes',
@@ -175,9 +208,11 @@ export const guideInLang = (key, lang) =>
   !TOPIC_PAGES[key].langs || TOPIC_PAGES[key].langs.includes(lang);
 
 // The stone guide linked from a stone's page: the comparison it is part of, else its
-// category's own article, else the finishes guide.
+// category's own article (Italian marbles: Egyptian vs Italian), else the finishes guide.
 const CATEGORY_GUIDE = { 'Egyptian Granite': 'graniteTypes' };
 export const stoneGuide = (product) =>
   product.type === 'Egyptian Limestone' && COMPARE_STONES.test(String(product.name).trim())
     ? 'limestoneCompare'
-    : CATEGORY_GUIDE[product.type] || 'finishGuide';
+    : ITALIAN_MARBLES.test(String(product.name).trim())
+      ? 'marbleCompare'
+      : CATEGORY_GUIDE[product.type] || 'finishGuide';

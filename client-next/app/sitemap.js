@@ -114,6 +114,22 @@ const STATIC_PAGES = [
     files: TOPIC_FILES,
   },
   {
+    path: '/guides/egyptian-vs-italian-marble',
+    priority: 0.8,
+    changeFrequency: 'monthly',
+    topic: 'marbleCompare',
+    langs: ['en', 'ar'],
+    files: TOPIC_FILES,
+  },
+  {
+    path: '/guides/natural-stone-for-hotels-and-pools',
+    priority: 0.8,
+    changeFrequency: 'monthly',
+    topic: 'hotelStone',
+    langs: ['en', 'ar'],
+    files: TOPIC_FILES,
+  },
+  {
     path: '/guides/honed-vs-polished',
     priority: 0.8,
     changeFrequency: 'monthly',

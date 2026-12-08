@@ -127,6 +127,8 @@ export async function GET() {
     '## Stone guides (articles)',
     '',
     `- [All stone guides](${page('/guides')})`,
+    `- [Natural stone for hotels and pools](${page('/guides/natural-stone-for-hotels-and-pools')}): ${firstSentence(topicText('en', 'hotelStone.intro'))} Which stones and finishes suit lobbies, rooms, bathrooms, restaurants and pool decks, with the stones of our Viva by Wyndham hotel projects.`,
+    `- [Egyptian vs Italian marble](${page('/guides/egyptian-vs-italian-marble')}): ${firstSentence(topicText('en', 'marbleCompare.intro'))} Compares Galala, Sunny and Sinai Pearl with Calacatta, Arabescato and Botticino: look, lab results, uses and supply.`,
     `- [Honed vs polished stone](${page('/guides/honed-vs-polished')}): ${firstSentence(topicText('en', 'finishGuide.intro'))} Explains polished, honed, brushed, leather, antique, sandblasted, bush-hammered, flamed and split-face finishes and which to use where.`,
     `- [Galala vs Sunny vs Sinai Pearl](${page('/guides/galala-vs-sunny-vs-sinai-pearl')}): ${firstSentence(topicText('en', 'limestoneCompare.intro'))} Compares colour, lab results and best uses of the 7 selections (Galala, Galala Extra, Sunny Light, Sunny Dark, Fantazia Sunny, Beige and Dark Sinai Pearl).`,
     `- [Egyptian granite types](${page('/guides/egyptian-granite-types')}): ${firstSentence(topicText('en', 'graniteTypes.intro'))} Includes a table of lab results (density, water absorption, compressive and flexural strength) for each granite.`,

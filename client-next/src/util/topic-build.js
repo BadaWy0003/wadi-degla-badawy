@@ -72,8 +72,14 @@ export async function topicData(lang, key) {
   const products = cards(page.products);
   const alsoProducts = cards(page.alsoProducts); // second group, e.g. limestones on Egyptian marble
   const ids = new Set([...products, ...alsoProducts].map((p) => p.id));
+  // `projectIds`: those projects first, in that order, then the others that used the stones
+  const first = page.projectIds || [];
   const used = projects
-    .filter((p) => p.materials.some((m) => ids.has(m.id)))
+    .filter((p) => first.includes(String(p.id)) || p.materials.some((m) => ids.has(m.id)))
+    .sort((a, b) => {
+      const rank = (p) => (first.includes(String(p.id)) ? first.indexOf(String(p.id)) : first.length);
+      return rank(a) - rank(b);
+    })
     .slice(0, 8)
     .map(({ id, name, city, country, thumbnail }) => ({ id, name, city, country, thumbnail }));
   // comparison table of a stone guide: the topic's stones with their colour, origin and lab
