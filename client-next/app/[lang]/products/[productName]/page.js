@@ -7,7 +7,7 @@ import {
   getProductDetailsMap,
 } from '../../../../src/util/product-slugs';
 import ProductDetails from '../../../../src/components/Products/ProductDetails';
-import { TOPIC_PAGES, CATEGORY_GUIDE, guideInLang } from '../../../../src/util/topic-pages';
+import { TOPIC_PAGES, stoneGuide, guideInLang } from '../../../../src/util/topic-pages';
 import { topicText } from '../../../../src/util/topic-content';
 import {
   productDetailsView,
@@ -105,6 +105,7 @@ export default async function ProductDetailsPage(props) {
       getProductDetailsMap(),
     ]);
     const details = productDetailsView(lang, product, detailsMap[product.id]);
+    const guideKey = stoneGuide(product);
     const generated = productIntro(lang, product);
     seo = {
       heading: productHeading(lang, product),
@@ -115,10 +116,10 @@ export default async function ProductDetailsPage(props) {
       typeLabel: productTypeLabel(lang, product.type),
       // the category's stone guide (e.g. "Egyptian granite types"), when written in this language
       guide:
-        CATEGORY_GUIDE[product.type] && guideInLang(CATEGORY_GUIDE[product.type], lang)
+        guideKey && guideInLang(guideKey, lang)
           ? {
-              href: `/${TOPIC_PAGES[CATEGORY_GUIDE[product.type]].slug}/`,
-              label: topicText(lang, `${CATEGORY_GUIDE[product.type]}.heading`),
+              href: `/${TOPIC_PAGES[guideKey].slug}/`,
+              label: topicText(lang, `${guideKey}.heading`),
               read: topicText(lang, 'common.guidesRead'),
             }
           : null,

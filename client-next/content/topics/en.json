@@ -400,5 +400,57 @@
         "a": "Yes. Small samples are free; you only pay the courier. You can request one from any stone page."
       }
     ]
+  },
+  "limestoneCompare": {
+    "pageTitle": "Galala vs Sunny vs Sinai Pearl Limestone | Wadi Degla",
+    "metaDescription": "Compare Egypt's three best-known beige limestones: Galala, Sunny and Sinai Pearl. Colour, lab results, uses and which one to choose for your project.",
+    "heading": "Galala vs Sunny vs Sinai Pearl",
+    "intro": "Galala, Sunny and Sinai Pearl are the three Egyptian beige limestones buyers ask us about most. From a distance they look alike, but they differ in colour, pattern, density and water absorption, and those differences decide which one suits your floor, wall or facade.\n\nThis guide compares all seven selections we export, using the same lab figures shown on each stone's page and spec sheet. Galala and Beige Sinai Pearl come from Wadi Degla's own quarries.",
+    "sections": [
+      {
+        "title": "Galala: the calm, even cream-beige",
+        "text": "Galala is the best-known Egyptian limestone. It is a cream-beige stone with a fine, even texture and few veins, quarried in the Galala Mountains near the Gulf of Suez, where Wadi Degla opened its first quarry in 1980. Galala Extra is the top selection: the most uniform colour and the cleanest surface.\n\nGalala is dense (2,675 kg/m³) and absorbs very little water (0.17%; Galala Extra 0.12%), the lowest of the three families. Its calm, consistent colour makes it a favourite for large floors, hotel lobbies, malls and villas, where an even look across thousands of square metres matters. Although it is a limestone, it is still often sold as \"Galala marble\"."
+      },
+      {
+        "title": "Sunny: warm beige with natural markings",
+        "text": "Sunny is one of the most widely used Egyptian limestones and usually the most cost-effective of the three. Its warm beige background carries visible natural markings, so it looks livelier than Galala. It comes in three selections: Sunny Light (soft light beige), Sunny Dark (a deeper beige) and Fantazia Sunny (a varied, more patterned look).\n\nThe three Sunny selections are the same stone and share one set of lab results: 2,618 kg/m³ and 0.29% water absorption. Sunny suits floors, wall cladding, stairs and window sills in homes, hotels and commercial projects where budget counts and a natural, characterful surface is welcome."
+      },
+      {
+        "title": "Sinai Pearl: light beige or modern grey",
+        "text": "Sinai Pearl, formerly sold as Triesta, comes in two colours. Beige Sinai Pearl is a light beige with a lightly patterned surface and subtle veining: one of our best-selling stones, chosen by distributors and architects in the United Kingdom, Australia, the United States and across Europe. Dark Sinai Pearl is its grey-beige selection, with a cooler, more modern feel.\n\nDark Sinai Pearl has the highest strength in this comparison (137 MPa compressive, 38.8 Ha abrasion resistance). Beige Sinai Pearl absorbs more water (1.31%) than Galala or Sunny, so we recommend sealing it in wet areas such as bathrooms, pool surrounds and outdoor paving."
+      },
+      {
+        "title": "What they have in common",
+        "text": "- All three are Egyptian limestones, not marbles, even though the trade often calls them \"Egyptian marble\".\n- All are rated for medium foot traffic: homes, hotel lobbies, shops and restaurants.\n- All are supplied as blocks, slabs and tiles, in standard sizes of 30×60, 40×40, 60×60 and 60×120 cm, and thicknesses from 1 to 8 cm.\n- All can be polished, honed, brushed, sandblasted, bush-hammered, antique or split-face finished.\n- All are used for floors, wall cladding, exterior cladding, staircases and window sills."
+      },
+      {
+        "title": "Which one should you choose?",
+        "text": "- A large, uniform floor (hotel, mall, villa): Galala or Galala Extra.\n- The best value for floors and walls: Sunny Light or Sunny Dark.\n- A lively, patterned look: Fantazia Sunny.\n- A light, soft beige with subtle veining: Beige Sinai Pearl.\n- A modern grey-beige, or the strongest option for busy areas: Dark Sinai Pearl.\n- Exterior cladding: any of them; choose Galala or Sunny where water is a concern, or seal Beige Sinai Pearl.\n- For an even colour on a big project, order the whole quantity in one batch and ask us for slabs from the same block."
+      }
+    ],
+    "tableTitle": "Compare Galala, Sunny and Sinai Pearl",
+    "tableNote": "Lab values per stone, tested to ASTM methods. The Sunny selections share one lab report. Natural stone varies: always check a sample.",
+    "faq": [
+      {
+        "q": "Is Galala marble or limestone?",
+        "a": "Galala is a limestone. It is often sold as \"Galala marble\" because it takes a polish like marble, but geologically it is a compact, dense limestone."
+      },
+      {
+        "q": "Which is cheapest: Galala, Sunny or Sinai Pearl?",
+        "a": "Sunny is usually the most cost-effective. Prices depend on the selection, the finish, the size and the quantity, so ask us for a quote for your project."
+      },
+      {
+        "q": "Which is best for outdoor use?",
+        "a": "Galala and Sunny absorb the least water, so they are the easiest choices outdoors. Dark Sinai Pearl is the strongest. Beige Sinai Pearl works outdoors too, but we recommend sealing it."
+      },
+      {
+        "q": "Is Sinai Pearl the same as Triesta?",
+        "a": "Yes. Beige Sinai Pearl was sold as Triesta Beige and Dark Sinai Pearl as Triesta Grey. Only the names changed."
+      },
+      {
+        "q": "Can I get samples of all three?",
+        "a": "Yes. Small samples are free; you only pay the courier. Request one from any stone's page, or ask us for a set of all three."
+      }
+    ]
   }
 }

@@ -108,6 +108,14 @@ const STATIC_PAGES = [
     langs: ['en', 'ar'],
   },
   {
+    path: '/guides/galala-vs-sunny-vs-sinai-pearl',
+    priority: 0.8,
+    changeFrequency: 'monthly',
+    topic: 'limestoneCompare',
+    files: TOPIC_FILES,
+    langs: ['en', 'ar'],
+  },
+  {
     path: '/quarries',
     blocks: ['quarries'],
     priority: 0.8,
