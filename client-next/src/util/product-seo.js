@@ -141,7 +141,10 @@ function offerSentence(lang, details) {
         : 'productDetails.metaFormsSlabsTiles'
       : '';
   if (!key || !thickness) return '';
-  return fill(t(lang, 'productDetails.metaOffer'), { forms: t(lang, key), thickness });
+  return fill(t(lang, 'productDetails.metaOffer'), {
+    forms: t(lang, key),
+    thickness: localDecimals(lang, thickness),
+  });
 }
 
 export function productMetaDescription(lang, product, details) {
@@ -276,14 +279,23 @@ const ICON_FOR = {
 const enAr = (lang, field) =>
   (lang === 'ar' && field?.ar?.trim() ? field.ar : field?.en || '').trim();
 
+// "1.2–8" -> "1,2–8" in the languages that write decimals with a comma (thicknesses are typed
+// with a point in the admin panel)
+const COMMA_DECIMALS = ['fr', 'es', 'de', 'it', 'ro', 'ru', 'sq'];
+const localDecimals = (lang, text) =>
+  COMMA_DECIMALS.includes(lang) ? String(text).replace(/(\d)\.(\d)/g, '$1,$2') : String(text);
+
 // What the product page shows from the details, in the page's language. null if nothing.
 // "1–8" (en dash or hyphen) -> ['1', ..., '8']; "2, 3" -> ['2', '3']; at most 12 values
 function thicknessList(text) {
   const out = [];
   for (const part of String(text || '').split(/[,;/]+/)) {
-    const range = part.trim().match(/^(\d+)\s*[–-]\s*(\d+)$/);
+    // "1.2–8" -> 1.2, 2, 3 … 8
+    const range = part.trim().match(/^(\d+(?:\.\d+)?)\s*[–-]\s*(\d+)$/);
     if (range) {
-      for (let n = Number(range[1]); n <= Number(range[2]) && out.length < 12; n += 1) out.push(String(n));
+      const from = Number(range[1]);
+      if (!Number.isInteger(from)) out.push(range[1]);
+      for (let n = Math.ceil(from); n <= Number(range[2]) && out.length < 12; n += 1) out.push(String(n));
     } else if (part.trim()) out.push(part.trim());
   }
   return [...new Set(out)].slice(0, 12);
@@ -305,7 +317,7 @@ export function productDetailsView(lang, product, details) {
   );
   // floor traffic the stone is rated for (heavy / light, from the client's test sheet)
   add(k('specTraffic'), details.traffic ? k(`traffic_${details.traffic}`) : '');
-  add(k('specThickness'), details.thicknesses ? `${details.thicknesses} cm` : '');
+  add(k('specThickness'), details.thicknesses ? `${localDecimals(lang, details.thicknesses)} cm` : '');
   add(k('specSizes'), details.sizes);
   const tech = TECH.filter(([key]) => typeof details.tech?.[key] === 'number').map(
     ([key, label, unit, method]) => ({

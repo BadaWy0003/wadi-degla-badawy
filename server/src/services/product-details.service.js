@@ -202,6 +202,28 @@ ProductDetailsService.setLimestoneMedium = async () => {
   console.log(`[stone-details] limestone medium traffic set on ${updated} stones`);
 };
 
+// One-time job (owner, 2026-12-08, flag site_meta/news.marbleThicknessAt): every marble and
+// limestone (Egyptian Marble, Egyptian Limestone, Imported Marble, and the one-off "Egyptian
+// Emperador"/"Egyptian Onyx" categories) gets the thicknesses "1.2–8" (cm); granites keep "1–8".
+const MARBLE_TYPES = ['Egyptian Marble', 'Egyptian Limestone', 'Imported Marble', 'Egyptian Emperador', 'Egyptian Onyx'];
+ProductDetailsService.setMarbleThickness = async () => {
+  const meta = await SiteMeta.get();
+  if (meta.marbleThicknessAt) return;
+  const products = await materialsCol().get();
+  let updated = 0;
+  for (const product of products.docs) {
+    if (!MARBLE_TYPES.includes(String(product.data().type || '').trim())) continue;
+    const ref = detailsCol().doc(product.id);
+    const doc = await ref.get();
+    if (doc.exists && doc.data().thicknesses === '1.2–8') continue;
+    await ref.set({ thicknesses: '1.2–8', updatedAt: Date.now(), updatedBy: 'marble thickness' }, { merge: true });
+    updated += 1;
+  }
+  await SiteMeta.set({ marbleThicknessAt: Date.now() });
+  if (updated) await SiteMeta.markChanged('marble and limestone thickness');
+  console.log(`[stone-details] thickness 1.2–8 set on ${updated} marble/limestone stones`);
+};
+
 // One-time job (owner, 2026-11-29, flag site_meta/news.importedTechAt): the technical data of
 // the imported stones from the client's "Imported Marble & Granite Technical Data Sheets" (v4,
 // published reference values per stone; server/src/data/imported-tech-2026-11-29.json, by

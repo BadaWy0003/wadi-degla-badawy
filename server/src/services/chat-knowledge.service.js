@@ -146,7 +146,7 @@ function build({ stones, site, projects }) {
     `PARTNERS WITH PROJECTS ON THE WEBSITE: ${PARTNERS}.`,
     `CONTACT: WhatsApp and phone ${c.mainPhone}; email ${c.emailInfo}, export ${c.emailExport}, sales ${c.emailSales}. Address: ${t('contactInfo.addressLine')}. Office hours ${days}, ${c.openHour}:00–${c.closeHour}:00 Cairo time.`,
     // the export terms are in the buying guide's FAQ below (same answers as the Exports page)
-    `FORMS: slabs, cut-to-size tiles, blocks. Thickness 1 to 8 cm. Custom sizes cut to drawings. Finishes on the website: polished, honed, brushed, flamed, tumbled, bush-hammered, sandblasted and custom.`,
+    `FORMS: slabs, cut-to-size tiles, blocks. Thickness 1.2 to 8 cm for marble and limestone, 1 to 8 cm for granite. Custom sizes cut to drawings. Finishes on the website: polished, honed, brushed, flamed, tumbled, bush-hammered, sandblasted and custom.`,
     `PACKING: ${clean(t('packing.woodenBundleText'), 220)} ${clean(t('packing.woodenCratesText'), 160)}`,
     `FAQ:\n${faq.map((x) => `Q: ${clean(x.q, 120)} A: ${clean(x.a, 260)}`).join('\n')}`,
     projectLines.length ? `PROJECTS (name, place, stones):\n${projectLines.join('\n')}` : '',
