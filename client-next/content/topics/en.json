@@ -505,5 +505,107 @@
         "a": "Yes. Small samples are free; you only pay the courier. Tell us which finishes you would like to compare when you request a sample from a stone's page."
       }
     ]
+  },
+  "marbleCompare": {
+    "pageTitle": "Egyptian vs Italian Marble: How They Compare | Wadi Degla",
+    "metaDescription": "Egyptian stone vs Italian marble: Galala, Sunny and Sinai Pearl against Calacatta, Arabescato and Botticino. Look, lab results, uses and supply compared.",
+    "heading": "Egyptian vs Italian marble",
+    "intro": "Buyers often ask us whether to choose Egyptian or Italian marble. Both are natural stones with a long history, but they are not quite the same kind of stone, they look different, and they suit different projects and budgets.\n\nThis guide compares Egypt's best-known stones (Galala, Sunny, Sinai Pearl and Creamy White Pearl) with the Italian marbles we supply (Calacatta, Calacatta Viola, Arabescato and Botticino), using the figures shown on each stone's page. Wadi Degla quarries its own stone in Egypt and supplies the Italian marbles from partner quarries, so you can compare both with one supplier.",
+    "sections": [
+      {
+        "title": "What is sold as \"Egyptian marble\"?",
+        "text": "Most of the stone traded as Egyptian marble, such as Galala, Sunny, Sinai Pearl and Creamy White Pearl, is geologically a dense limestone. It takes a polish like marble, which is why the stone trade has always called it marble. Egypt also has true marbles, such as Emperador and the famous Egyptian alabaster. On our website the limestones are listed under Egyptian limestone, so you always know what you are buying.\n\nThe Italian marbles are true marbles: limestone that was recrystallised deep underground by heat and pressure. Calacatta and Arabescato come from the Carrara area in Tuscany, Calacatta Viola from the Apuan Alps in Tuscany, and Botticino from Brescia in northern Italy."
+      },
+      {
+        "title": "Look: calm cream-beige or white with bold veins",
+        "text": "Egyptian stones are warm cream, beige and grey stones with a fine, even texture and few veins. Their great strength is consistency: Galala or Sunny Light look the same across thousands of square metres, which is what large floors need.\n\nThe famous Italian whites are the opposite. Calacatta and Arabescato have bright white backgrounds with bold grey veins, and Calacatta Viola has dramatic violet-burgundy veins. Every slab is different, and they are often book-matched (two slabs opened like a book) for feature walls. Botticino, a cream-beige marble with fine veins, is the Italian marble closest in colour to Egyptian beige."
+      },
+      {
+        "title": "Lab results: closer than you might think",
+        "text": "In the lab the two families are close. Most of the stones in the table below absorb well under 0.5% of water and resist between about 75 and 135 MPa in compression. Galala absorbs 0.17% of water, against 0.10% for Calacatta Italy and 0.14% for Arabescato; Galala resists 121 MPa in compression, Arabescato 133 MPa and Botticino 75 MPa.\n\nAll of them are calcium-based stones, so all of them can be marked by acids such as lemon juice or vinegar, and all of them benefit from a good sealer. If you need a stone that ignores acids and heat, for example on a busy kitchen worktop, choose granite."
+      },
+      {
+        "title": "Which one where?",
+        "text": "- Large floors in hotels, malls, offices and villas: Egyptian limestone such as Galala or Sunny Light, for an even colour across the whole floor. All our Egyptian limestones are rated for medium traffic: hotel lobbies, shops and restaurants.\n- Facades and outdoor walls: Egyptian limestone, which we also supply in textured finishes (sandblasted, bush-hammered, split face) for outdoor use.\n- Feature walls, reception desks, bathrooms and statement floors: Calacatta, Arabescato or Calacatta Viola, often book-matched.\n- Vanity tops and worktops with a marble look: Calacatta or Arabescato, honed and sealed. For the toughest worktop, choose granite.\n- Both together: many projects use an Egyptian limestone for the main floors and an Italian marble for feature areas. Oriana Villas in Cairo combined Sunny Light and Dark Sinai Pearl with Arabescato and Calacatta Italy, and Mivida Business Buildings combined Beige Sinai Pearl with Calacatta Italy."
+      },
+      {
+        "title": "Budget, quantities and supply",
+        "text": "The famous Italian whites such as Calacatta are among the most sought-after marbles in the world, and their best slabs are priced accordingly. Egyptian limestones are usually the more budget-friendly choice for large areas, and Egypt's quarries can supply them in large, consistent quantities.\n\nWadi Degla quarries Egyptian stone and cuts and finishes it in its own factories, in many finishes. The Italian marbles come from partner quarries as slabs, and each block is different, so for a feature wall ask for photos of the actual slabs before you confirm. Both can be ordered from us, so one supplier handles the whole project."
+      }
+    ],
+    "tableTitle": "Egyptian and Italian stones compared",
+    "tableNote": "Egyptian stones: lab tests to ASTM methods. Italian marbles: published reference values. Natural stone varies: always check a sample.",
+    "faq": [
+      {
+        "q": "Is Galala marble or limestone?",
+        "a": "Galala is a dense limestone. It takes a polish like marble, so it has always been sold as \"Galala marble\", but geologically it is limestone."
+      },
+      {
+        "q": "Is Italian marble better than Egyptian marble?",
+        "a": "Neither is better in general. Choose Italian marble for bright white stone with bold veins, and Egyptian stone for a calm, even beige across large floors, facades and outdoor areas. Their lab values are close."
+      },
+      {
+        "q": "Which Egyptian stone is closest to Calacatta?",
+        "a": "No Egyptian stone has Calacatta's bright white background with bold veins. For a light Egyptian stone, Creamy White Pearl and Galala Extra are the closest; for the Calacatta look itself, choose the Italian marble."
+      },
+      {
+        "q": "Can I order Egyptian and Italian stone together?",
+        "a": "Yes. Besides our Egyptian stone we supply imported marble and granite from partner quarries, so a whole project can be sourced from one supplier."
+      },
+      {
+        "q": "Can I see samples of both?",
+        "a": "Yes. Small samples are free; you only pay the courier. Request a sample from any stone's page."
+      }
+    ]
+  },
+  "hotelStone": {
+    "pageTitle": "Natural Stone for Hotels and Pools | Wadi Degla",
+    "metaDescription": "Which marble, limestone and granite to use in hotel lobbies, rooms, bathrooms and around pools, which finishes give grip, and the hotels we have supplied.",
+    "heading": "Natural stone for hotels and pools",
+    "intro": "Hotels ask more of stone than almost any other building: thousands of guests a day in the lobby, wet floors in bathrooms and spas, bare feet, sun and pool water outside, and one consistent look across hundreds of rooms.\n\nThis guide explains which stones and finishes work in each part of a hotel or resort, based on the stone we have supplied to hotel projects such as Viva Miches, Viva Dominicus Palace and Viva Tangerine by Wyndham in the Caribbean.",
+    "sections": [
+      {
+        "title": "Lobbies, corridors and restaurants",
+        "text": "These are the largest and busiest floors in a hotel, with guests, luggage trolleys and cleaning every day. Choose a dense stone with an even colour, so the floor looks the same from the entrance to the lifts. Egyptian limestones such as Sunny Light, Galala and Beige Sinai Pearl are rated for medium traffic, which covers hotel lobbies, shops and restaurants. For entrances, ramps and the busiest routes, granite such as Black Aswan or New Halayeb, rated for heavy traffic, is the toughest choice.\n\nPolished stone gives the classic lobby shine and shows the stone's colour at its richest. Honed stone hides wear paths and is the safer choice for floors that are mopped often."
+      },
+      {
+        "title": "Guest rooms and bathrooms",
+        "text": "In rooms and bathrooms the stone is seen up close and touched every day: floors, vanity tops, shower walls and window sills. In our Viva by Wyndham projects, Sunny Light, Creamy White Pearl and Beige Sinai Pearl were used for exactly these areas.\n\n- Bathroom and shower floors: honed or sandblasted, for grip when wet.\n- Walls, vanity tops and sills: polished or honed.\n- Seal marble and limestone, and clean them with a pH-neutral cleaner: acidic products can leave dull marks."
+      },
+      {
+        "title": "Pool decks and outdoor terraces",
+        "text": "Around a pool the stone has to give grip under wet bare feet, stay comfortable in the sun and live with water every day.\n\n- Choose a textured finish: sandblasted or bush-hammered limestone, or flamed granite. Never use a polished finish around a pool.\n- Light stones such as Galala, Sunny Light or Creamy White Pearl stay cooler under the sun than dark ones.\n- Choose a dense stone with low water absorption, and seal it. Pool water, chemicals and salt can mark marble and limestone more easily than granite, so rinse the deck with fresh water.\n- The pool edge (coping) can be made in the same stone with a rounded edge, cut to size in our factories."
+      },
+      {
+        "title": "Facades, stairs and gardens",
+        "text": "- Facades: Egyptian limestone in honed, sandblasted or split-face finishes, the classic look of resorts in warm climates.\n- Outdoor stairs: bush-hammered limestone or flamed granite treads, for grip in rain and by the pool.\n- Paths, driveways and landscaping: granite paving, cobbles and kerbstones, which take heavy use and weather best."
+      },
+      {
+        "title": "Planning a hotel order",
+        "text": "- Approve a sample of each stone and finish; for large floors, ask for photos of the production before shipping.\n- Order each area from one selection, and add spare stone (about 5–10%) for cutting and future repairs.\n- Allow 3–4 weeks of production for standard tiles and slabs, and 6–8 weeks for large or cut-to-size projects.\n- The minimum order is one 20-foot container, and you can mix stones, sizes and finishes in the same container.\n- Tiles travel in wooden crates and slabs in wooden bundles, so they reach site safely."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is the best stone for a pool deck?",
+        "a": "A light-coloured, dense stone in a textured finish: sandblasted or bush-hammered limestone such as Galala, Sunny or Sinai Pearl, or flamed granite. Seal it and rinse it with fresh water."
+      },
+      {
+        "q": "Is limestone suitable for a hotel lobby?",
+        "a": "Yes. Our Egyptian limestones are rated for medium traffic, which covers hotel lobbies, shops and restaurants. For entrances and the busiest routes, granite is rated for heavy traffic."
+      },
+      {
+        "q": "Which finish is the least slippery?",
+        "a": "Textured finishes such as sandblasted, bush-hammered and flamed give the most grip; honed gives more grip than polished. If your project needs a specific slip rating, tell us and we will advise which stone and finish to test."
+      },
+      {
+        "q": "Have you supplied hotels before?",
+        "a": "Yes. We supplied Viva Miches, Viva Dominicus Palace and Viva Tangerine by Wyndham in the Caribbean, and resort projects in Egypt such as Murano Ain Sokhna and Mountain View Ras El-Hekma."
+      },
+      {
+        "q": "Can you cut stone to our drawings?",
+        "a": "Yes. We supply standard sizes, and our factories can cut custom dimensions to your drawings, including steps, sills and pool coping."
+      }
+    ]
   }
 }

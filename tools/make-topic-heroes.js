@@ -34,6 +34,14 @@ const HEROES = {
     'Tiger Skin',
   ],
   // the "Honed vs polished" guide (2026-12-08): one stone in five finishes ("Stone:Finish")
+  // Egyptian vs Italian marble guide (2026-12-08): Egyptian stones and Italian marbles side by side
+  'marble-compare-hero': [
+    'Galala:Polished',
+    'Calacatta Italy',
+    'Sunny Light:Polished',
+    'Arabescato',
+    'Botticino Classico',
+  ],
   'finishes-hero': [
     'Galala:Polished',
     'Galala:Honed',
