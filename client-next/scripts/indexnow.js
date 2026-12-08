@@ -44,14 +44,38 @@ const changedUrls = (oldXml, newXml) => {
   return out;
 };
 
+const wait = (ms) => new Promise((r) => setTimeout(r, ms));
+
+// IndexNow checks the key file when the list arrives: right after a deploy the old machine
+// may still answer (the first send, 2026-12-08, got 403 "key not valid"). So wait until the
+// key file is live (up to 3 minutes), and retry a 403 once a minute later.
+async function keyIsLive() {
+  for (let i = 0; i < 18; i++) {
+    try {
+      const res = await fetch(`${SITE}/${KEY}.txt`, { headers: { 'Cache-Control': 'no-cache' } });
+      if (res.ok && (await res.text()).trim() === KEY) return true;
+    } catch {}
+    await wait(10000);
+  }
+  return false;
+}
+
 async function send(urls) {
+  if (!(await keyIsLive())) return console.log('[indexnow] key file not live, skipped');
   for (let i = 0; i < urls.length; i += 10000) {
     const urlList = urls.slice(i, i + 10000);
-    const res = await fetch(ENDPOINT, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json; charset=utf-8' },
-      body: JSON.stringify({ host: HOST, key: KEY, keyLocation: `${SITE}/${KEY}.txt`, urlList }),
-    });
+    const post = () =>
+      fetch(ENDPOINT, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json; charset=utf-8' },
+        body: JSON.stringify({ host: HOST, key: KEY, keyLocation: `${SITE}/${KEY}.txt`, urlList }),
+      });
+    let res = await post();
+    if (res.status === 403) {
+      await wait(60000);
+      res = await post();
+    }
+    // 200 = received, 202 = received (key check pending); 403 = key not valid, 422 = wrong host
     console.log(`[indexnow] sent ${urlList.length} addresses: ${res.status}`);
   }
 }
