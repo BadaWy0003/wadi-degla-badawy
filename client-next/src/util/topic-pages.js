@@ -133,7 +133,6 @@ export const TOPIC_PAGES = {
     projectIds: ['1', '12', '10'],
     table: true,
     guide: true,
-    langs: ['en', 'ar'],
     published: '2026-12-08',
     related: ['graniteTypes', 'marbleCompare', 'finishGuide', 'egyptianGranite', 'buyGuide'],
   },
