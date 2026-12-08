@@ -1,0 +1,16 @@
+name: IndexNow (send pages)
+
+# Manual only (2026-12-08): sends the live website's pages to IndexNow (Bing, Yandex…) without
+# rebuilding the website (about 30 seconds of build time). "all" sends every page in the
+# sitemap; normally the website deploy sends only the changed pages by itself.
+on:
+  workflow_dispatch:
+
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Send every page
+        working-directory: client-next
+        run: node scripts/indexnow.js send none --all
