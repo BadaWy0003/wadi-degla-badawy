@@ -121,6 +121,14 @@ const STATIC_PAGES = [
     files: TOPIC_FILES,
   },
   {
+    path: '/guides/granite-vs-marble-countertops',
+    priority: 0.8,
+    changeFrequency: 'monthly',
+    topic: 'countertopGuide',
+    langs: ['en', 'ar'],
+    files: TOPIC_FILES,
+  },
+  {
     path: '/guides/natural-stone-for-hotels-and-pools',
     priority: 0.8,
     changeFrequency: 'monthly',

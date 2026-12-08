@@ -42,6 +42,8 @@ const HEROES = {
     'Arabescato',
     'Botticino Classico',
   ],
+  // Granite or marble for kitchen countertops guide (2026-12-08)
+  'countertops-hero': ['Black Aswan', 'Kashmir White', 'Red Aswan', 'Star Galaxy', 'Calacatta Italy'],
   'finishes-hero': [
     'Galala:Polished',
     'Galala:Honed',

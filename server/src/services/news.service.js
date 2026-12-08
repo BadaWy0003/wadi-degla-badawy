@@ -175,4 +175,32 @@ NewsService.importExisting = async (by) => {
   return { imported: importArticles.length };
 };
 
+// One-time (owner, 2026-12-08): the Arabic title and text of the 7 articles
+// (data/news-arabic-2026-12-08.json, translations of the English). Only empty fields are
+// filled; with them the Arabic article pages become indexable at the next publish.
+NewsService.addArabicTexts = async () => {
+  const meta = await SiteMeta.get();
+  if (meta.newsArabicAt) return;
+  const texts = require('../data/news-arabic-2026-12-08.json');
+  let changed = 0;
+  for (const [id, add] of Object.entries(texts)) {
+    const ref = newsCollection().doc(id);
+    const doc = await ref.get();
+    if (!doc.exists) continue;
+    const article = doc.data();
+    const update = {};
+    for (const field of ['title', 'content']) {
+      const now = article[field] || {};
+      if (add[field]?.ar && !String(now.ar || '').trim()) update[field] = { ...now, ar: add[field].ar };
+    }
+    if (Object.keys(update).length) {
+      await ref.set({ ...update, updatedAt: Date.now(), updatedBy: 'arabic texts' }, { merge: true });
+      changed += 1;
+    }
+  }
+  await SiteMeta.set({ newsArabicAt: Date.now() });
+  if (changed) await SiteMeta.markChanged('news arabic texts');
+  console.log(`[news] arabic texts: ${changed} articles filled`);
+};
+
 module.exports = NewsService;

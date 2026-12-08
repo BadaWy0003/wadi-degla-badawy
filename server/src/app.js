@@ -61,7 +61,9 @@ const server = app.listen(port, async () => {
     .addVivaMichesPhotos()
     .catch((error) => console.error('[projects] viva miches photos failed:', error.message))
     .then(() => require('./services/projects.service').addProjectTexts())
-    .catch((error) => console.error('[projects] project texts failed:', error.message));
+    .catch((error) => console.error('[projects] project texts failed:', error.message))
+    .then(() => require('./services/news.service').addArabicTexts())
+    .catch((error) => console.error('[news] arabic texts failed:', error.message));
   // Daily reminder of enquiries still "New" after 2 days (followup.service.js).
   require('./services/followup.service').startDailyReminder();
   // Spec sheet PDFs: make the missing/out-of-date ones in the background, 2 minutes after start.
