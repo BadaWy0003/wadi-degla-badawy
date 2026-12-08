@@ -81,15 +81,17 @@ const asPhotos = (obj) =>
   );
 
 const topicHeroes = Object.fromEntries(
-  Object.entries(TOPIC_PAGES).map(([key, page]) => [
-    `topic_${key}`,
-    {
-      ...heroOf(page.defaultHero),
-      ...Object.fromEntries(
-        (page.defaultStepPhotos || []).map((src, i) => [`stepPhoto${i + 1}`, photoWithSize(src)]),
-      ),
-    },
-  ]),
+  Object.entries(TOPIC_PAGES)
+    .filter(([, page]) => !page.guide)
+    .map(([key, page]) => [
+      `topic_${key}`,
+      {
+        ...heroOf(page.defaultHero),
+        ...Object.fromEntries(
+          (page.defaultStepPhotos || []).map((src, i) => [`stepPhoto${i + 1}`, photoWithSize(src)]),
+        ),
+      },
+    ]),
 );
 
 export async function GET(request, props) {

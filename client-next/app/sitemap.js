@@ -90,6 +90,23 @@ const STATIC_PAGES = [
     topic: 'buyGuide',
     files: TOPIC_FILES,
   },
+  // Stone Guides (2026-12-08): the list page in every language; each article only in the
+  // languages it is written in (`langs` in topic-pages.js)
+  {
+    path: '/guides',
+    priority: 0.7,
+    changeFrequency: 'weekly',
+    topic: 'common',
+    files: TOPIC_FILES,
+  },
+  {
+    path: '/guides/egyptian-granite-types',
+    priority: 0.8,
+    changeFrequency: 'monthly',
+    topic: 'graniteTypes',
+    files: TOPIC_FILES,
+    langs: ['en', 'ar'],
+  },
   {
     path: '/quarries',
     blocks: ['quarries'],

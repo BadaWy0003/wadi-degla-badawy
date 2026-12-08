@@ -7,7 +7,7 @@
 import LangLink from '../LangLink';
 import { t } from '../../util/meta';
 import { topicText, fillText } from '../../util/topic-content';
-import { TOPIC_PAGES } from '../../util/topic-pages';
+import { TOPIC_PAGES, guideInLang } from '../../util/topic-pages';
 import { relatedLink } from '../../util/related-links';
 import { finishLabel } from '../../util/finishes';
 import { productSlug } from '../../util/product-slugs';
@@ -57,6 +57,7 @@ export default function TopicPage({
   products = [],
   alsoProducts = [],
   projects = [],
+  table = [],
 }) {
   const page = TOPIC_PAGES[topicKey];
   const tr = (key) => t(lang, key);
@@ -67,7 +68,10 @@ export default function TopicPage({
   const sections = k('sections') || [];
   const faq = k('faq') || [];
   const steps = k('steps') || [];
-  const related = (page.related || []).map((key) => relatedLink(lang, key)).filter(Boolean);
+  const related = (page.related || [])
+    .filter((key) => !TOPIC_PAGES[key] || guideInLang(key, lang))
+    .map((key) => relatedLink(lang, key))
+    .filter(Boolean);
   const productsTitle = fillText(common('productsTitle'), {
     topic: heading,
     count: products.length,
@@ -81,6 +85,7 @@ export default function TopicPage({
   const toc = [
     steps.length > 0 && { id: 'tp-steps', label: k('stepsTitle') },
     ...sections.map((s, i) => ({ id: `tp-s${i}`, label: s.title })),
+    table.length > 0 && { id: 'tp-table', label: k('tableTitle') },
     products.length > 0 && { id: 'tp-stones', label: productsTitle },
     alsoProducts.length > 0 && { id: 'tp-also', label: alsoTitle },
     projects.length > 0 && { id: 'tp-projects', label: projectsTitle },
@@ -101,17 +106,28 @@ export default function TopicPage({
         <div className="tp-wrap">
           <div className="tp-crumb">
             <LangLink href="/">{common('breadcrumbHome')}</LangLink>
-            {page.products && (
+            {page.guide ? (
               <>
                 <span aria-hidden="true">›</span>
-                <LangLink href="/products/">{common('breadcrumbProducts')}</LangLink>
+                <LangLink href="/guides/">{common('breadcrumbGuides')}</LangLink>
               </>
+            ) : (
+              page.products && (
+                <>
+                  <span aria-hidden="true">›</span>
+                  <LangLink href="/products/">{common('breadcrumbProducts')}</LangLink>
+                </>
+              )
             )}
             <span aria-hidden="true">›</span>
             <span className="tp-crumb-here">{heading}</span>
           </div>
           <p className="tp-eyebrow">
-            {page.products ? common('eyebrowStones') : common('eyebrowGuide')}
+            {page.guide
+              ? common('eyebrowArticle')
+              : page.products
+                ? common('eyebrowStones')
+                : common('eyebrowGuide')}
           </p>
           <h1>{heading}</h1>
           {intro[0] && <p className="tp-lead">{intro[0]}</p>}
@@ -173,11 +189,63 @@ export default function TopicPage({
           {sections.map((s, i) => (
             <section className="tp-block tp-reveal" id={`tp-s${i}`} key={i}>
               <h2>{s.title}</h2>
-              {paragraphs(s.text).map((p, j) => (
-                <p key={j}>{p}</p>
-              ))}
+              {paragraphs(s.text).map((p, j) =>
+                p.startsWith('- ') ? (
+                  <ul key={j} className="tp-list">
+                    {p.split(/\n/).map((li, n) => (
+                      <li key={n}>{li.replace(/^-\s*/, '')}</li>
+                    ))}
+                  </ul>
+                ) : (
+                  <p key={j}>{p}</p>
+                ),
+              )}
             </section>
           ))}
+
+          {table.length > 0 && (
+            <section className="tp-block" id="tp-table">
+              <h2>{k('tableTitle')}</h2>
+              <div className="tp-table-wrap">
+                <table className="tp-table">
+                  <thead>
+                    <tr>
+                      <th scope="col">{common('tableStone')}</th>
+                      <th scope="col">{tr('productDetails.specColour')}</th>
+                      <th scope="col">{tr('productDetails.specWaterAbsorption')}</th>
+                      <th scope="col">{tr('productDetails.specCompressive')}</th>
+                      <th scope="col">{tr('productDetails.specFlexural')}</th>
+                      <th scope="col">{tr('productDetails.specDensity')}</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {table.map((r) => (
+                      <tr key={r.name}>
+                        <th scope="row">
+                          <LangLink href={`/products/${productSlug(r.name)}`}>{r.name}</LangLink>
+                          {r.origin && <small>{r.origin}</small>}
+                        </th>
+                        <td>{r.colour}</td>
+                        <td className="tp-num">{r.water != null ? `${r.water}%` : '–'}</td>
+                        <td className="tp-num">
+                          {r.compressive != null ? `${Math.round(r.compressive)} MPa` : '–'}
+                        </td>
+                        <td className="tp-num">
+                          {r.flexural != null ? `${r.flexural.toFixed(1)} MPa` : '–'}
+                        </td>
+                        <td className="tp-num">
+                          {r.density != null
+                            ? `${Math.round(r.density).toLocaleString('en')} kg/m³`
+                            : '–'}
+                        </td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+              <p className="tp-table-note">{k('tableNote')}</p>
+            </section>
+          )}
 
           {products.length > 0 && (
             <section className="tp-block" id="tp-stones">

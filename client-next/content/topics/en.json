@@ -29,7 +29,15 @@
         "label": "Samples",
         "value": "Free"
       }
-    ]
+    ],
+    "breadcrumbGuides": "Stone Guides",
+    "eyebrowArticle": "Stone guide",
+    "tableStone": "Stone",
+    "guidesTitle": "Stone Guides",
+    "guidesIntro": "Practical guides for architects, contractors and importers: Egyptian marble, limestone and granite explained, stones compared, and how to order from Egypt.",
+    "guidesPageTitle": "Stone Guides: Marble, Granite & Limestone | Wadi Degla",
+    "guidesMetaDescription": "Practical guides to Egyptian marble, limestone and granite: stone types, comparisons, finishes and how to import natural stone from Egypt.",
+    "guidesRead": "Read the guide"
   },
   "egyptianMarble": {
     "pageTitle": "Egyptian Marble – Slabs, Tiles & Blocks | Wadi Degla",
@@ -338,6 +346,58 @@
       {
         "q": "How do I start?",
         "a": "Contact our sales team with your stone, quantities and destination, or request a sample from any stone's page."
+      }
+    ]
+  },
+  "graniteTypes": {
+    "pageTitle": "Egyptian Granite Types: Colours, Data & Uses | Wadi Degla",
+    "metaDescription": "Compare the 15 Egyptian granites we export: Black Aswan, Red Aswan, Halayeb, Gandolla and more, with colours, origins, lab data and best uses.",
+    "heading": "Egyptian granite types",
+    "intro": "Egypt produces some of the hardest and most durable granites in the world, from the deep black of Black Aswan to the white-and-black speckle of Halayeb. This guide compares the 15 Egyptian granites we quarry, cut and export, so you can choose the right one for your project.\n\nAll the figures come from our stone data and lab results: the same numbers you find on each stone page and spec sheet.",
+    "sections": [
+      {
+        "title": "Why choose Egyptian granite",
+        "text": "Granite is an igneous rock: it formed from cooled magma, so it is far harder and less porous than marble or limestone. Most of our granites absorb less than 0.2% of their weight in water, which makes them resistant to stains, frost and heavy foot traffic.\n\nThat is why every Egyptian granite we supply is rated for heavy traffic and can be used inside and outside: busy floors, stairs, kitchen countertops, facades, outdoor paving, kerbstones and cobbles. Granite from the Aswan region has been used in Egypt for thousands of years; the ancient Egyptians cut their obelisks from it."
+      },
+      {
+        "title": "Black granites: Black Aswan and Magic Noir",
+        "text": "Black Aswan (also called Nero Aswan or Aswan Black) is our densest and strongest granite: 2,854 kg/m³, water absorption of 0.03% and a compressive strength above 200 MPa. Its dark grey-to-black background with fine light speckles suits countertops, stairs, facades and prestige floors.\n\nMagic Noir is a very dark granite with a more uniform look, chosen when a calm black surface is wanted for floors and cladding."
+      },
+      {
+        "title": "Red and pink granites: Red Aswan, Royal Red, Rosa El Nasr and more",
+        "text": "Red Aswan (Rosa Aswan) is the classic Egyptian red granite: pink-red with coarse grey and black crystals, from Aswan in Upper Egypt. Royal Red (Red Royal, Imperial Red) and Red Fersan are deeper reds, while Rosa El Nasr and Rosa Hoody are softer pinks. Hoody Dark is a red-brown granite with black speckles.\n\nWarm granites are popular for paving, kerbstones, stairs and exterior cladding, where their colour stays stable in strong sun."
+      },
+      {
+        "title": "White and grey granites: Halayeb, Gandolla, Karnak Grey",
+        "text": "Halayeb (Bianco Halayeb) is a white-grey granite with black speckles from the Halayeb area of south-eastern Egypt; New Halayeb is whiter with denser black and grey speckles. Both are among the most requested Egyptian granites for large floors and facades.\n\nGandolla (Ghiandone Aswan) is grey with pink and black speckles, Karnak Grey is a calm grey, and Fantastic White is a light granite with dark speckles. These neutral granites are often used for public spaces, paving and kerbstones."
+      },
+      {
+        "title": "Brown and green: Brown Qusair and Verdi Green",
+        "text": "Brown Qusair comes from the Quseir area on the Red Sea coast and gives a warm brown tone, while Verdi Green is a green granite for projects that need a distinctive colour. Both share the hardness and outdoor use of our other granites."
+      },
+      {
+        "title": "How to choose the right granite",
+        "text": "- Busy public floors and stairs: any of our granites, all rated for heavy traffic; Black Aswan and Red Aswan are the strongest.\n- Kitchen countertops: Black Aswan, Halayeb or New Halayeb, in polished finish.\n- Facades and exterior cladding: Red Aswan, Gandolla, Halayeb or Royal Red.\n- Outdoor paving, kerbstones and cobbles: flamed or bush-hammered Red Aswan, Gandolla, Halayeb or Karnak Grey.\n- A uniform look over a large area: order from one batch, and ask us for slabs from the same block."
+      }
+    ],
+    "tableTitle": "Compare Egyptian granites",
+    "tableNote": "Lab values per stone, tested to ASTM methods. Natural stone varies: always check a sample.",
+    "faq": [
+      {
+        "q": "What is the hardest Egyptian granite?",
+        "a": "Black Aswan: it has the highest density (2,854 kg/m³), the lowest water absorption (0.03%) and the highest compressive and flexural strength of our granites."
+      },
+      {
+        "q": "Can Egyptian granite be used outdoors?",
+        "a": "Yes. All our Egyptian granites are rated for heavy traffic and absorb very little water, so they are used for facades, outdoor paving, stairs, kerbstones and cobbles."
+      },
+      {
+        "q": "Which finishes are available?",
+        "a": "Polished is the standard finish. Honed, flamed, bush-hammered and leather finishes can be produced on request, depending on the stone and the use."
+      },
+      {
+        "q": "Can I get a sample?",
+        "a": "Yes. Small samples are free; you only pay the courier. You can request one from any stone page."
       }
     ]
   }

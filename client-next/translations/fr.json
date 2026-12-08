@@ -168,7 +168,8 @@
     "closeMenu": "Fermer le menu",
     "mainMenu": "Menu principal",
     "language": "Langue",
-    "searchPlaceholder": "Rechercher des pierres et des pages…"
+    "searchPlaceholder": "Rechercher des pierres et des pages…",
+    "stoneGuides": "Guides de la pierre"
   },
   "cobbles": {
     "pageTitle": "Pavés en granit pour l'extérieur | Wadi Degla",

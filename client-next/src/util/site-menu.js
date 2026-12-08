@@ -79,6 +79,7 @@ export const RESOURCES_MENU = {
   groups: [
     {
       items: [
+        { href: '/guides', label: 'navigation.stoneGuides' },
         { href: '/buy-marble-from-egypt', label: 'navigation.buyGuide' },
         { href: '/gallery', label: 'navigation.gallery' },
         { href: '/inspiration', label: 'navigation.inspiration' },

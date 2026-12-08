@@ -29,7 +29,15 @@
         "label": "サンプル",
         "value": "無料"
       }
-    ]
+    ],
+    "breadcrumbGuides": "石材ガイド",
+    "eyebrowArticle": "石材ガイド",
+    "tableStone": "石材",
+    "guidesTitle": "石材ガイド",
+    "guidesIntro": "建築家、施工会社、輸入業者のための実用ガイド：エジプト産大理石・石灰岩・花崗岩の解説、石材の比較、エジプトからの注文方法。",
+    "guidesPageTitle": "石材ガイド：大理石・花崗岩・石灰岩 | Wadi Degla",
+    "guidesMetaDescription": "エジプト産大理石・石灰岩・花崗岩の実用ガイド：石材の種類、比較、仕上げ、エジプトからの天然石輸入方法。",
+    "guidesRead": "ガイドを読む"
   },
   "egyptianMarble": {
     "pageTitle": "エジプト大理石 – エジプト産スラブ・タイル・ブロック | Wadi Degla",
