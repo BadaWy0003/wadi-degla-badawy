@@ -404,6 +404,13 @@ export default function ProductDetails({ initialProduct = null, seo = null }) {
             {(seo?.intro || []).map((text, i) => (
               <p key={i}>{text}</p>
             ))}
+            {seo?.guide && (
+              <LangLink href={seo.guide.href} className="spd-guide">
+                <span>{seo.guide.read}</span>
+                <strong>{seo.guide.label}</strong>
+                <span aria-hidden="true">→</span>
+              </LangLink>
+            )}
           </section>
           {uses.length > 0 && (
             <section>

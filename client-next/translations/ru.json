@@ -168,7 +168,8 @@
     "closeMenu": "Закрыть меню",
     "mainMenu": "Главное меню",
     "language": "Язык",
-    "searchPlaceholder": "Поиск камней и страниц…"
+    "searchPlaceholder": "Поиск камней и страниц…",
+    "stoneGuides": "Гиды по камню"
   },
   "cobbles": {
     "pageTitle": "Гранитная брусчатка для улицы | Wadi Degla",

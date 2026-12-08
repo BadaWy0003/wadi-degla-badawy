@@ -15,7 +15,9 @@ export function topicMetadata(lang, key) {
   return {
     title,
     description,
-    alternates: buildAlternates(`/${page.slug}`, lang),
+    // a guide written in some languages only: the other copies show English and are noindex
+    ...(page.langs && !page.langs.includes(lang) ? { robots: { index: false, follow: true } } : {}),
+    alternates: buildAlternates(`/${page.slug}`, lang, page.langs),
     // Shared links show the page's cover photo.
     ...buildSocial({ title, description, path: `/${page.slug}`, lang, image: page.hero }),
   };
@@ -77,7 +79,10 @@ export function topicBreadcrumb(lang, key) {
   const page = TOPIC_PAGES[key];
   const items = [{ name: topicText(lang, 'common.breadcrumbHome'), item: `${BASE}/${lang}/` }];
   if (page.guide) {
-    items.push({ name: topicText(lang, 'common.breadcrumbGuides'), item: `${BASE}/${lang}/guides/` });
+    items.push({
+      name: topicText(lang, 'common.breadcrumbGuides'),
+      item: `${BASE}/${lang}/guides/`,
+    });
   } else if (page.products) {
     items.push({
       name: topicText(lang, 'common.breadcrumbProducts'),
@@ -99,6 +104,22 @@ export function topicBreadcrumb(lang, key) {
         publisher: { '@id': ORG_ID },
         breadcrumb: { '@id': `${url}#breadcrumb` },
       },
+      ...(page.guide
+        ? [
+            {
+              '@type': 'Article',
+              '@id': `${url}#article`,
+              headline: topicText(lang, `${key}.heading`),
+              description: topicText(lang, `${key}.metaDescription`),
+              inLanguage: lang,
+              image: `${BASE}${page.hero}`,
+              datePublished: page.published,
+              author: { '@id': ORG_ID },
+              publisher: { '@id': ORG_ID },
+              mainEntityOfPage: { '@id': url },
+            },
+          ]
+        : []),
       {
         '@type': 'BreadcrumbList',
         '@id': `${url}#breadcrumb`,

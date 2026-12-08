@@ -764,3 +764,59 @@ html[dir='rtl'] .tp-related a span {
   color: var(--tp-muted);
   margin-top: 10px;
 }
+
+/* Stone Guides page (GuidesHub.js): one photo card per guide */
+.tp .tp-guides {
+  list-style: none;
+  margin: 8px 0 72px;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
+  gap: 22px;
+}
+.tp .tp-guides a {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  height: 100%;
+  padding-bottom: 18px;
+  border: 1px solid var(--tp-line-strong);
+  border-radius: 16px;
+  overflow: hidden;
+  background: var(--tp-surface);
+  color: var(--tp-text);
+  text-decoration: none;
+  transition: border-color 0.2s;
+}
+.tp .tp-guides a:hover {
+  border-color: var(--tp-gold);
+}
+.tp .tp-guide-img {
+  display: block;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+}
+.tp .tp-guide-img img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.tp .tp-guides strong {
+  font-size: 19px;
+  font-weight: 600;
+  padding: 8px 18px 0;
+}
+.tp .tp-guide-text {
+  color: var(--tp-body);
+  font-size: 15px;
+  line-height: 1.55;
+  padding: 0 18px;
+}
+.tp .tp-guide-more {
+  margin-top: auto;
+  padding: 4px 18px 0;
+  color: var(--tp-gold-hi);
+  font-weight: 600;
+  font-size: 14px;
+}

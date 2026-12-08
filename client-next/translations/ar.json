@@ -168,7 +168,8 @@
     "closeMenu": "إغلاق القائمة",
     "mainMenu": "القائمة الرئيسية",
     "language": "اللغة",
-    "searchPlaceholder": "ابحث عن الأحجار والصفحات…"
+    "searchPlaceholder": "ابحث عن الأحجار والصفحات…",
+    "stoneGuides": "أدلة الأحجار"
   },
   "cobbles": {
     "pageTitle": "أحجار الجرانيت المكعبة للأرضيات الخارجية | وادي دجلة",

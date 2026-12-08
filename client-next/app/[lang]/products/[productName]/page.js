@@ -7,6 +7,8 @@ import {
   getProductDetailsMap,
 } from '../../../../src/util/product-slugs';
 import ProductDetails from '../../../../src/components/Products/ProductDetails';
+import { TOPIC_PAGES, CATEGORY_GUIDE, guideInLang } from '../../../../src/util/topic-pages';
+import { topicText } from '../../../../src/util/topic-content';
 import {
   productDetailsView,
   productHeading,
@@ -111,6 +113,15 @@ export default async function ProductDetailsPage(props) {
       // "request a sample" sentence stays
       intro: details?.description?.length ? [...details.description, generated[1]] : generated,
       typeLabel: productTypeLabel(lang, product.type),
+      // the category's stone guide (e.g. "Egyptian granite types"), when written in this language
+      guide:
+        CATEGORY_GUIDE[product.type] && guideInLang(CATEGORY_GUIDE[product.type], lang)
+          ? {
+              href: `/${TOPIC_PAGES[CATEGORY_GUIDE[product.type]].slug}/`,
+              label: topicText(lang, `${CATEGORY_GUIDE[product.type]}.heading`),
+              read: topicText(lang, 'common.guidesRead'),
+            }
+          : null,
       related: relatedProducts(product, all),
       projects: projects
         .filter((p) => p.materials.some((m) => m.id === product.id))

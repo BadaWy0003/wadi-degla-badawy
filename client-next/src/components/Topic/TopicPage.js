@@ -7,7 +7,7 @@
 import LangLink from '../LangLink';
 import { t } from '../../util/meta';
 import { topicText, fillText } from '../../util/topic-content';
-import { TOPIC_PAGES } from '../../util/topic-pages';
+import { TOPIC_PAGES, guideInLang } from '../../util/topic-pages';
 import { relatedLink } from '../../util/related-links';
 import { finishLabel } from '../../util/finishes';
 import { productSlug } from '../../util/product-slugs';
@@ -68,7 +68,10 @@ export default function TopicPage({
   const sections = k('sections') || [];
   const faq = k('faq') || [];
   const steps = k('steps') || [];
-  const related = (page.related || []).map((key) => relatedLink(lang, key)).filter(Boolean);
+  const related = (page.related || [])
+    .filter((key) => !TOPIC_PAGES[key] || guideInLang(key, lang))
+    .map((key) => relatedLink(lang, key))
+    .filter(Boolean);
   const productsTitle = fillText(common('productsTitle'), {
     topic: heading,
     count: products.length,
@@ -106,7 +109,7 @@ export default function TopicPage({
             {page.guide ? (
               <>
                 <span aria-hidden="true">›</span>
-                <span>{common('breadcrumbGuides')}</span>
+                <LangLink href="/guides/">{common('breadcrumbGuides')}</LangLink>
               </>
             ) : (
               page.products && (
@@ -231,7 +234,9 @@ export default function TopicPage({
                           {r.flexural != null ? `${r.flexural.toFixed(1)} MPa` : '–'}
                         </td>
                         <td className="tp-num">
-                          {r.density != null ? `${Math.round(r.density).toLocaleString('en')} kg/m³` : '–'}
+                          {r.density != null
+                            ? `${Math.round(r.density).toLocaleString('en')} kg/m³`
+                            : '–'}
                         </td>
                       </tr>
                     ))}

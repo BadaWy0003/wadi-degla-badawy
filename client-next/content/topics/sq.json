@@ -29,7 +29,15 @@
         "label": "Mostrat",
         "value": "Falas"
       }
-    ]
+    ],
+    "breadcrumbGuides": "Udhëzues për gurin",
+    "eyebrowArticle": "Udhëzues për gurin",
+    "tableStone": "Guri",
+    "guidesTitle": "Udhëzues për gurin",
+    "guidesIntro": "Udhëzues praktikë për arkitektë, ndërtues dhe importues: mermeri, gëlqerori dhe graniti egjiptian të shpjeguar, gurët të krahasuar dhe si të porosisni nga Egjipti.",
+    "guidesPageTitle": "Udhëzues: mermer, granit dhe gëlqeror | Wadi Degla",
+    "guidesMetaDescription": "Udhëzues praktikë për mermerin, gëlqerorin dhe granitin egjiptian: llojet e gurit, krahasime, përpunime dhe importi i gurit natyror nga Egjipti.",
+    "guidesRead": "Lexoni udhëzuesin"
   },
   "egyptianMarble": {
     "pageTitle": "Mermer egjiptian – Pllaka dhe blloqe | Wadi Degla",

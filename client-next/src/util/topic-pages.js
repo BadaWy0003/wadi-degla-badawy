@@ -32,7 +32,14 @@ export const TOPIC_PAGES = {
     slug: 'egyptian-granite',
     hero: '/Assets/Media/Hero/egyptian-granite-hero.webp',
     products: (p) => p.type === 'Egyptian Granite',
-    related: ['egyptianMarble', 'importedGranite', 'kerbstone', 'cobbles', 'buyGuide'],
+    related: [
+      'graniteTypes',
+      'egyptianMarble',
+      'importedGranite',
+      'kerbstone',
+      'cobbles',
+      'buyGuide',
+    ],
   },
   importedMarble: {
     slug: 'imported-marble',
@@ -60,6 +67,9 @@ export const TOPIC_PAGES = {
     products: (p) => p.type === 'Egyptian Granite',
     table: true,
     guide: true,
+    published: '2026-12-08',
+    // written in English and Arabic so far: the other language copies are noindex
+    langs: ['en', 'ar'],
     related: ['egyptianGranite', 'kerbstone', 'cobbles', 'buyGuide'],
   },
   buyGuide: {
@@ -126,3 +136,21 @@ export const CATEGORY_TOPIC = {
   'Imported Marble': 'imported-marble',
   'Imported Granite': 'imported-granite',
 };
+
+// The Stone Guides page (/guides/, 2026-12-08): every guide, newest articles first. A guide with
+// `langs` is only listed (and indexed) in those languages.
+export const GUIDE_ORDER = [
+  'graniteTypes',
+  'buyGuide',
+  'egyptianMarble',
+  'egyptianLimestone',
+  'egyptianGranite',
+  'galalaMarble',
+  'importedMarble',
+  'importedGranite',
+];
+export const guideInLang = (key, lang) =>
+  !TOPIC_PAGES[key].langs || TOPIC_PAGES[key].langs.includes(lang);
+
+// A stone category's own article, linked from each of its stone pages.
+export const CATEGORY_GUIDE = { 'Egyptian Granite': 'graniteTypes' };

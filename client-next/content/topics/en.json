@@ -30,9 +30,14 @@
         "value": "Free"
       }
     ],
-    "breadcrumbGuides": "Stone guides",
+    "breadcrumbGuides": "Stone Guides",
     "eyebrowArticle": "Stone guide",
-    "tableStone": "Stone"
+    "tableStone": "Stone",
+    "guidesTitle": "Stone Guides",
+    "guidesIntro": "Practical guides for architects, contractors and importers: Egyptian marble, limestone and granite explained, stones compared, and how to order from Egypt.",
+    "guidesPageTitle": "Stone Guides: Marble, Granite & Limestone | Wadi Degla",
+    "guidesMetaDescription": "Practical guides to Egyptian marble, limestone and granite: stone types, comparisons, finishes and how to import natural stone from Egypt.",
+    "guidesRead": "Read the guide"
   },
   "egyptianMarble": {
     "pageTitle": "Egyptian Marble – Slabs, Tiles & Blocks | Wadi Degla",
