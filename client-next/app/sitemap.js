@@ -118,7 +118,6 @@ const STATIC_PAGES = [
     priority: 0.8,
     changeFrequency: 'monthly',
     topic: 'marbleCompare',
-    langs: ['en', 'ar'],
     files: TOPIC_FILES,
   },
   {
@@ -126,7 +125,6 @@ const STATIC_PAGES = [
     priority: 0.8,
     changeFrequency: 'monthly',
     topic: 'hotelStone',
-    langs: ['en', 'ar'],
     files: TOPIC_FILES,
   },
   {

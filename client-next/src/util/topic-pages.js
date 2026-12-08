@@ -108,7 +108,6 @@ export const TOPIC_PAGES = {
     projectIds: ['12', '11', '10', '16'],
     table: true,
     guide: true,
-    langs: ['en', 'ar'],
     published: '2026-12-08',
     related: ['egyptianLimestone', 'importedMarble', 'limestoneCompare', 'buyGuide'],
   },
@@ -119,7 +118,6 @@ export const TOPIC_PAGES = {
     // the hotel and resort projects first, in this order
     projectIds: ['1', '2', '15', '14', '13'],
     guide: true,
-    langs: ['en', 'ar'],
     published: '2026-12-08',
     related: ['finishGuide', 'limestoneCompare', 'graniteTypes', 'projects', 'buyGuide'],
   },
