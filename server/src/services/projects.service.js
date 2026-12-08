@@ -360,4 +360,38 @@ ProjectsService.addVivaMichesPhotos = async () => {
   console.log(`[projects] viva miches: ${added} photos added`);
 };
 
+// One-time (owner, 2026-12-08): an English + Arabic description for every project, and an
+// Arabic name where the name translates (data/project-texts-2026-12-08.json). Only empty
+// fields are filled, so nothing written in the admin panel is overwritten. With the Arabic
+// description the Arabic project pages become indexable at the next publish.
+ProjectsService.addProjectTexts = async () => {
+  const meta = await SiteMeta.get();
+  if (meta.projectTextsAt) return;
+  const texts = require('../data/project-texts-2026-12-08.json');
+  let changed = 0;
+  for (const [id, add] of Object.entries(texts)) {
+    const ref = projectsCol().doc(id);
+    const doc = await ref.get();
+    if (!doc.exists) continue;
+    const project = doc.data();
+    const update = {};
+    for (const field of ['name', 'description']) {
+      if (!add[field]) continue;
+      const now = text(project[field]);
+      const next = { ...now };
+      for (const lang of ['en', 'ar']) {
+        if (add[field][lang] && !now[lang].trim()) next[lang] = add[field][lang];
+      }
+      if (next.en !== now.en || next.ar !== now.ar) update[field] = next;
+    }
+    if (Object.keys(update).length) {
+      await ref.set({ ...update, updatedAt: Date.now(), updatedBy: 'project texts' }, { merge: true });
+      changed += 1;
+    }
+  }
+  await SiteMeta.set({ projectTextsAt: Date.now() });
+  if (changed) await SiteMeta.markChanged('project texts');
+  console.log(`[projects] texts: ${changed} projects filled`);
+};
+
 module.exports = ProjectsService;

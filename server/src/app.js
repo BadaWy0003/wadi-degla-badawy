@@ -59,7 +59,9 @@ const server = app.listen(port, async () => {
   // One-time: the client's new photos of project 1 (projects.service.js).
   require('./services/projects.service')
     .addVivaMichesPhotos()
-    .catch((error) => console.error('[projects] viva miches photos failed:', error.message));
+    .catch((error) => console.error('[projects] viva miches photos failed:', error.message))
+    .then(() => require('./services/projects.service').addProjectTexts())
+    .catch((error) => console.error('[projects] project texts failed:', error.message));
   // Daily reminder of enquiries still "New" after 2 days (followup.service.js).
   require('./services/followup.service').startDailyReminder();
   // Spec sheet PDFs: make the missing/out-of-date ones in the background, 2 minutes after start.
