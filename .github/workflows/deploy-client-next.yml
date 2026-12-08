@@ -6,6 +6,11 @@ name: Deploy client-next to Fly.io
 # The admin panel's "Publish to website" button also starts this workflow (deploys main).
 on:
   workflow_dispatch:
+    inputs:
+      indexnow_all:
+        description: 'IndexNow: send every page (first run only), not just the changed ones'
+        type: boolean
+        default: false
 
 # Never cancel a deploy halfway; queue the next one instead.
 concurrency:
@@ -30,6 +35,13 @@ jobs:
         working-directory: client-next
         run: node scripts/write-git-dates.js
 
+      # IndexNow (2026-12-08): keep the live sitemap from before the deploy, so the step after
+      # it can send Bing/Yandex only the pages that changed (scripts/indexnow.js).
+      - name: IndexNow - save the live sitemap
+        working-directory: client-next
+        continue-on-error: true
+        run: node scripts/indexnow.js save "$RUNNER_TEMP/old-sitemap.xml"
+
       - uses: superfly/flyctl-actions/setup-flyctl@ed8efb33836e8b2096c7fd3ba1c8afe303ebbff1 # 1.6
 
       - name: Deploy
@@ -44,3 +56,8 @@ jobs:
           flyctl deploy --remote-only -a client-next-wadi-degla \
             --build-arg NEXT_PUBLIC_BASE_API_URL=https://server-withered-wildflower-1595.fly.dev \
             --build-arg PUBLISH_ID=${{ github.run_id }}-${{ github.run_attempt }}
+
+      - name: IndexNow - tell Bing and Yandex which pages changed
+        working-directory: client-next
+        continue-on-error: true
+        run: node scripts/indexnow.js send "$RUNNER_TEMP/old-sitemap.xml" ${{ inputs.indexnow_all && '--all' || '' }}
