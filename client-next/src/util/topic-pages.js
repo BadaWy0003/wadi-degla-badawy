@@ -85,6 +85,17 @@ export const TOPIC_PAGES = {
     langs: ['en', 'ar'],
     related: ['egyptianLimestone', 'galalaMarble', 'quarries', 'buyGuide'],
   },
+  finishGuide: {
+    slug: 'guides/honed-vs-polished',
+    hero: '/Assets/Media/Hero/finishes-hero.webp', // Galala in 5 finishes (make-topic-heroes.js)
+    products: null,
+    // one stone shown in every finish it has, live from the admin panel
+    swatches: 'Galala',
+    guide: true,
+    published: '2026-12-08',
+    langs: ['en', 'ar'],
+    related: ['limestoneCompare', 'graniteTypes', 'egyptianMarble', 'buyGuide'],
+  },
   buyGuide: {
     slug: 'buy-marble-from-egypt',
     hero: '/Assets/Media/Hero/buy-guide-hero.webp', // the client's loading-yard photo (2026-11-15)
@@ -153,6 +164,7 @@ export const CATEGORY_TOPIC = {
 // The Stone Guides page (/guides/, 2026-12-08): every guide, newest articles first. A guide with
 // `langs` is only listed (and indexed) in those languages.
 export const GUIDE_ORDER = [
+  'finishGuide',
   'limestoneCompare',
   'graniteTypes',
   'buyGuide',
@@ -167,9 +179,9 @@ export const guideInLang = (key, lang) =>
   !TOPIC_PAGES[key].langs || TOPIC_PAGES[key].langs.includes(lang);
 
 // The stone guide linked from a stone's page: the comparison it is part of, else its
-// category's own article.
+// category's own article, else the finishes guide.
 const CATEGORY_GUIDE = { 'Egyptian Granite': 'graniteTypes' };
 export const stoneGuide = (product) =>
   product.type === 'Egyptian Limestone' && COMPARE_STONES.test(String(product.name).trim())
     ? 'limestoneCompare'
-    : CATEGORY_GUIDE[product.type];
+    : CATEGORY_GUIDE[product.type] || 'finishGuide';
