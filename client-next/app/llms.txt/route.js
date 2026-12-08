@@ -127,6 +127,7 @@ export async function GET() {
     '## Stone guides (articles)',
     '',
     `- [All stone guides](${page('/guides')})`,
+    `- [Galala vs Sunny vs Sinai Pearl](${page('/guides/galala-vs-sunny-vs-sinai-pearl')}): ${firstSentence(topicText('en', 'limestoneCompare.intro'))} Compares colour, lab results and best uses of the 7 selections (Galala, Galala Extra, Sunny Light, Sunny Dark, Fantazia Sunny, Beige and Dark Sinai Pearl).`,
     `- [Egyptian granite types](${page('/guides/egyptian-granite-types')}): ${firstSentence(topicText('en', 'graniteTypes.intro'))} Includes a table of lab results (density, water absorption, compressive and flexural strength) for each granite.`,
     '',
     '## Company',

@@ -9,6 +9,9 @@
 
 import { sitePhoto } from './site-content';
 
+// the stones compared in "Galala vs Sunny vs Sinai Pearl"
+const COMPARE_STONES = /^(galala|sunny|fantazia sunny|(beige|dark) sinai pearl)\b/i;
+
 export const TOPIC_PAGES = {
   egyptianMarble: {
     slug: 'egyptian-marble',
@@ -26,7 +29,7 @@ export const TOPIC_PAGES = {
     slug: 'egyptian-limestone',
     hero: '/Assets/Media/Hero/egyptian-limestone-hero.webp',
     products: (p) => p.type === 'Egyptian Limestone',
-    related: ['egyptianMarble', 'galalaMarble', 'egyptianGranite', 'buyGuide'],
+    related: ['limestoneCompare', 'egyptianMarble', 'galalaMarble', 'egyptianGranite', 'buyGuide'],
   },
   egyptianGranite: {
     slug: 'egyptian-granite',
@@ -57,7 +60,7 @@ export const TOPIC_PAGES = {
     slug: 'galala-marble',
     hero: '/Assets/Media/Hero/quarries-home.webp',
     products: (p) => /^galala/i.test(String(p.name).trim()),
-    related: ['egyptianMarble', 'quarries', 'history', 'buyGuide'],
+    related: ['limestoneCompare', 'egyptianMarble', 'quarries', 'history', 'buyGuide'],
   },
   // Stone guides (articles, 2026-12-08): their own address under /guides/, a "Stone guides"
   // breadcrumb, and an optional comparison table built from the stones' live data (`table`).
@@ -71,6 +74,16 @@ export const TOPIC_PAGES = {
     // written in English and Arabic so far: the other language copies are noindex
     langs: ['en', 'ar'],
     related: ['egyptianGranite', 'kerbstone', 'cobbles', 'buyGuide'],
+  },
+  limestoneCompare: {
+    slug: 'guides/galala-vs-sunny-vs-sinai-pearl',
+    hero: '/Assets/Media/Hero/egyptian-limestone-hero.webp',
+    products: (p) => p.type === 'Egyptian Limestone' && COMPARE_STONES.test(String(p.name).trim()),
+    table: true,
+    guide: true,
+    published: '2026-12-08',
+    langs: ['en', 'ar'],
+    related: ['egyptianLimestone', 'galalaMarble', 'quarries', 'buyGuide'],
   },
   buyGuide: {
     slug: 'buy-marble-from-egypt',
@@ -140,6 +153,7 @@ export const CATEGORY_TOPIC = {
 // The Stone Guides page (/guides/, 2026-12-08): every guide, newest articles first. A guide with
 // `langs` is only listed (and indexed) in those languages.
 export const GUIDE_ORDER = [
+  'limestoneCompare',
   'graniteTypes',
   'buyGuide',
   'egyptianMarble',
@@ -152,5 +166,10 @@ export const GUIDE_ORDER = [
 export const guideInLang = (key, lang) =>
   !TOPIC_PAGES[key].langs || TOPIC_PAGES[key].langs.includes(lang);
 
-// A stone category's own article, linked from each of its stone pages.
-export const CATEGORY_GUIDE = { 'Egyptian Granite': 'graniteTypes' };
+// The stone guide linked from a stone's page: the comparison it is part of, else its
+// category's own article.
+const CATEGORY_GUIDE = { 'Egyptian Granite': 'graniteTypes' };
+export const stoneGuide = (product) =>
+  product.type === 'Egyptian Limestone' && COMPARE_STONES.test(String(product.name).trim())
+    ? 'limestoneCompare'
+    : CATEGORY_GUIDE[product.type];
