@@ -58,6 +58,7 @@ export default function TopicPage({
   alsoProducts = [],
   projects = [],
   table = [],
+  swatches = null,
 }) {
   const page = TOPIC_PAGES[topicKey];
   const tr = (key) => t(lang, key);
@@ -83,6 +84,7 @@ export default function TopicPage({
 
   // "On this page": one link per block, in page order
   const toc = [
+    swatches && { id: 'tp-swatches', label: k('swatchesTitle') },
     steps.length > 0 && { id: 'tp-steps', label: k('stepsTitle') },
     ...sections.map((s, i) => ({ id: `tp-s${i}`, label: s.title })),
     table.length > 0 && { id: 'tp-table', label: k('tableTitle') },
@@ -153,6 +155,31 @@ export default function TopicPage({
                 <p key={i}>{p}</p>
               ))}
             </div>
+          )}
+
+          {swatches && (
+            <section className="tp-block" id="tp-swatches">
+              <h2>{k('swatchesTitle')}</h2>
+              <p>{k('swatchesText')}</p>
+              <div className="tp-swatches">
+                {swatches.finishes.map((f) => (
+                  <figure key={f.finish} className="tp-swatch tp-reveal">
+                    <img
+                      loading="lazy"
+                      {...stoneImgProps(f, '(max-width: 768px) 45vw, 180px')}
+                      alt={`${swatches.name} - ${finishLabel(tr, f.finish)}`}
+                    />
+                    <figcaption>{finishLabel(tr, f.finish)}</figcaption>
+                  </figure>
+                ))}
+              </div>
+              <LangLink
+                href={`/products/${productSlug(swatches.name)}`}
+                className="tp-guide-more tp-swatch-link"
+              >
+                {fillText(k('swatchesLink'), { name: swatches.name })} →
+              </LangLink>
+            </section>
           )}
 
           {steps.length > 0 && (

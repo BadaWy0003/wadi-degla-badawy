@@ -452,5 +452,58 @@
         "a": "Yes. Small samples are free; you only pay the courier. Request one from any stone's page, or ask us for a set of all three."
       }
     ]
+  },
+  "finishGuide": {
+    "pageTitle": "Honed vs Polished Stone: Which Finish? | Wadi Degla",
+    "metaDescription": "Honed or polished marble, limestone and granite: how they look, slip, wear and age, and which finish suits floors, kitchens, bathrooms and outdoor areas.",
+    "heading": "Honed vs polished stone",
+    "intro": "The finish changes how a stone looks, feels and wears as much as the stone itself. The same block of Galala can leave our factory mirror-glossy, soft and matte, or rough enough to walk on by a pool.\n\nThis guide explains the two finishes buyers choose between most, honed and polished, then the textured finishes we offer for stairs, facades and outdoor paving, and which finish to use where.",
+    "swatchesTitle": "One stone, every finish",
+    "swatchesText": "The same stone, Galala limestone, in each finish we produce. Notice how the matte finishes make the colour look lighter and softer, and the textured ones bring out the stone's pattern.",
+    "swatchesLink": "See {{name}} and its finishes",
+    "sections": [
+      {
+        "title": "Polished: glossy and rich",
+        "text": "A polished finish is ground with finer and finer abrasives until the surface reflects light like a mirror. Polishing deepens the colour and shows the veins and pattern at their strongest, which is why showrooms and hotel lobbies love it.\n\nA polished surface is the most closed, so it resists stains well. But it can be slippery when wet, and on marble and limestone, acids such as lemon juice or vinegar can leave dull marks (etching) that show more on a gloss. Polished granite is far less sensitive to acids, which makes it the classic choice for kitchen worktops."
+      },
+      {
+        "title": "Honed: smooth and matte",
+        "text": "A honed finish stops before the final polishing steps. The surface is perfectly smooth and flat, but matte or satin, with no reflection. The colour looks lighter and calmer, and veins appear softer.\n\nHoned stone hides small scratches, wear paths and etch marks much better than polished stone, and it gives more grip under foot. That is why honed is the usual choice for busy floors, bathrooms and kitchens in marble and limestone. Being a little more open, it benefits from a good sealer."
+      },
+      {
+        "title": "Honed vs polished at a glance",
+        "text": "- Look: polished is glossy and reflective; honed is matte and soft.\n- Colour: polished looks darker and richer; honed looks lighter and calmer.\n- Grip: polished can be slippery when wet; honed gives more grip.\n- Scratches and etching: show more on polished; honed hides them.\n- Stains: polished resists them best; honed needs a sealer.\n- Upkeep: polished needs re-polishing to keep its shine in busy areas; honed ages more gracefully.\n- Best for: polished on walls, feature floors and granite worktops; honed on busy floors, bathrooms and marble or limestone kitchens."
+      },
+      {
+        "title": "Textured finishes for stairs, facades and outdoors",
+        "text": "- Brushed: brushed with abrasive brushes for a softly textured, worn-in look that is pleasant under bare feet.\n- Leather: a gently textured surface with a slight sheen, which hides fingerprints and water marks.\n- Antique: an aged, tumbled look for a classic or rustic style.\n- Sandblasted: a fine, even grain made with sand under pressure; good grip for pool surrounds and terraces.\n- Bush-hammered: a dimpled surface made with a toothed hammer; strong grip for outdoor paving, steps and public spaces.\n- Flamed: a rough surface made with an intense flame, mainly on granite; used for outdoor paving, kerbs and cobbles.\n- Split face: a chiselled, three-dimensional face for feature walls and facades."
+      },
+      {
+        "title": "Which finish for which place?",
+        "text": "- Living rooms, hotel lobbies and feature walls: polished, or honed for a quieter look.\n- Busy floors in homes, shops and offices: honed.\n- Bathrooms and showers: honed on walls; honed, brushed or sandblasted on floors.\n- Kitchen worktops: polished or leather granite; honed if you choose marble or limestone.\n- Stairs: honed or brushed indoors; sandblasted or bush-hammered outdoors.\n- Pool surrounds, terraces and outdoor paving: sandblasted, bush-hammered or flamed (granite).\n- Facades: honed or sandblasted for a clean look; split face for texture."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Is honed stone less slippery than polished?",
+        "a": "Yes. A honed surface has more grip than a polished one, especially when wet. For wet or outdoor areas, choose a textured finish such as sandblasted or bush-hammered."
+      },
+      {
+        "q": "Can a polished floor be honed later, or the other way round?",
+        "a": "Yes. A stone restorer can hone a polished floor on site, or polish a honed one. It is a normal maintenance job for natural stone."
+      },
+      {
+        "q": "Which finish is best for a kitchen worktop?",
+        "a": "Polished or leather granite is the most forgiving: it resists stains, heat and acids. If you want marble or limestone, a honed finish hides etch marks from lemon, wine or vinegar better than a gloss."
+      },
+      {
+        "q": "Do I need to seal my stone?",
+        "a": "Sealing is recommended for most natural stone, and especially for honed and textured finishes and more absorbent stones. Reseal as often as the sealer's maker advises."
+      },
+      {
+        "q": "Can I get samples in different finishes?",
+        "a": "Yes. Small samples are free; you only pay the courier. Tell us which finishes you would like to compare when you request a sample from a stone's page."
+      }
+    ]
   }
 }

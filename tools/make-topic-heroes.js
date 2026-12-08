@@ -1,5 +1,6 @@
 // Builds photos from the real stone photos in the admin panel (their main, Polished photo):
-// 1. the headers of the four category topic pages: the stones side by side as vertical strips.
+// 1. the headers of the four category topic pages: the stones side by side as vertical strips
+//    (an entry "Stone:Finish" uses that finish's photo instead of the Polished one).
 //    Each photo is used at about its own size, so the header stays sharp (one stone photo, ~900 px
 //    wide, would be blurry stretched over a whole screen). In client-next/public/Assets/Media/Hero/:
 //      <name>.webp     2000x720, 5 strips (desktop)
@@ -32,6 +33,14 @@ const HEROES = {
     'Star Galaxy',
     'Tiger Skin',
   ],
+  // the "Honed vs polished" guide (2026-12-08): one stone in five finishes ("Stone:Finish")
+  'finishes-hero': [
+    'Galala:Polished',
+    'Galala:Honed',
+    'Galala:Bush Hammered',
+    'Galala:Brushed',
+    'Galala:Sand blasted',
+  ],
 };
 
 // Home page "Choose your stone" cards (owner's choice, 2026-11-10). The Egyptian marble card
@@ -54,9 +63,10 @@ async function strips(buffers, stripW, height) {
 
 (async () => {
   const { data } = await (await fetch(API)).json();
-  const photo = async (stone) => {
+  const photo = async (entry) => {
+    const [stone, wanted = 'Polished'] = entry.split(':');
     const p = data.find((x) => String(x.name).trim() === stone);
-    const finish = p?.finishes?.find((f) => f.finish === 'Polished') || p?.finishes?.[0];
+    const finish = p?.finishes?.find((f) => f.finish === wanted) || p?.finishes?.[0];
     if (!finish?.link) throw new Error(`No photo for ${stone}`);
     return Buffer.from(await (await fetch(encodeURI(finish.link))).arrayBuffer());
   };

@@ -116,6 +116,14 @@ const STATIC_PAGES = [
     langs: ['en', 'ar'],
   },
   {
+    path: '/guides/honed-vs-polished',
+    priority: 0.8,
+    changeFrequency: 'monthly',
+    topic: 'finishGuide',
+    files: TOPIC_FILES,
+    langs: ['en', 'ar'],
+  },
+  {
     path: '/quarries',
     blocks: ['quarries'],
     priority: 0.8,

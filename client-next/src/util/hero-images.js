@@ -18,6 +18,7 @@ export const MOBILE_HEROES = new Set([
   'egyptian-granite-hero',
   'imported-marble-hero',
   'imported-granite-hero',
+  'finishes-hero',
 ]);
 
 export const PAGE_HEROES = {

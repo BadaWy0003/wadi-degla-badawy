@@ -28,9 +28,38 @@ const cardFinish = (p) =>
 
 // The stones of this topic (card data only: name, category, Honed/Polished photo) and up to
 // 8 projects that used one of them.
+// The order finishes are shown in on a guide's finish grid (others follow as stored).
+const FINISH_ORDER = [
+  'Polished',
+  'Honed',
+  'Brushed',
+  'Leather',
+  'Antique',
+  'Sand blasted',
+  'Bush Hammered',
+  'Flamed',
+  'Rough',
+  'Split Face',
+];
+
+// A guide's finish grid: one stone (`page.swatches`) in every finish it has a photo of.
+async function swatchData(page) {
+  if (!page.swatches) return null;
+  const all = (await getProducts()) || [];
+  const p = all.find((x) => String(x.name).trim() === page.swatches);
+  if (!p) return null;
+  const rank = (f) => (FINISH_ORDER.includes(f) ? FINISH_ORDER.indexOf(f) : 99);
+  const finishes = (p.finishes || [])
+    .filter((f) => f.link && !/mockup/i.test(f.finish))
+    .sort((a, b) => rank(a.finish) - rank(b.finish))
+    .map(({ finish, link, thumb, mini }) => ({ finish, link, thumb, mini }));
+  return finishes.length ? { name: String(p.name).trim(), type: p.type, finishes } : null;
+}
+
 export async function topicData(lang, key) {
   const page = TOPIC_PAGES[key];
-  if (!page.products) return { products: [], alsoProducts: [], projects: [] };
+  const swatches = await swatchData(page);
+  if (!page.products) return { products: [], alsoProducts: [], projects: [], swatches };
   const [all, projects] = await Promise.all([getProducts(), getProjects(lang)]);
   const cards = (test) =>
     test
@@ -69,7 +98,7 @@ export async function topicData(lang, key) {
       })
       .sort((a, b) => (b.compressive || 0) - (a.compressive || 0));
   }
-  return { products, alsoProducts, projects: used, table };
+  return { products, alsoProducts, projects: used, table, swatches };
 }
 
 // JSON-LD of a topic page: the page itself (published by the company, part of the website: both
