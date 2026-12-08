@@ -700,3 +700,67 @@ html[dir='rtl'] .tp-related a span {
     font-size: 24px;
   }
 }
+
+/* Stone guides (2026-12-08): comparison table built from the stones' live data, and "- " lists */
+.tp .tp-list {
+  margin: 0 0 16px;
+  padding-inline-start: 20px;
+  color: var(--tp-body);
+}
+.tp .tp-list li {
+  margin-bottom: 8px;
+}
+.tp .tp-table-wrap {
+  overflow-x: auto;
+  border: 1px solid var(--tp-line-strong);
+  border-radius: 14px;
+  margin-top: 14px;
+}
+.tp .tp-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 15px;
+  min-width: 640px;
+}
+.tp .tp-table th,
+.tp .tp-table td {
+  padding: 12px 14px;
+  text-align: start;
+  border-bottom: 1px solid var(--tp-line);
+  vertical-align: top;
+}
+.tp .tp-table thead th {
+  color: var(--tp-gold-hi);
+  font-size: 13px;
+  font-weight: 600;
+  background: var(--tp-surface);
+}
+.tp .tp-table tbody tr:last-child > * {
+  border-bottom: 0;
+}
+.tp .tp-table tbody th a {
+  color: var(--tp-text);
+  font-weight: 600;
+  text-decoration: none;
+}
+.tp .tp-table tbody th a:hover {
+  color: var(--tp-gold-hi);
+}
+.tp .tp-table tbody th small {
+  display: block;
+  color: var(--tp-muted);
+  font-weight: 400;
+  font-size: 13px;
+}
+.tp .tp-table td {
+  color: var(--tp-body);
+}
+.tp .tp-table .tp-num {
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+.tp .tp-table-note {
+  font-size: 14px;
+  color: var(--tp-muted);
+  margin-top: 10px;
+}

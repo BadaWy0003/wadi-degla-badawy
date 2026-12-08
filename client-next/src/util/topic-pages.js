@@ -52,6 +52,16 @@ export const TOPIC_PAGES = {
     products: (p) => /^galala/i.test(String(p.name).trim()),
     related: ['egyptianMarble', 'quarries', 'history', 'buyGuide'],
   },
+  // Stone guides (articles, 2026-12-08): their own address under /guides/, a "Stone guides"
+  // breadcrumb, and an optional comparison table built from the stones' live data (`table`).
+  graniteTypes: {
+    slug: 'guides/egyptian-granite-types',
+    hero: '/Assets/Media/Hero/egyptian-granite-hero.webp',
+    products: (p) => p.type === 'Egyptian Granite',
+    table: true,
+    guide: true,
+    related: ['egyptianGranite', 'kerbstone', 'cobbles', 'buyGuide'],
+  },
   buyGuide: {
     slug: 'buy-marble-from-egypt',
     hero: '/Assets/Media/Hero/buy-guide-hero.webp', // the client's loading-yard photo (2026-11-15)

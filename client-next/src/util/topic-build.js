@@ -3,7 +3,7 @@ import { buildAlternates, buildSocial } from './meta';
 import { ORG_ID, WEBSITE_ID } from './schema-ids';
 import { topicText } from './topic-content';
 import { TOPIC_PAGES } from './topic-pages';
-import { getProducts } from './product-slugs';
+import { getProducts, getProductDetailsMap } from './product-slugs';
 import { getProjects } from './projects-data';
 
 const BASE = 'https://www.wadidegla-eg.com';
@@ -45,7 +45,29 @@ export async function topicData(lang, key) {
     .filter((p) => p.materials.some((m) => ids.has(m.id)))
     .slice(0, 8)
     .map(({ id, name, city, country, thumbnail }) => ({ id, name, city, country, thumbnail }));
-  return { products, alsoProducts, projects: used };
+  // comparison table of a stone guide: the topic's stones with their colour, origin and lab
+  // values from the stone details (admin panel), strongest first
+  let table = [];
+  if (page.table) {
+    const details = (await getProductDetailsMap()) || {};
+    table = (all || [])
+      .filter(page.products)
+      .map((p) => {
+        const d = details[p.id] || {};
+        const tech = d.tech || {};
+        return {
+          name: String(p.name).trim(),
+          colour: d.colour?.[lang] || d.colour?.en || '',
+          origin: d.origin?.[lang] || d.origin?.en || '',
+          density: tech.density ?? null,
+          water: tech.waterAbsorption ?? null,
+          compressive: tech.compressiveStrength ?? null,
+          flexural: tech.flexuralStrength ?? null,
+        };
+      })
+      .sort((a, b) => (b.compressive || 0) - (a.compressive || 0));
+  }
+  return { products, alsoProducts, projects: used, table };
 }
 
 // JSON-LD of a topic page: the page itself (published by the company, part of the website: both
@@ -54,7 +76,9 @@ export async function topicData(lang, key) {
 export function topicBreadcrumb(lang, key) {
   const page = TOPIC_PAGES[key];
   const items = [{ name: topicText(lang, 'common.breadcrumbHome'), item: `${BASE}/${lang}/` }];
-  if (page.products) {
+  if (page.guide) {
+    items.push({ name: topicText(lang, 'common.breadcrumbGuides'), item: `${BASE}/${lang}/guides/` });
+  } else if (page.products) {
     items.push({
       name: topicText(lang, 'common.breadcrumbProducts'),
       item: `${BASE}/${lang}/products/`,
