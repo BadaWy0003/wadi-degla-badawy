@@ -115,8 +115,8 @@
     "bandText": "Spune-ne piatra, cantitatea și destinația. Îți răspundem cu prețul și termenul."
   },
   "notFound": {
-    "pageTitle": "404 | Wadidegla",
-    "metaDescription": "Pagina nu a fost găsită - Pagina solicitată nu a putut fi găsită pe site-ul Wadidegla.",
+    "pageTitle": "404 | Wadi Degla",
+    "metaDescription": "Pagina nu a fost găsită - Pagina solicitată nu a putut fi găsită pe site-ul Wadi Degla.",
     "logoAlt": "Logo Wadi Degla",
     "heading": "404 Pagina Nu a Fost Găsită",
     "message": "Pagina pe care o căutați ar putea fi eliminată sau este temporar indisponibilă",
@@ -796,12 +796,12 @@
     "bandText": "Trimite-ne desenele. Fabricile noastre taie și finisează pentru proiectul tău."
   },
   "myAccount": {
-    "pageTitle": "Contul Meu | Wadidegla",
+    "pageTitle": "Contul Meu | Wadi Degla",
     "metaDescription": "Gestionați detaliile contului, schimbați parola și deconectați-vă."
   },
   "partners": {
-    "pageTitle": "Parteneri | Wadidegla",
-    "metaDescription": "Partenerii și clienții noștri",
+    "pageTitle": "Parteneri și clienți internaționali | Wadi Degla",
+    "metaDescription": "Dezvoltatori, arhitecți, constructori și importatori de piatră care lucrează cu Wadi Degla în Golf, Europa, Africa și cele două Americi.",
     "breadcrumbHome": "Acasă",
     "breadcrumbCurrent": "Parteneri și Clienți",
     "cta": "Deveniți unul dintre partenerii noștri",

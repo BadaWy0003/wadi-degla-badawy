@@ -115,8 +115,8 @@
     "bandText": "Nennen Sie Stein, Menge und Ziel. Wir antworten mit Preis und Lieferzeit."
   },
   "notFound": {
-    "pageTitle": "404 | Wadidegla",
-    "metaDescription": "Seite nicht gefunden - Die angeforderte Seite konnte auf der Wadidegla-Website nicht gefunden werden.",
+    "pageTitle": "404 | Wadi Degla",
+    "metaDescription": "Seite nicht gefunden - Die angeforderte Seite konnte auf der Wadi Degla-Website nicht gefunden werden.",
     "logoAlt": "Wadi Degla Logo",
     "heading": "404 Nicht Gefunden",
     "message": "Die Seite, die Sie suchen, wurde möglicherweise entfernt oder ist vorübergehend nicht verfügbar",
@@ -796,12 +796,12 @@
     "bandText": "Senden Sie uns Ihre Pläne. Unsere Werke schneiden und veredeln für Ihr Projekt."
   },
   "myAccount": {
-    "pageTitle": "Mein Konto | Wadidegla",
+    "pageTitle": "Mein Konto | Wadi Degla",
     "metaDescription": "Verwalten Sie Ihre Kontodaten, ändern Sie das Passwort und melden Sie sich ab."
   },
   "partners": {
-    "pageTitle": "Partner | Wadidegla",
-    "metaDescription": "Unsere Partner und Kunden",
+    "pageTitle": "Internationale Partner & Kunden | Wadi Degla",
+    "metaDescription": "Bauträger, Architekten, Bauunternehmen und Natursteinimporteure, die mit Wadi Degla in der Golfregion, Europa, Afrika und Amerika arbeiten.",
     "breadcrumbHome": "Startseite",
     "breadcrumbCurrent": "Partner & Kunden",
     "cta": "Werden Sie einer unserer Partner",

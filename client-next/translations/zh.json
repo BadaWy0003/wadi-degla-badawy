@@ -115,8 +115,8 @@
     "bandText": "请告诉我们石材、数量和目的地，我们会回复价格和交货期。"
   },
   "notFound": {
-    "pageTitle": "404 | Wadidegla",
-    "metaDescription": "页面未找到 - 在Wadidegla网站上找不到所请求的页面。",
+    "pageTitle": "404 | Wadi Degla",
+    "metaDescription": "页面未找到 - 在Wadi Degla网站上找不到所请求的页面。",
     "logoAlt": "瓦迪·德格拉标志",
     "heading": "404 未找到",
     "message": "您所寻找的页面可能已被删除或暂时不可用",
@@ -796,12 +796,12 @@
     "bandText": "请发送图纸，我们的工厂会按您的项目切割和加工。"
   },
   "myAccount": {
-    "pageTitle": "我的账户 | Wadidegla",
+    "pageTitle": "我的账户 | Wadi Degla",
     "metaDescription": "管理您的账户详情、修改密码和退出登录。"
   },
   "partners": {
-    "pageTitle": "合作伙伴 | Wadidegla",
-    "metaDescription": "我们的合作伙伴和客户",
+    "pageTitle": "全球合作伙伴与客户 | Wadi Degla",
+    "metaDescription": "与Wadi Degla合作的开发商、建筑师、承包商和石材进口商，遍及海湾地区、欧洲、非洲和美洲。",
     "breadcrumbHome": "首页",
     "breadcrumbCurrent": "合作伙伴与客户",
     "cta": "成为我们的合作伙伴之一",

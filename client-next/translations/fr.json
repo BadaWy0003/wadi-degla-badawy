@@ -115,8 +115,8 @@
     "bandText": "Indiquez la pierre, la quantité et la destination. Nous répondons avec un prix et un délai."
   },
   "notFound": {
-    "pageTitle": "404 | Wadidegla",
-    "metaDescription": "Page non trouvée - La page demandée n'a pas pu être trouvée sur le site Web de Wadidegla.",
+    "pageTitle": "404 | Wadi Degla",
+    "metaDescription": "Page non trouvée - La page demandée n'a pas pu être trouvée sur le site Web de Wadi Degla.",
     "logoAlt": "Logo Wadi Degla",
     "heading": "404 Non Trouvé",
     "message": "La page que vous recherchez a peut-être été supprimée ou est temporairement indisponible",
@@ -796,12 +796,12 @@
     "bandText": "Envoyez-nous vos plans. Nos usines découpent et finissent pour votre projet."
   },
   "myAccount": {
-    "pageTitle": "Mon Compte | Wadidegla",
+    "pageTitle": "Mon Compte | Wadi Degla",
     "metaDescription": "Gérez les détails de votre compte, changez de mot de passe et déconnectez-vous."
   },
   "partners": {
-    "pageTitle": "Partenaires | Wadidegla",
-    "metaDescription": "Nos partenaires et clients",
+    "pageTitle": "Partenaires et clients internationaux | Wadi Degla",
+    "metaDescription": "Promoteurs, architectes, entrepreneurs et importateurs de pierre qui travaillent avec Wadi Degla dans le Golfe, en Europe, en Afrique et aux Amériques.",
     "breadcrumbHome": "Accueil",
     "breadcrumbCurrent": "Partenaires et Clients",
     "cta": "Devenez l'un de nos partenaires",

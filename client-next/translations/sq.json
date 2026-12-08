@@ -115,8 +115,8 @@
     "bandText": "Na tregoni gurin, sasinë dhe destinacionin. Ju përgjigjemi me çmimin dhe afatin."
   },
   "notFound": {
-    "pageTitle": "404 | Wadidegla",
-    "metaDescription": "Faqja nuk u gjet - Faqja e kërkuar nuk mund të gjendet në uebfaqen e Wadidegla.",
+    "pageTitle": "404 | Wadi Degla",
+    "metaDescription": "Faqja nuk u gjet - Faqja e kërkuar nuk mund të gjendet në uebfaqen e Wadi Degla.",
     "logoAlt": "Logoja e Wadi Degla",
     "heading": "404 Nuk U Gjet",
     "message": "Faqja që kërkoni mund të jetë hequr ose është përkohësisht e padisponueshme",
@@ -796,12 +796,12 @@
     "bandText": "Na dërgoni vizatimet. Fabrikat tona presin dhe përpunojnë për projektin tuaj."
   },
   "myAccount": {
-    "pageTitle": "Llogaria Ime | Wadidegla",
+    "pageTitle": "Llogaria Ime | Wadi Degla",
     "metaDescription": "Menaxhoni detajet e llogarisë tuaj, ndryshoni fjalëkalimin dhe dilni."
   },
   "partners": {
-    "pageTitle": "Partnerët | Wadidegla",
-    "metaDescription": "Partnerët dhe klientët tanë",
+    "pageTitle": "Partnerë dhe klientë ndërkombëtarë | Wadi Degla",
+    "metaDescription": "Zhvillues, arkitektë, ndërtues dhe importues guri që punojnë me Wadi Degla në Gji, Evropë, Afrikë dhe Amerikë.",
     "breadcrumbHome": "Ballina",
     "breadcrumbCurrent": "Partnerët dhe Klientët",
     "cta": "Bëhuni një nga partnerët tanë",
