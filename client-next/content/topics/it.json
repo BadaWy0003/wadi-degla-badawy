@@ -348,5 +348,162 @@
         "a": "Contatta il nostro team commerciale indicando pietra, quantità e destinazione, oppure richiedi un campione dalla pagina di qualsiasi pietra."
       }
     ]
+  },
+  "graniteTypes": {
+    "pageTitle": "Tipi di granito egiziano: colori e dati | Wadi Degla",
+    "metaDescription": "Confronta i 15 graniti egiziani che esportiamo: Black Aswan, Red Aswan, Halayeb, Gandolla e altri, con colori, provenienza, dati di laboratorio e usi.",
+    "heading": "Tipi di granito egiziano",
+    "intro": "L'Egitto produce alcuni dei graniti più duri e resistenti al mondo, dal nero profondo del Black Aswan alla punteggiatura bianca e nera dell'Halayeb. Questa guida confronta i 15 graniti egiziani che estraiamo, lavoriamo ed esportiamo, per aiutarti a scegliere quello giusto per il tuo progetto.\n\nTutti i valori provengono dai nostri dati e dai risultati di laboratorio: gli stessi che trovi nella pagina e nella scheda tecnica di ogni pietra.",
+    "sections": [
+      {
+        "title": "Perché scegliere il granito egiziano",
+        "text": "Il granito è una roccia magmatica: si è formato dal raffreddamento del magma, per questo è molto più duro e meno poroso del marmo o del calcare. La maggior parte dei nostri graniti assorbe meno dello 0,2% del proprio peso in acqua, il che li rende resistenti alle macchie, al gelo e al traffico intenso.\n\nPer questo ogni granito egiziano che forniamo è classificato per traffico intenso e si usa sia all'interno sia all'esterno: pavimenti molto frequentati, scale, piani cucina, facciate, pavimentazioni esterne, cordoli e cubetti. Il granito della regione di Assuan è usato in Egitto da migliaia di anni; gli antichi Egizi vi scolpirono i loro obelischi."
+      },
+      {
+        "title": "Graniti neri: Black Aswan e Magic Noir",
+        "text": "Il Black Aswan (detto anche Nero Aswan o Aswan Black) è il nostro granito più denso e resistente: 2.854 kg/m³, un assorbimento d'acqua dello 0,03% e una resistenza a compressione superiore a 200 MPa. Il suo fondo da grigio scuro a nero, con fini puntini chiari, è adatto a piani cucina, scale, facciate e pavimenti di prestigio.\n\nIl Magic Noir è un granito molto scuro dall'aspetto più uniforme, scelto quando si desidera una superficie nera e calma per pavimenti e rivestimenti."
+      },
+      {
+        "title": "Graniti rossi e rosa: Red Aswan, Royal Red, Rosa El Nasr e altri",
+        "text": "Il Red Aswan (Rosa Aswan) è il classico granito rosso egiziano: rosso rosato con grandi cristalli grigi e neri, da Assuan nell'Alto Egitto. Il Royal Red (Red Royal, Imperial Red) e il Red Fersan sono rossi più intensi, mentre il Rosa El Nasr e il Rosa Hoody sono rosa più tenui. L'Hoody Dark è un granito rosso-bruno con puntini neri.\n\nI graniti caldi sono molto richiesti per pavimentazioni, cordoli, scale e rivestimenti esterni, perché il loro colore resta stabile anche sotto un sole forte."
+      },
+      {
+        "title": "Graniti bianchi e grigi: Halayeb, Gandolla, Karnak Grey",
+        "text": "L'Halayeb (Bianco Halayeb) è un granito bianco-grigio con puntini neri della zona di Halayeb, nel sud-est dell'Egitto; il New Halayeb è più bianco, con puntini neri e grigi più fitti. Entrambi sono tra i graniti egiziani più richiesti per grandi pavimenti e facciate.\n\nIl Gandolla (Ghiandone Aswan) è grigio con puntini rosa e neri, il Karnak Grey è un grigio calmo e il Fantastic White è un granito chiaro con puntini scuri. Questi graniti neutri sono spesso usati per spazi pubblici, pavimentazioni e cordoli."
+      },
+      {
+        "title": "Marrone e verde: Brown Qusair e Verdi Green",
+        "text": "Il Brown Qusair proviene dalla zona di Quseir, sulla costa del Mar Rosso, e offre un caldo tono marrone, mentre il Verdi Green è un granito verde per i progetti che richiedono un colore particolare. Entrambi condividono la durezza e l'idoneità all'esterno dei nostri altri graniti."
+      },
+      {
+        "title": "Come scegliere il granito giusto",
+        "text": "- Pavimenti pubblici molto frequentati e scale: qualsiasi nostro granito, tutti classificati per traffico intenso; Black Aswan e Red Aswan sono i più resistenti.\n- Piani cucina: Black Aswan, Halayeb o New Halayeb, in finitura lucidata.\n- Facciate e rivestimenti esterni: Red Aswan, Gandolla, Halayeb o Royal Red.\n- Pavimentazioni esterne, cordoli e cubetti: Red Aswan, Gandolla, Halayeb o Karnak Grey fiammati o bocciardati.\n- Un aspetto uniforme su una grande superficie: ordina da un unico lotto e chiedici lastre dello stesso blocco."
+      }
+    ],
+    "tableTitle": "Confronta i graniti egiziani",
+    "tableNote": "Valori di laboratorio per pietra, secondo i metodi ASTM. La pietra naturale varia: verifica sempre un campione.",
+    "faq": [
+      {
+        "q": "Qual è il granito egiziano più duro?",
+        "a": "Il Black Aswan: ha la densità più alta (2.854 kg/m³), l'assorbimento d'acqua più basso (0,03%) e le resistenze a compressione e a flessione più elevate tra i nostri graniti."
+      },
+      {
+        "q": "Il granito egiziano si può usare all'esterno?",
+        "a": "Sì. Tutti i nostri graniti egiziani sono classificati per traffico intenso e assorbono pochissima acqua, quindi si usano per facciate, pavimentazioni esterne, scale, cordoli e cubetti."
+      },
+      {
+        "q": "Quali finiture sono disponibili?",
+        "a": "La lucidatura è la finitura standard. Le finiture levigata, fiammata, bocciardata ed effetto pelle si possono realizzare su richiesta, a seconda della pietra e dell'uso."
+      },
+      {
+        "q": "Posso avere un campione?",
+        "a": "Sì. I piccoli campioni sono gratuiti; paghi solo il corriere. Puoi richiederne uno dalla pagina di qualsiasi pietra."
+      }
+    ]
+  },
+  "limestoneCompare": {
+    "pageTitle": "Calcare Galala, Sunny o Sinai Pearl? Confronto | Wadi Degla",
+    "metaDescription": "Confronta i tre calcari beige egiziani più noti: Galala, Sunny e Sinai Pearl. Colore, dati di laboratorio, impieghi e quale scegliere per il tuo progetto.",
+    "heading": "Galala, Sunny o Sinai Pearl",
+    "intro": "Galala, Sunny e Sinai Pearl sono i tre calcari beige egiziani su cui gli acquirenti ci fanno più domande. Da lontano si somigliano, ma differiscono per colore, disegno, densità e assorbimento d'acqua, e sono proprio queste differenze a decidere quale si adatta al tuo pavimento, alla tua parete o alla tua facciata.\n\nQuesta guida confronta le sette scelte che esportiamo, con gli stessi valori di laboratorio presenti nella pagina e nella scheda tecnica di ogni pietra. Il Galala e il Beige Sinai Pearl provengono dalle cave di Wadi Degla.",
+    "sections": [
+      {
+        "title": "Galala: un crema-beige calmo e uniforme",
+        "text": "Il Galala è il calcare egiziano più noto: una pietra crema-beige a grana fine e uniforme, con poche venature, estratta sui monti Galala vicino al Golfo di Suez, dove Wadi Degla aprì la sua prima cava nel 1980. Il Galala Extra è la scelta superiore: il colore più uniforme e la superficie più pulita.\n\nIl Galala è denso (2.675 kg/m³) e assorbe pochissima acqua (0,17%; Galala Extra 0,12%), il valore più basso delle tre famiglie. Il suo colore calmo e costante lo rende il preferito per grandi pavimenti, hall d'albergo, centri commerciali e ville, dove conta un aspetto uniforme su migliaia di metri quadrati. Pur essendo un calcare, è ancora spesso venduto come «marmo Galala»."
+      },
+      {
+        "title": "Sunny: beige caldo con segni naturali",
+        "text": "Il Sunny è uno dei calcari egiziani più usati e di solito il più economico dei tre. Il suo fondo beige caldo presenta segni naturali visibili, che lo rendono più vivace del Galala. Esiste in tre scelte: Sunny Light (beige chiaro e morbido), Sunny Dark (un beige più intenso) e Fantazia Sunny (un aspetto vario e più disegnato).\n\nLe tre scelte Sunny sono la stessa pietra e condividono un unico risultato di laboratorio: 2.618 kg/m³ e 0,29% di assorbimento d'acqua. Il Sunny è adatto a pavimenti, rivestimenti murali, scale e davanzali in abitazioni, hotel e progetti commerciali dove il budget conta e una superficie naturale e di carattere è benvenuta."
+      },
+      {
+        "title": "Sinai Pearl: beige chiaro o grigio moderno",
+        "text": "Il Sinai Pearl, in passato venduto come Triesta, esiste in due colori. Il Beige Sinai Pearl è un beige chiaro con una superficie leggermente disegnata e venature sottili: una delle nostre pietre più vendute, scelta da distributori e architetti nel Regno Unito, in Australia, negli Stati Uniti e in tutta Europa. Il Dark Sinai Pearl è la sua scelta grigio-beige, dall'effetto più fresco e moderno.\n\nIl Dark Sinai Pearl è il più resistente di questo confronto (137 MPa a compressione, 38,8 Ha di resistenza all'abrasione). Il Beige Sinai Pearl assorbe più acqua (1,31%) del Galala o del Sunny, quindi consigliamo di trattarlo con un impregnante nelle zone umide come bagni, bordi piscina e pavimentazioni esterne."
+      },
+      {
+        "title": "Cosa hanno in comune",
+        "text": "- Tutti e tre sono calcari egiziani, non marmi, anche se il commercio li chiama spesso «marmo egiziano».\n- Tutti sono classificati per traffico medio: abitazioni, hall d'albergo, negozi e ristoranti.\n- Tutti sono forniti in blocchi, lastre e piastrelle, nei formati standard 30×60, 40×40, 60×60 e 60×120 cm, con spessori da 1 a 8 cm.\n- Tutti possono essere lucidati, levigati, spazzolati, sabbiati, bocciardati, anticati o spaccati.\n- Tutti si usano per pavimenti, rivestimenti murali, rivestimenti esterni, scale e davanzali."
+      },
+      {
+        "title": "Quale scegliere?",
+        "text": "- Un grande pavimento uniforme (hotel, centro commerciale, villa): Galala o Galala Extra.\n- Il miglior rapporto qualità-prezzo per pavimenti e pareti: Sunny Light o Sunny Dark.\n- Un aspetto vivace e disegnato: Fantazia Sunny.\n- Un beige chiaro e morbido con venature sottili: Beige Sinai Pearl.\n- Un grigio-beige moderno, o la scelta più resistente per le zone di passaggio: Dark Sinai Pearl.\n- Rivestimento esterno: uno qualsiasi; scegli Galala o Sunny dove l'acqua è un problema, oppure tratta con impregnante il Beige Sinai Pearl.\n- Per un colore omogeneo in un grande progetto, ordina tutta la quantità da un unico lotto e chiedici lastre dello stesso blocco."
+      }
+    ],
+    "tableTitle": "Confronta Galala, Sunny e Sinai Pearl",
+    "tableNote": "Valori di laboratorio per pietra, secondo i metodi ASTM. Le scelte Sunny condividono un unico rapporto di laboratorio. La pietra naturale varia: verifica sempre un campione.",
+    "faq": [
+      {
+        "q": "Il Galala è marmo o calcare?",
+        "a": "Il Galala è un calcare. Viene spesso venduto come «marmo Galala» perché si lucida come il marmo, ma geologicamente è un calcare compatto e denso."
+      },
+      {
+        "q": "Qual è il più economico: Galala, Sunny o Sinai Pearl?",
+        "a": "Il Sunny è di solito il più economico. I prezzi dipendono da scelta, finitura, formato e quantità: chiedici un preventivo per il tuo progetto."
+      },
+      {
+        "q": "Qual è il migliore per l'esterno?",
+        "a": "Galala e Sunny assorbono meno acqua, quindi sono le scelte più semplici all'esterno. Il Dark Sinai Pearl è il più resistente. Anche il Beige Sinai Pearl va bene all'esterno, ma consigliamo di trattarlo con un impregnante."
+      },
+      {
+        "q": "Il Sinai Pearl è lo stesso del Triesta?",
+        "a": "Sì. Il Beige Sinai Pearl era venduto come Triesta Beige e il Dark Sinai Pearl come Triesta Grey. Sono cambiati solo i nomi."
+      },
+      {
+        "q": "Posso avere campioni di tutti e tre?",
+        "a": "Sì. I piccoli campioni sono gratuiti; paghi solo il corriere. Richiedine uno dalla pagina di qualsiasi pietra, oppure chiedici un set di tutti e tre."
+      }
+    ]
+  },
+  "finishGuide": {
+    "pageTitle": "Pietra levigata o lucidata: quale finitura? | Wadi Degla",
+    "metaDescription": "Marmo, calcare e granito levigati o lucidati: aspetto, scivolosità, usura e quale finitura scegliere per pavimenti, cucine, bagni ed esterni.",
+    "heading": "Pietra levigata o lucidata",
+    "intro": "La finitura cambia l'aspetto, il tatto e l'usura di una pietra quanto la pietra stessa. Lo stesso blocco di Galala può uscire dal nostro stabilimento lucido come uno specchio, morbido e opaco, o abbastanza ruvido da camminarci a bordo piscina.\n\nQuesta guida spiega le due finiture tra cui gli acquirenti esitano di più, levigata e lucidata, poi le finiture strutturate che offriamo per scale, facciate e pavimentazioni esterne, e quale finitura usare dove.",
+    "swatchesTitle": "Una pietra, tutte le finiture",
+    "swatchesText": "La stessa pietra, il calcare Galala, in ogni finitura che produciamo. Nota come le finiture opache rendono il colore più chiaro e morbido, e come quelle strutturate esaltano il disegno della pietra.",
+    "swatchesLink": "Vedi {{name}} e le sue finiture",
+    "sections": [
+      {
+        "title": "Lucidato: brillante e intenso",
+        "text": "Una finitura lucidata si ottiene con abrasivi sempre più fini finché la superficie riflette la luce come uno specchio. La lucidatura intensifica il colore e fa risaltare al massimo venature e disegno; per questo showroom e hall d'albergo la adorano.\n\nUna superficie lucidata è la più chiusa, quindi resiste bene alle macchie. Ma può essere scivolosa quando è bagnata e, su marmo e calcare, acidi come succo di limone o aceto possono lasciare segni opachi (corrosioni) più visibili su una superficie lucida. Il granito lucidato è molto meno sensibile agli acidi: per questo è la scelta classica per i piani cucina."
+      },
+      {
+        "title": "Levigato: liscio e opaco",
+        "text": "Una finitura levigata si ferma prima delle ultime fasi di lucidatura. La superficie è perfettamente liscia e piana, ma opaca o satinata, senza riflessi. Il colore appare più chiaro e calmo, le venature più morbide.\n\nLa pietra levigata nasconde molto meglio della lucidata i piccoli graffi, i segni del calpestio e le corrosioni, e offre più presa sotto i piedi. Per questo è la scelta abituale per pavimenti di passaggio, bagni e cucine in marmo e calcare. Essendo un po' più aperta, beneficia di un buon trattamento impregnante."
+      },
+      {
+        "title": "Levigato e lucidato a colpo d'occhio",
+        "text": "- Aspetto: il lucidato è brillante e riflettente; il levigato è opaco e morbido.\n- Colore: il lucidato appare più scuro e intenso; il levigato più chiaro e calmo.\n- Presa: il lucidato può essere scivoloso da bagnato; il levigato offre più presa.\n- Graffi e corrosioni: più visibili sul lucidato; il levigato li nasconde.\n- Macchie: il lucidato le resiste meglio; il levigato richiede un impregnante.\n- Manutenzione: il lucidato va rilucidato per mantenere la brillantezza nelle zone di passaggio; il levigato invecchia meglio.\n- Ideale per: lucidato su pareti, pavimenti di pregio e piani in granito; levigato su pavimenti di passaggio, bagni e cucine in marmo o calcare."
+      },
+      {
+        "title": "Finiture strutturate per scale, facciate ed esterni",
+        "text": "- Spazzolato: trattato con spazzole abrasive per un aspetto leggermente strutturato e vissuto, piacevole a piedi nudi.\n- Effetto pelle: una superficie leggermente strutturata con una lieve lucentezza, che nasconde impronte e segni d'acqua.\n- Anticato: un aspetto antico e burattato per uno stile classico o rustico.\n- Sabbiato: una grana fine e uniforme ottenuta con sabbia a pressione; buona presa per bordi piscina e terrazze.\n- Bocciardato: una superficie puntinata ottenuta con la bocciarda; presa forte per pavimentazioni esterne, gradini e spazi pubblici.\n- Fiammato: una superficie ruvida ottenuta con una fiamma intensa, soprattutto sul granito; per pavimentazioni esterne, cordoli e cubetti.\n- Spaccato: una faccia scolpita in rilievo per pareti decorative e facciate."
+      },
+      {
+        "title": "Quale finitura per quale ambiente?",
+        "text": "- Soggiorni, hall d'albergo e pareti decorative: lucidato, oppure levigato per un effetto più sobrio.\n- Pavimenti di passaggio in case, negozi e uffici: levigato.\n- Bagni e docce: levigato a parete; levigato, spazzolato o sabbiato a pavimento.\n- Piani cucina: granito lucidato o effetto pelle; levigato se scegli marmo o calcare.\n- Scale: levigato o spazzolato all'interno; sabbiato o bocciardato all'esterno.\n- Bordi piscina, terrazze e pavimentazioni esterne: sabbiato, bocciardato o fiammato (granito).\n- Facciate: levigato o sabbiato per un aspetto pulito; spaccato per dare texture."
+      }
+    ],
+    "faq": [
+      {
+        "q": "La pietra levigata è meno scivolosa di quella lucidata?",
+        "a": "Sì. Una superficie levigata offre più presa di una lucidata, soprattutto da bagnata. Per zone umide o esterne scegli una finitura strutturata come sabbiato o bocciardato."
+      },
+      {
+        "q": "Un pavimento lucidato si può levigare in seguito, o viceversa?",
+        "a": "Sì. Un restauratore della pietra può levigare in opera un pavimento lucidato, o lucidarne uno levigato. È un normale lavoro di manutenzione della pietra naturale."
+      },
+      {
+        "q": "Qual è la finitura migliore per un piano cucina?",
+        "a": "Il granito lucidato o effetto pelle è il più tollerante: resiste a macchie, calore e acidi. Se preferisci marmo o calcare, una finitura levigata nasconde meglio della lucida i segni di limone, vino o aceto."
+      },
+      {
+        "q": "Devo trattare la mia pietra con un impregnante?",
+        "a": "Il trattamento è consigliato per la maggior parte delle pietre naturali, soprattutto per le finiture levigate e strutturate e per le pietre più assorbenti. Ripetilo con la frequenza indicata dal produttore del prodotto."
+      },
+      {
+        "q": "Posso avere campioni in finiture diverse?",
+        "a": "Sì. I piccoli campioni sono gratuiti; paghi solo il corriere. Indicaci le finiture che vuoi confrontare quando richiedi un campione dalla pagina di una pietra."
+      }
+    ]
   }
 }

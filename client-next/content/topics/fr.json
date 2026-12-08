@@ -348,5 +348,162 @@
         "a": "Contactez notre équipe commerciale avec votre pierre, vos quantités et votre destination, ou demandez un échantillon depuis la page de n'importe quelle pierre."
       }
     ]
+  },
+  "graniteTypes": {
+    "pageTitle": "Types de granit égyptien : couleurs et données | Wadi Degla",
+    "metaDescription": "Comparez les 15 granits égyptiens que nous exportons : Black Aswan, Red Aswan, Halayeb, Gandolla… couleurs, origines, données de labo et usages.",
+    "heading": "Les types de granit égyptien",
+    "intro": "L'Égypte produit certains des granits les plus durs et les plus résistants au monde, du noir profond du Black Aswan au moucheté blanc et noir du Halayeb. Ce guide compare les 15 granits égyptiens que nous extrayons, débitons et exportons, pour vous aider à choisir celui qui convient à votre projet.\n\nTous les chiffres proviennent de nos données et de nos résultats de laboratoire : les mêmes que sur la page et la fiche technique de chaque pierre.",
+    "sections": [
+      {
+        "title": "Pourquoi choisir le granit égyptien",
+        "text": "Le granit est une roche magmatique : il s'est formé à partir de magma refroidi, il est donc bien plus dur et moins poreux que le marbre ou le calcaire. La plupart de nos granits absorbent moins de 0,2 % de leur poids en eau, ce qui les rend résistants aux taches, au gel et au passage intense.\n\nC'est pourquoi chaque granit égyptien que nous fournissons est classé pour un trafic intense et s'utilise à l'intérieur comme à l'extérieur : sols très fréquentés, escaliers, plans de travail de cuisine, façades, dallages extérieurs, bordures et pavés. Le granit de la région d'Assouan est utilisé en Égypte depuis des milliers d'années ; les anciens Égyptiens y ont taillé leurs obélisques."
+      },
+      {
+        "title": "Granits noirs : Black Aswan et Magic Noir",
+        "text": "Le Black Aswan (aussi appelé Nero Aswan ou Aswan Black) est notre granit le plus dense et le plus résistant : 2 854 kg/m³, une absorption d'eau de 0,03 % et une résistance à la compression supérieure à 200 MPa. Son fond gris foncé à noir, parsemé de fines taches claires, convient aux plans de travail, escaliers, façades et sols de prestige.\n\nLe Magic Noir est un granit très foncé à l'aspect plus uniforme, choisi lorsqu'on veut une surface noire et calme pour les sols et les revêtements."
+      },
+      {
+        "title": "Granits rouges et roses : Red Aswan, Royal Red, Rosa El Nasr et autres",
+        "text": "Le Red Aswan (Rosa Aswan) est le granit rouge égyptien classique : rouge rosé à gros cristaux gris et noirs, d'Assouan en Haute-Égypte. Le Royal Red (Red Royal, Imperial Red) et le Red Fersan sont d'un rouge plus profond, tandis que le Rosa El Nasr et le Rosa Hoody sont d'un rose plus doux. Le Hoody Dark est un granit rouge-brun moucheté de noir.\n\nLes granits chauds sont appréciés pour les dallages, bordures, escaliers et revêtements extérieurs, car leur couleur reste stable sous un soleil intense."
+      },
+      {
+        "title": "Granits blancs et gris : Halayeb, Gandolla, Karnak Grey",
+        "text": "Le Halayeb (Bianco Halayeb) est un granit blanc-gris moucheté de noir, de la région de Halayeb au sud-est de l'Égypte ; le New Halayeb est plus blanc, avec des taches noires et grises plus denses. Tous deux comptent parmi les granits égyptiens les plus demandés pour les grands sols et les façades.\n\nLe Gandolla (Ghiandone Aswan) est gris moucheté de rose et de noir, le Karnak Grey est un gris calme, et le Fantastic White est un granit clair à taches foncées. Ces granits neutres sont souvent utilisés pour les espaces publics, les dallages et les bordures."
+      },
+      {
+        "title": "Brun et vert : Brown Qusair et Verdi Green",
+        "text": "Le Brown Qusair provient de la région de Quseir, sur la côte de la mer Rouge, et offre une teinte brune chaleureuse, tandis que le Verdi Green est un granit vert pour les projets qui demandent une couleur singulière. Tous deux partagent la dureté et l'usage extérieur de nos autres granits."
+      },
+      {
+        "title": "Comment choisir le bon granit",
+        "text": "- Sols publics très fréquentés et escaliers : n'importe lequel de nos granits, tous classés pour un trafic intense ; le Black Aswan et le Red Aswan sont les plus résistants.\n- Plans de travail de cuisine : Black Aswan, Halayeb ou New Halayeb, en finition polie.\n- Façades et revêtements extérieurs : Red Aswan, Gandolla, Halayeb ou Royal Red.\n- Dallages extérieurs, bordures et pavés : Red Aswan, Gandolla, Halayeb ou Karnak Grey en finition flammée ou bouchardée.\n- Un aspect uniforme sur une grande surface : commandez dans un même lot et demandez-nous des tranches issues du même bloc."
+      }
+    ],
+    "tableTitle": "Comparer les granits égyptiens",
+    "tableNote": "Valeurs de laboratoire par pierre, selon les méthodes ASTM. La pierre naturelle varie : vérifiez toujours un échantillon.",
+    "faq": [
+      {
+        "q": "Quel est le granit égyptien le plus dur ?",
+        "a": "Le Black Aswan : il a la densité la plus élevée (2 854 kg/m³), l'absorption d'eau la plus faible (0,03 %) et les meilleures résistances à la compression et à la flexion de nos granits."
+      },
+      {
+        "q": "Le granit égyptien peut-il être utilisé à l'extérieur ?",
+        "a": "Oui. Tous nos granits égyptiens sont classés pour un trafic intense et absorbent très peu d'eau ; ils servent donc aux façades, dallages extérieurs, escaliers, bordures et pavés."
+      },
+      {
+        "q": "Quelles finitions sont disponibles ?",
+        "a": "La finition polie est la finition standard. Les finitions adoucie, flammée, bouchardée et cuir peuvent être réalisées sur demande, selon la pierre et l'usage."
+      },
+      {
+        "q": "Puis-je obtenir un échantillon ?",
+        "a": "Oui. Les petits échantillons sont gratuits ; vous ne payez que le transport express. Vous pouvez en demander un depuis la page de n'importe quelle pierre."
+      }
+    ]
+  },
+  "limestoneCompare": {
+    "pageTitle": "Calcaire Galala, Sunny ou Sinai Pearl ? | Wadi Degla",
+    "metaDescription": "Comparez les trois calcaires beiges égyptiens les plus connus : Galala, Sunny et Sinai Pearl. Couleur, données de labo, usages et lequel choisir.",
+    "heading": "Galala, Sunny ou Sinai Pearl",
+    "intro": "Galala, Sunny et Sinai Pearl sont les trois calcaires beiges égyptiens sur lesquels les acheteurs nous interrogent le plus. De loin ils se ressemblent, mais ils diffèrent par la couleur, le motif, la densité et l'absorption d'eau, et ce sont ces différences qui décident lequel convient à votre sol, votre mur ou votre façade.\n\nCe guide compare les sept sélections que nous exportons, avec les mêmes chiffres de laboratoire que sur la page et la fiche technique de chaque pierre. Le Galala et le Beige Sinai Pearl proviennent des carrières de Wadi Degla.",
+    "sections": [
+      {
+        "title": "Galala : un crème-beige calme et uniforme",
+        "text": "Le Galala est le calcaire égyptien le plus connu. C'est une pierre crème-beige au grain fin et régulier, avec peu de veines, extraite dans les monts Galala près du golfe de Suez, où Wadi Degla a ouvert sa première carrière en 1980. Le Galala Extra est la sélection supérieure : la couleur la plus uniforme et la surface la plus nette.\n\nLe Galala est dense (2 675 kg/m³) et absorbe très peu d'eau (0,17 % ; Galala Extra 0,12 %), la valeur la plus faible des trois familles. Sa couleur calme et constante en fait un favori pour les grands sols, halls d'hôtel, centres commerciaux et villas, où compte un aspect uniforme sur des milliers de mètres carrés. Bien qu'il s'agisse d'un calcaire, il est encore souvent vendu sous le nom de « marbre Galala »."
+      },
+      {
+        "title": "Sunny : un beige chaud aux marques naturelles",
+        "text": "Le Sunny est l'un des calcaires égyptiens les plus utilisés et généralement le plus économique des trois. Son fond beige chaud porte des marques naturelles visibles, ce qui le rend plus vivant que le Galala. Il existe en trois sélections : Sunny Light (beige clair et doux), Sunny Dark (un beige plus profond) et Fantazia Sunny (un aspect varié et plus veiné).\n\nLes trois sélections Sunny sont la même pierre et partagent un seul jeu de résultats de laboratoire : 2 618 kg/m³ et 0,29 % d'absorption d'eau. Le Sunny convient aux sols, revêtements muraux, escaliers et appuis de fenêtre dans les maisons, hôtels et projets commerciaux où le budget compte et où une surface naturelle et pleine de caractère est la bienvenue."
+      },
+      {
+        "title": "Sinai Pearl : beige clair ou gris moderne",
+        "text": "Le Sinai Pearl, autrefois vendu sous le nom de Triesta, existe en deux couleurs. Le Beige Sinai Pearl est un beige clair à la surface légèrement motivée et aux veines discrètes : l'une de nos pierres les plus vendues, choisie par des distributeurs et des architectes au Royaume-Uni, en Australie, aux États-Unis et dans toute l'Europe. Le Dark Sinai Pearl est sa sélection gris-beige, au rendu plus frais et plus moderne.\n\nLe Dark Sinai Pearl est le plus résistant de cette comparaison (137 MPa en compression, 38,8 Ha de résistance à l'abrasion). Le Beige Sinai Pearl absorbe plus d'eau (1,31 %) que le Galala ou le Sunny ; nous recommandons donc de l'imperméabiliser dans les zones humides comme les salles de bains, les abords de piscine et les dallages extérieurs."
+      },
+      {
+        "title": "Ce qu'ils ont en commun",
+        "text": "- Tous trois sont des calcaires égyptiens, pas des marbres, même si le commerce les appelle souvent « marbre égyptien ».\n- Tous sont classés pour un trafic moyen : maisons, halls d'hôtel, boutiques et restaurants.\n- Tous sont fournis en blocs, tranches et carreaux, aux formats standard 30×60, 40×40, 60×60 et 60×120 cm, en épaisseurs de 1 à 8 cm.\n- Tous peuvent recevoir une finition polie, adoucie, brossée, sablée, bouchardée, vieillie ou éclatée.\n- Tous servent pour les sols, revêtements muraux, revêtements extérieurs, escaliers et appuis de fenêtre."
+      },
+      {
+        "title": "Lequel choisir ?",
+        "text": "- Un grand sol uniforme (hôtel, centre commercial, villa) : Galala ou Galala Extra.\n- Le meilleur rapport qualité-prix pour sols et murs : Sunny Light ou Sunny Dark.\n- Un aspect vivant et veiné : Fantazia Sunny.\n- Un beige clair et doux aux veines discrètes : Beige Sinai Pearl.\n- Un gris-beige moderne, ou l'option la plus résistante pour les zones fréquentées : Dark Sinai Pearl.\n- Revêtement de façade : n'importe lequel ; choisissez Galala ou Sunny là où l'eau pose problème, ou imperméabilisez le Beige Sinai Pearl.\n- Pour une couleur homogène sur un grand projet, commandez toute la quantité dans un même lot et demandez-nous des tranches issues du même bloc."
+      }
+    ],
+    "tableTitle": "Comparer Galala, Sunny et Sinai Pearl",
+    "tableNote": "Valeurs de laboratoire par pierre, selon les méthodes ASTM. Les sélections Sunny partagent un même rapport de laboratoire. La pierre naturelle varie : vérifiez toujours un échantillon.",
+    "faq": [
+      {
+        "q": "Le Galala est-il un marbre ou un calcaire ?",
+        "a": "Le Galala est un calcaire. Il est souvent vendu comme « marbre Galala » car il se polit comme un marbre, mais géologiquement c'est un calcaire compact et dense."
+      },
+      {
+        "q": "Lequel est le moins cher : Galala, Sunny ou Sinai Pearl ?",
+        "a": "Le Sunny est généralement le plus économique. Les prix dépendent de la sélection, de la finition, du format et de la quantité : demandez-nous un devis pour votre projet."
+      },
+      {
+        "q": "Lequel est le meilleur pour l'extérieur ?",
+        "a": "Le Galala et le Sunny absorbent le moins d'eau : ce sont les choix les plus simples en extérieur. Le Dark Sinai Pearl est le plus résistant. Le Beige Sinai Pearl convient aussi à l'extérieur, mais nous recommandons de l'imperméabiliser."
+      },
+      {
+        "q": "Le Sinai Pearl est-il le même que le Triesta ?",
+        "a": "Oui. Le Beige Sinai Pearl était vendu sous le nom de Triesta Beige et le Dark Sinai Pearl sous celui de Triesta Grey. Seuls les noms ont changé."
+      },
+      {
+        "q": "Puis-je obtenir des échantillons des trois ?",
+        "a": "Oui. Les petits échantillons sont gratuits ; vous ne payez que le transport express. Demandez-en un depuis la page de n'importe quelle pierre, ou demandez-nous un jeu des trois."
+      }
+    ]
+  },
+  "finishGuide": {
+    "pageTitle": "Pierre adoucie ou polie : quelle finition ? | Wadi Degla",
+    "metaDescription": "Marbre, calcaire et granit adoucis ou polis : aspect, glissance, usure, et quelle finition pour sols, cuisines, salles de bains et extérieur.",
+    "heading": "Pierre adoucie ou polie",
+    "intro": "La finition change l'aspect, le toucher et l'usure d'une pierre autant que la pierre elle-même. Un même bloc de Galala peut quitter notre usine brillant comme un miroir, doux et mat, ou assez rugueux pour marcher au bord d'une piscine.\n\nCe guide explique les deux finitions entre lesquelles les acheteurs hésitent le plus, adoucie et polie, puis les finitions texturées que nous proposons pour les escaliers, façades et dallages extérieurs, et quelle finition utiliser où.",
+    "swatchesTitle": "Une pierre, toutes les finitions",
+    "swatchesText": "La même pierre, le calcaire Galala, dans chaque finition que nous produisons. Remarquez comme les finitions mates rendent la couleur plus claire et plus douce, et comme les finitions texturées font ressortir le motif de la pierre.",
+    "swatchesLink": "Voir {{name}} et ses finitions",
+    "sections": [
+      {
+        "title": "Poli : brillant et profond",
+        "text": "Une finition polie est obtenue avec des abrasifs de plus en plus fins, jusqu'à ce que la surface reflète la lumière comme un miroir. Le polissage approfondit la couleur et fait ressortir au maximum les veines et le motif ; c'est pourquoi les showrooms et les halls d'hôtel l'adorent.\n\nUne surface polie est la plus fermée : elle résiste bien aux taches. Mais elle peut être glissante lorsqu'elle est mouillée et, sur le marbre et le calcaire, les acides comme le jus de citron ou le vinaigre peuvent laisser des marques ternes (attaque acide) qui se voient davantage sur une surface brillante. Le granit poli est bien moins sensible aux acides, ce qui en fait le choix classique pour les plans de travail de cuisine."
+      },
+      {
+        "title": "Adouci : lisse et mat",
+        "text": "Une finition adoucie s'arrête avant les dernières étapes du polissage. La surface est parfaitement lisse et plane, mais mate ou satinée, sans reflet. La couleur paraît plus claire et plus calme, et les veines plus douces.\n\nLa pierre adoucie masque bien mieux que la pierre polie les petites rayures, les traces de passage et les marques d'acide, et elle offre plus d'adhérence sous le pied. C'est pourquoi elle est le choix habituel pour les sols fréquentés, les salles de bains et les cuisines en marbre et en calcaire. Un peu plus ouverte, elle gagne à être protégée par un bon imperméabilisant."
+      },
+      {
+        "title": "Adouci ou poli en un coup d'œil",
+        "text": "- Aspect : le poli est brillant et réfléchissant ; l'adouci est mat et doux.\n- Couleur : le poli paraît plus foncé et plus riche ; l'adouci plus clair et plus calme.\n- Adhérence : le poli peut être glissant mouillé ; l'adouci adhère mieux.\n- Rayures et attaques acides : plus visibles sur le poli ; l'adouci les masque.\n- Taches : le poli y résiste le mieux ; l'adouci a besoin d'un imperméabilisant.\n- Entretien : le poli doit être repoli pour garder son brillant dans les zones de passage ; l'adouci vieillit plus joliment.\n- Idéal pour : le poli sur les murs, sols d'exception et plans de travail en granit ; l'adouci sur les sols fréquentés, salles de bains et cuisines en marbre ou calcaire."
+      },
+      {
+        "title": "Finitions texturées pour escaliers, façades et extérieurs",
+        "text": "- Brossé : traité avec des brosses abrasives pour un aspect légèrement texturé et patiné, agréable pieds nus.\n- Finition cuir : une surface légèrement texturée avec un léger lustre, qui masque les traces de doigts et d'eau.\n- Vieilli : un aspect ancien et tonneauté pour un style classique ou rustique.\n- Sablé : un grain fin et régulier obtenu au sable sous pression ; bonne adhérence pour les abords de piscine et les terrasses.\n- Bouchardé : une surface piquetée obtenue à la boucharde ; forte adhérence pour les dallages extérieurs, marches et espaces publics.\n- Flammé : une surface rugueuse obtenue à la flamme intense, surtout sur le granit ; pour les dallages extérieurs, bordures et pavés.\n- Éclaté : une face taillée en relief pour les murs décoratifs et les façades."
+      },
+      {
+        "title": "Quelle finition pour quel endroit ?",
+        "text": "- Salons, halls d'hôtel et murs décoratifs : poli, ou adouci pour un rendu plus sobre.\n- Sols fréquentés des maisons, boutiques et bureaux : adouci.\n- Salles de bains et douches : adouci aux murs ; adouci, brossé ou sablé au sol.\n- Plans de travail de cuisine : granit poli ou finition cuir ; adouci si vous choisissez le marbre ou le calcaire.\n- Escaliers : adouci ou brossé à l'intérieur ; sablé ou bouchardé à l'extérieur.\n- Abords de piscine, terrasses et dallages extérieurs : sablé, bouchardé ou flammé (granit).\n- Façades : adouci ou sablé pour un aspect net ; éclaté pour la texture."
+      }
+    ],
+    "faq": [
+      {
+        "q": "La pierre adoucie est-elle moins glissante que la pierre polie ?",
+        "a": "Oui. Une surface adoucie adhère mieux qu'une surface polie, surtout mouillée. Pour les zones humides ou extérieures, choisissez une finition texturée comme le sablé ou le bouchardé."
+      },
+      {
+        "q": "Un sol poli peut-il être adouci plus tard, ou l'inverse ?",
+        "a": "Oui. Un spécialiste de la rénovation de la pierre peut adoucir un sol poli sur place, ou polir un sol adouci. C'est un entretien courant de la pierre naturelle."
+      },
+      {
+        "q": "Quelle est la meilleure finition pour un plan de travail de cuisine ?",
+        "a": "Le granit poli ou en finition cuir est le plus tolérant : il résiste aux taches, à la chaleur et aux acides. Si vous voulez du marbre ou du calcaire, une finition adoucie masque mieux qu'un brillant les marques de citron, de vin ou de vinaigre."
+      },
+      {
+        "q": "Dois-je imperméabiliser ma pierre ?",
+        "a": "L'imperméabilisation est recommandée pour la plupart des pierres naturelles, surtout pour les finitions adoucies et texturées et les pierres plus absorbantes. Renouvelez-la aussi souvent que le recommande le fabricant du produit."
+      },
+      {
+        "q": "Puis-je obtenir des échantillons dans différentes finitions ?",
+        "a": "Oui. Les petits échantillons sont gratuits ; vous ne payez que le transport express. Indiquez les finitions que vous souhaitez comparer lorsque vous demandez un échantillon depuis la page d'une pierre."
+      }
+    ]
   }
 }

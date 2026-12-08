@@ -348,5 +348,162 @@
         "a": "Contacte con nuestro equipo comercial indicando la piedra, las cantidades y el destino, o solicite una muestra desde la página de cualquier piedra."
       }
     ]
+  },
+  "graniteTypes": {
+    "pageTitle": "Tipos de granito egipcio: colores y datos | Wadi Degla",
+    "metaDescription": "Compare los 15 granitos egipcios que exportamos: Black Aswan, Red Aswan, Halayeb, Gandolla y más, con colores, orígenes, datos de laboratorio y usos.",
+    "heading": "Tipos de granito egipcio",
+    "intro": "Egipto produce algunos de los granitos más duros y resistentes del mundo, desde el negro profundo del Black Aswan hasta el moteado blanco y negro del Halayeb. Esta guía compara los 15 granitos egipcios que extraemos, cortamos y exportamos, para que elija el adecuado para su proyecto.\n\nTodas las cifras proceden de nuestros datos y resultados de laboratorio: las mismas que encontrará en la página y la ficha técnica de cada piedra.",
+    "sections": [
+      {
+        "title": "Por qué elegir granito egipcio",
+        "text": "El granito es una roca ígnea: se formó a partir de magma enfriado, por lo que es mucho más duro y menos poroso que el mármol o la caliza. La mayoría de nuestros granitos absorben menos del 0,2 % de su peso en agua, lo que los hace resistentes a las manchas, las heladas y el tránsito intenso.\n\nPor eso todos los granitos egipcios que suministramos están clasificados para tránsito intenso y se usan en interior y exterior: suelos muy transitados, escaleras, encimeras de cocina, fachadas, pavimentos exteriores, bordillos y adoquines. El granito de la región de Asuán se usa en Egipto desde hace miles de años; los antiguos egipcios tallaron en él sus obeliscos."
+      },
+      {
+        "title": "Granitos negros: Black Aswan y Magic Noir",
+        "text": "El Black Aswan (también llamado Nero Aswan o Aswan Black) es nuestro granito más denso y resistente: 2.854 kg/m³, una absorción de agua del 0,03 % y una resistencia a la compresión superior a 200 MPa. Su fondo gris oscuro a negro con finas motas claras es ideal para encimeras, escaleras, fachadas y suelos de prestigio.\n\nEl Magic Noir es un granito muy oscuro de aspecto más uniforme, elegido cuando se busca una superficie negra y serena para suelos y revestimientos."
+      },
+      {
+        "title": "Granitos rojos y rosas: Red Aswan, Royal Red, Rosa El Nasr y otros",
+        "text": "El Red Aswan (Rosa Aswan) es el granito rojo egipcio clásico: rojo rosado con grandes cristales grises y negros, de Asuán, en el Alto Egipto. El Royal Red (Red Royal, Imperial Red) y el Red Fersan son de un rojo más intenso, mientras que el Rosa El Nasr y el Rosa Hoody son rosas más suaves. El Hoody Dark es un granito rojo pardo con motas negras.\n\nLos granitos cálidos son muy apreciados para pavimentos, bordillos, escaleras y revestimientos exteriores, porque su color se mantiene estable bajo un sol intenso."
+      },
+      {
+        "title": "Granitos blancos y grises: Halayeb, Gandolla, Karnak Grey",
+        "text": "El Halayeb (Bianco Halayeb) es un granito blanco grisáceo con motas negras de la zona de Halayeb, en el sureste de Egipto; el New Halayeb es más blanco, con motas negras y grises más densas. Ambos están entre los granitos egipcios más solicitados para grandes suelos y fachadas.\n\nEl Gandolla (Ghiandone Aswan) es gris con motas rosas y negras, el Karnak Grey es un gris sereno y el Fantastic White es un granito claro con motas oscuras. Estos granitos neutros se usan a menudo en espacios públicos, pavimentos y bordillos."
+      },
+      {
+        "title": "Marrón y verde: Brown Qusair y Verdi Green",
+        "text": "El Brown Qusair procede de la zona de Quseir, en la costa del mar Rojo, y aporta un tono marrón cálido, mientras que el Verdi Green es un granito verde para proyectos que necesitan un color singular. Ambos comparten la dureza y el uso exterior de nuestros demás granitos."
+      },
+      {
+        "title": "Cómo elegir el granito adecuado",
+        "text": "- Suelos públicos muy transitados y escaleras: cualquiera de nuestros granitos, todos clasificados para tránsito intenso; el Black Aswan y el Red Aswan son los más resistentes.\n- Encimeras de cocina: Black Aswan, Halayeb o New Halayeb, en acabado pulido.\n- Fachadas y revestimientos exteriores: Red Aswan, Gandolla, Halayeb o Royal Red.\n- Pavimentos exteriores, bordillos y adoquines: Red Aswan, Gandolla, Halayeb o Karnak Grey en acabado flameado o abujardado.\n- Un aspecto uniforme en una gran superficie: pida de un mismo lote y solicítenos tablas del mismo bloque."
+      }
+    ],
+    "tableTitle": "Compare los granitos egipcios",
+    "tableNote": "Valores de laboratorio por piedra, según métodos ASTM. La piedra natural varía: compruebe siempre una muestra.",
+    "faq": [
+      {
+        "q": "¿Cuál es el granito egipcio más duro?",
+        "a": "El Black Aswan: tiene la mayor densidad (2.854 kg/m³), la menor absorción de agua (0,03 %) y las mayores resistencias a la compresión y a la flexión de nuestros granitos."
+      },
+      {
+        "q": "¿Se puede usar el granito egipcio en exterior?",
+        "a": "Sí. Todos nuestros granitos egipcios están clasificados para tránsito intenso y absorben muy poca agua, por lo que se usan en fachadas, pavimentos exteriores, escaleras, bordillos y adoquines."
+      },
+      {
+        "q": "¿Qué acabados hay disponibles?",
+        "a": "El pulido es el acabado estándar. Los acabados apomazado, flameado, abujardado y cuero pueden hacerse a pedido, según la piedra y el uso."
+      },
+      {
+        "q": "¿Puedo conseguir una muestra?",
+        "a": "Sí. Las muestras pequeñas son gratuitas; solo paga el envío urgente. Puede pedir una desde la página de cualquier piedra."
+      }
+    ]
+  },
+  "limestoneCompare": {
+    "pageTitle": "Caliza Galala, Sunny o Sinai Pearl: comparativa | Wadi Degla",
+    "metaDescription": "Compare las tres calizas beige egipcias más conocidas: Galala, Sunny y Sinai Pearl. Color, datos de laboratorio, usos y cuál elegir para su proyecto.",
+    "heading": "Galala, Sunny o Sinai Pearl",
+    "intro": "Galala, Sunny y Sinai Pearl son las tres calizas beige egipcias por las que más nos preguntan los compradores. De lejos se parecen, pero difieren en color, veteado, densidad y absorción de agua, y esas diferencias deciden cuál conviene a su suelo, pared o fachada.\n\nEsta guía compara las siete selecciones que exportamos, con las mismas cifras de laboratorio que aparecen en la página y la ficha técnica de cada piedra. La Galala y la Beige Sinai Pearl proceden de las canteras de Wadi Degla.",
+    "sections": [
+      {
+        "title": "Galala: un crema beige sereno y uniforme",
+        "text": "La Galala es la caliza egipcia más conocida. Es una piedra crema beige de grano fino y uniforme, con pocas vetas, extraída en los montes Galala, cerca del golfo de Suez, donde Wadi Degla abrió su primera cantera en 1980. La Galala Extra es la selección superior: el color más uniforme y la superficie más limpia.\n\nLa Galala es densa (2.675 kg/m³) y absorbe muy poca agua (0,17 %; Galala Extra 0,12 %), el valor más bajo de las tres familias. Su color sereno y constante la convierte en la favorita para grandes suelos, vestíbulos de hotel, centros comerciales y villas, donde importa un aspecto uniforme en miles de metros cuadrados. Aunque es una caliza, todavía se vende a menudo como «mármol Galala»."
+      },
+      {
+        "title": "Sunny: beige cálido con marcas naturales",
+        "text": "La Sunny es una de las calizas egipcias más utilizadas y, por lo general, la más económica de las tres. Su fondo beige cálido muestra marcas naturales visibles, lo que la hace más viva que la Galala. Hay tres selecciones: Sunny Light (beige claro y suave), Sunny Dark (un beige más intenso) y Fantazia Sunny (un aspecto variado y más veteado).\n\nLas tres selecciones Sunny son la misma piedra y comparten un mismo resultado de laboratorio: 2.618 kg/m³ y 0,29 % de absorción de agua. La Sunny es adecuada para suelos, revestimientos de pared, escaleras y alféizares en viviendas, hoteles y proyectos comerciales donde cuenta el presupuesto y se agradece una superficie natural y con carácter."
+      },
+      {
+        "title": "Sinai Pearl: beige claro o gris moderno",
+        "text": "La Sinai Pearl, antes vendida como Triesta, existe en dos colores. La Beige Sinai Pearl es un beige claro con una superficie ligeramente dibujada y vetas sutiles: una de nuestras piedras más vendidas, elegida por distribuidores y arquitectos del Reino Unido, Australia, Estados Unidos y toda Europa. La Dark Sinai Pearl es su selección gris beige, con un aire más fresco y moderno.\n\nLa Dark Sinai Pearl es la más resistente de esta comparativa (137 MPa a compresión, 38,8 Ha de resistencia a la abrasión). La Beige Sinai Pearl absorbe más agua (1,31 %) que la Galala o la Sunny, por lo que recomendamos sellarla en zonas húmedas como baños, bordes de piscina y pavimentos exteriores."
+      },
+      {
+        "title": "Lo que tienen en común",
+        "text": "- Las tres son calizas egipcias, no mármoles, aunque el comercio las llame a menudo «mármol egipcio».\n- Todas están clasificadas para tránsito medio: viviendas, vestíbulos de hotel, tiendas y restaurantes.\n- Todas se suministran en bloques, tablas y baldosas, en los formatos estándar 30×60, 40×40, 60×60 y 60×120 cm, y en espesores de 1 a 8 cm.\n- Todas admiten acabado pulido, apomazado, cepillado, arenado, abujardado, envejecido o cara partida.\n- Todas se usan en suelos, revestimientos de pared, revestimientos exteriores, escaleras y alféizares."
+      },
+      {
+        "title": "¿Cuál elegir?",
+        "text": "- Un gran suelo uniforme (hotel, centro comercial, villa): Galala o Galala Extra.\n- La mejor relación calidad-precio para suelos y paredes: Sunny Light o Sunny Dark.\n- Un aspecto vivo y veteado: Fantazia Sunny.\n- Un beige claro y suave con vetas sutiles: Beige Sinai Pearl.\n- Un gris beige moderno, o la opción más resistente para zonas transitadas: Dark Sinai Pearl.\n- Revestimiento exterior: cualquiera; elija Galala o Sunny donde preocupe el agua, o selle la Beige Sinai Pearl.\n- Para un color uniforme en un gran proyecto, pida toda la cantidad de un mismo lote y solicítenos tablas del mismo bloque."
+      }
+    ],
+    "tableTitle": "Compare Galala, Sunny y Sinai Pearl",
+    "tableNote": "Valores de laboratorio por piedra, según métodos ASTM. Las selecciones Sunny comparten un mismo informe de laboratorio. La piedra natural varía: compruebe siempre una muestra.",
+    "faq": [
+      {
+        "q": "¿La Galala es mármol o caliza?",
+        "a": "La Galala es una caliza. Se vende a menudo como «mármol Galala» porque admite el pulido como el mármol, pero geológicamente es una caliza compacta y densa."
+      },
+      {
+        "q": "¿Cuál es la más barata: Galala, Sunny o Sinai Pearl?",
+        "a": "La Sunny suele ser la más económica. Los precios dependen de la selección, el acabado, el formato y la cantidad; pídanos un presupuesto para su proyecto."
+      },
+      {
+        "q": "¿Cuál es la mejor para exterior?",
+        "a": "La Galala y la Sunny absorben menos agua, así que son las opciones más sencillas en exterior. La Dark Sinai Pearl es la más resistente. La Beige Sinai Pearl también sirve en exterior, pero recomendamos sellarla."
+      },
+      {
+        "q": "¿La Sinai Pearl es lo mismo que la Triesta?",
+        "a": "Sí. La Beige Sinai Pearl se vendía como Triesta Beige y la Dark Sinai Pearl como Triesta Grey. Solo cambiaron los nombres."
+      },
+      {
+        "q": "¿Puedo conseguir muestras de las tres?",
+        "a": "Sí. Las muestras pequeñas son gratuitas; solo paga el envío urgente. Pida una desde la página de cualquier piedra o solicítenos un juego de las tres."
+      }
+    ]
+  },
+  "finishGuide": {
+    "pageTitle": "Piedra apomazada o pulida: ¿qué acabado? | Wadi Degla",
+    "metaDescription": "Mármol, caliza y granito apomazados o pulidos: aspecto, deslizamiento, desgaste y qué acabado elegir para suelos, cocinas, baños y exteriores.",
+    "heading": "Piedra apomazada o pulida",
+    "intro": "El acabado cambia el aspecto, el tacto y el desgaste de una piedra tanto como la propia piedra. Un mismo bloque de Galala puede salir de nuestra fábrica brillante como un espejo, suave y mate, o lo bastante rugoso para caminar junto a una piscina.\n\nEsta guía explica los dos acabados entre los que más dudan los compradores, apomazado y pulido, después los acabados texturizados que ofrecemos para escaleras, fachadas y pavimentos exteriores, y qué acabado usar en cada lugar.",
+    "swatchesTitle": "Una piedra, todos los acabados",
+    "swatchesText": "La misma piedra, la caliza Galala, en cada acabado que producimos. Fíjese en cómo los acabados mates aclaran y suavizan el color, y cómo los texturizados resaltan el dibujo de la piedra.",
+    "swatchesLink": "Ver {{name}} y sus acabados",
+    "sections": [
+      {
+        "title": "Pulido: brillante e intenso",
+        "text": "Un acabado pulido se obtiene con abrasivos cada vez más finos hasta que la superficie refleja la luz como un espejo. El pulido intensifica el color y muestra las vetas y el dibujo en su máxima expresión; por eso lo adoran los showrooms y los vestíbulos de hotel.\n\nUna superficie pulida es la más cerrada, así que resiste bien las manchas. Pero puede resbalar cuando está mojada y, en el mármol y la caliza, ácidos como el zumo de limón o el vinagre pueden dejar marcas mates que se notan más sobre el brillo. El granito pulido es mucho menos sensible a los ácidos, por eso es la elección clásica para encimeras de cocina."
+      },
+      {
+        "title": "Apomazado: liso y mate",
+        "text": "Un acabado apomazado se detiene antes de las últimas fases del pulido. La superficie es perfectamente lisa y plana, pero mate o satinada, sin reflejo. El color se ve más claro y sereno, y las vetas más suaves.\n\nLa piedra apomazada disimula mucho mejor que la pulida los pequeños arañazos, el desgaste por paso y las marcas de ácido, y ofrece más agarre bajo el pie. Por eso es la elección habitual para suelos transitados, baños y cocinas de mármol y caliza. Al ser algo más abierta, conviene protegerla con un buen sellador."
+      },
+      {
+        "title": "Apomazado o pulido de un vistazo",
+        "text": "- Aspecto: el pulido es brillante y refleja; el apomazado es mate y suave.\n- Color: el pulido se ve más oscuro e intenso; el apomazado más claro y sereno.\n- Agarre: el pulido puede resbalar mojado; el apomazado agarra mejor.\n- Arañazos y marcas de ácido: se ven más en el pulido; el apomazado los disimula.\n- Manchas: el pulido las resiste mejor; el apomazado necesita sellador.\n- Mantenimiento: el pulido necesita repulirse para mantener el brillo en zonas de paso; el apomazado envejece mejor.\n- Ideal para: pulido en paredes, suelos singulares y encimeras de granito; apomazado en suelos transitados, baños y cocinas de mármol o caliza."
+      },
+      {
+        "title": "Acabados texturizados para escaleras, fachadas y exteriores",
+        "text": "- Cepillado: tratado con cepillos abrasivos para un aspecto ligeramente texturizado y gastado, agradable para pies descalzos.\n- Acabado cuero: una superficie ligeramente texturizada con un leve brillo, que disimula huellas y marcas de agua.\n- Envejecido: un aspecto antiguo y desgastado para un estilo clásico o rústico.\n- Arenado: un grano fino y uniforme hecho con arena a presión; buen agarre para bordes de piscina y terrazas.\n- Abujardado: una superficie punteada hecha con bujarda; agarre fuerte para pavimentos exteriores, peldaños y espacios públicos.\n- Flameado: una superficie rugosa hecha con llama intensa, sobre todo en granito; para pavimentos exteriores, bordillos y adoquines.\n- Cara partida: una cara labrada en relieve para paredes decorativas y fachadas."
+      },
+      {
+        "title": "¿Qué acabado para cada lugar?",
+        "text": "- Salones, vestíbulos de hotel y paredes decorativas: pulido, o apomazado para un aspecto más sobrio.\n- Suelos transitados de viviendas, tiendas y oficinas: apomazado.\n- Baños y duchas: apomazado en paredes; apomazado, cepillado o arenado en suelos.\n- Encimeras de cocina: granito pulido o acabado cuero; apomazado si elige mármol o caliza.\n- Escaleras: apomazado o cepillado en interior; arenado o abujardado en exterior.\n- Bordes de piscina, terrazas y pavimentos exteriores: arenado, abujardado o flameado (granito).\n- Fachadas: apomazado o arenado para un aspecto limpio; cara partida para dar textura."
+      }
+    ],
+    "faq": [
+      {
+        "q": "¿La piedra apomazada resbala menos que la pulida?",
+        "a": "Sí. Una superficie apomazada agarra más que una pulida, sobre todo mojada. Para zonas húmedas o exteriores, elija un acabado texturizado como el arenado o el abujardado."
+      },
+      {
+        "q": "¿Se puede apomazar más tarde un suelo pulido, o al revés?",
+        "a": "Sí. Un restaurador de piedra puede apomazar un suelo pulido in situ o pulir uno apomazado. Es un trabajo normal de mantenimiento de la piedra natural."
+      },
+      {
+        "q": "¿Cuál es el mejor acabado para una encimera de cocina?",
+        "a": "El granito pulido o con acabado cuero es el más tolerante: resiste manchas, calor y ácidos. Si prefiere mármol o caliza, un acabado apomazado disimula mejor que el brillo las marcas de limón, vino o vinagre."
+      },
+      {
+        "q": "¿Tengo que sellar mi piedra?",
+        "a": "Se recomienda sellar la mayoría de las piedras naturales, sobre todo los acabados apomazados y texturizados y las piedras más absorbentes. Vuelva a sellar con la frecuencia que indique el fabricante del sellador."
+      },
+      {
+        "q": "¿Puedo conseguir muestras en distintos acabados?",
+        "a": "Sí. Las muestras pequeñas son gratuitas; solo paga el envío urgente. Indíquenos qué acabados quiere comparar cuando pida una muestra desde la página de una piedra."
+      }
+    ]
   }
 }
