@@ -607,5 +607,57 @@
         "a": "Da. Livrăm dimensiuni standard, iar fabricile noastre pot tăia dimensiuni speciale după desenele dumneavoastră, inclusiv trepte, glafuri și borduri de piscină."
       }
     ]
+  },
+  "countertopGuide": {
+    "pageTitle": "Granit sau marmură pentru blatul de bucătărie | Wadi Degla",
+    "metaDescription": "Granit sau marmură pentru blat: căldură, pete, acizi, finisaje și grosime comparate, cu rezultatele de laborator ale pietrelor noastre.",
+    "heading": "Granit sau marmură pentru blatul de bucătărie",
+    "intro": "Un blat de bucătărie suportă mai mult decât orice altă suprafață de piatră din casă: oale fierbinți, cuțite, suc de lămâie, vin, ulei și curățenie zilnică. Piatra pe care o alegeți decide cum va arăta peste zece ani, nu doar în prima zi.\n\nAcest ghid compară granitul și marmura pentru blaturi, explică ce finisaj și ce grosime să alegeți și prezintă rezultatele de laborator ale pietrelor pe care clienții noștri le comandă cel mai des pentru bucătării, de la granituri egiptene precum Black Aswan și Red Aswan la marmuri italiene precum Calacatta.",
+    "sections": [
+      {
+        "title": "Răspunsul scurt",
+        "text": "- Alegeți granit pentru o bucătărie folosită intens: este cea mai dură și mai puțin poroasă dintre pietrele obișnuite pentru blaturi și rezistă cel mai bine la căldură, zgârieturi și alimente acide.\n- Alegeți marmură pentru aspect: marmura albă și cu vene dă insula clasică de bucătărie, dar se marchează mai ușor și cere mai multă grijă.\n- Multe bucătării le combină: granit pe blaturile principale din jurul plitei și chiuvetei, marmură pe o insulă sau într-o zonă pentru aluat."
+      },
+      {
+        "title": "De ce granitul se potrivește bucătăriilor aglomerate",
+        "text": "Granitul este o rocă magmatică formată din cristale minerale dure. Asta îi dă calitățile de care are nevoie un blat:\n\n- Dur: cuțitele și oalele îl zgârie rar (folosiți totuși un tocător, ca să vă protejați cuțitele).\n- Rezistent la căldură: o oală fierbinte așezată o clipă nu îl afectează; folosiți un suport pentru contact prelungit, ca piatra să nu crape la o schimbare bruscă de temperatură.\n- Rezistent la acizi: sucul de lămâie, oțetul și vinul nu îl matisează, cum fac cu marmura.\n- Absorbție scăzută a apei: majoritatea granitelor noastre egiptene absorb mai puțin de 0,3% din greutatea lor în apă la testele de laborator (vezi tabelul de mai jos), așa că uleiul și vinul rămân mai mult timp la suprafață și se șterg.\n\nGraniturile noastre egiptene merg de la negru (Black Aswan) și roșu (Red Aswan) la gri (Karnak Grey, Gandolla), alb-gri (Halayeb) și maro (Brown Qusair). Graniturile importate adaugă culori precum Star Galaxy (negru cu sclipiri aurii), Kashmir White și Labrador Blue Pearl."
+      },
+      {
+        "title": "Când marmura este alegerea potrivită",
+        "text": "Marmura este o piatră mai moale, formată din calcit. Venele ei sunt ceea ce mulți își doresc într-o bucătărie, iar ea rămâne rece, lucru apreciat de cei care lucrează aluatul.\n\n- Acizii o atacă: lămâia, oțetul, vinul și unele detergente lasă urme mate pe suprafață. Un finisaj șlefuit mat arată aceste urme mai puțin decât unul lustruit.\n- Se poate păta: impregnați marmura înainte de folosire și ștergeți repede ce se varsă.\n- Se zgârie mai ușor decât granitul.\n\nDacă acceptați că un blat de marmură va căpăta cu timpul un aspect trăit, Calacatta Italy, Arabescato sau Nero Marquina fac o insulă spectaculoasă. Nu recomandăm calcarele noastre egiptene (Galala, Sunny, Sinai Pearl) pentru blaturi de bucătărie: sunt mai moi și mai poroase și se potrivesc mai bine pe pardoseli și pereți."
+      },
+      {
+        "title": "Finisaj și grosime",
+        "text": "- Lustruit: culoarea cea mai profundă, un luciu de oglindă și suprafața cea mai ușor de șters. Alegerea obișnuită pentru blaturile de granit.\n- Șlefuit mat: o suprafață netedă, mată. Ascunde urmele acizilor și zgârieturile mici pe marmură, dar arată mai mult urmele de ulei și apă; impregnați-o bine.\n- Grosime: blaturile au de obicei 2 sau 3 cm. Tăiem granitul de la 1 la 8 cm și marmura de la 1,2 la 8 cm.\n- Comandați plăcile pentru toată bucătăria din același bloc, ca culoarea și venele să se potrivească de la un blat la altul."
+      },
+      {
+        "title": "Comandarea pietrei pentru blat din Egipt",
+        "text": "- Cereți o mostră gratuită din fiecare piatră și finisaj pe care le aveți în vedere și priviți-o în lumina dumneavoastră.\n- Livrăm plăci întregi și piese tăiate la dimensiune după desenele dumneavoastră. Trimiteți-ne desenele și vă spunem ce se poate tăia în fabricile noastre.\n- Comandați puțină piatră în plus (circa 5–10%) pentru tăiere și reparații viitoare.\n- Socotiți 3–4 săptămâni de producție pentru plăcile standard și 6–8 săptămâni pentru comenzi mari sau la dimensiune.\n- Comanda minimă este un container de 20 de picioare, în care puteți combina pietre, dimensiuni și finisaje. Plăcile călătoresc în baloturi de lemn."
+      }
+    ],
+    "tableTitle": "Pietre pentru blaturi comparate",
+    "tableNote": "Granituri egiptene: teste de laborator după metode ASTM. Pietre importate: valori de referință publicate. Piatra naturală variază: verificați întotdeauna o mostră.",
+    "faq": [
+      {
+        "q": "Ce este mai bun pentru blatul de bucătărie, granitul sau marmura?",
+        "a": "Pentru o bucătărie în care se gătește zilnic, granitul: este mai dur, suportă mai bine căldura și nu este atacat de alimentele acide. Marmura se alege pentru aspect, adesea pe o insulă, știind că se va marca în timp."
+      },
+      {
+        "q": "Trebuie impregnat un blat de granit?",
+        "a": "Graniturile dense, cu absorbție foarte mică a apei, au nevoie de puțină impregnare sau deloc. Pietrele mai deschise și mai poroase trebuie impregnate, iar impregnarea reînnoită când apa nu mai formează picături la suprafață. Marmura trebuie impregnată întotdeauna."
+      },
+      {
+        "q": "Pot folosi un calcar egiptean precum Galala pentru blatul de bucătărie?",
+        "a": "Nu recomandăm. Calcarele egiptene sunt mai moi și mai poroase decât granitul, iar acizii le atacă la fel ca pe marmură. Sunt excelente pentru pardoseli, pereți și băi."
+      },
+      {
+        "q": "Ce grosime trebuie să aibă un blat de bucătărie?",
+        "a": "Majoritatea blaturilor au 2 sau 3 cm. Cel de 3 cm este mai rigid și se montează adesea fără suport dedesubt; cel de 2 cm este mai ușor și se așază de obicei pe o bază. Tăiem granitul de la 1 la 8 cm și marmura de la 1,2 la 8 cm."
+      },
+      {
+        "q": "Pot vedea piatra într-o bucătărie înainte de comandă?",
+        "a": "Da. Vizualizatorul nostru arată fiecare granit pe un blat de bucătărie, iar noi trimitem mostre gratuite ca să vedeți culoarea și finisajul reale."
+      }
+    ]
   }
 }

@@ -125,7 +125,6 @@ const STATIC_PAGES = [
     priority: 0.8,
     changeFrequency: 'monthly',
     topic: 'countertopGuide',
-    langs: ['en', 'ar'],
     files: TOPIC_FILES,
   },
   {
