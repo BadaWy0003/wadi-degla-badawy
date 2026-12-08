@@ -96,12 +96,19 @@ const getProduct = async (id) => {
 // Public, for the website build: { <productId>: details } for visible products only.
 ProductDetailsService.listPublic = async () => {
   const [details, materials] = await Promise.all([detailsCol().get(), materialsCol().get()]);
-  const visible = new Set(materials.docs.filter((d) => d.data().hidden !== true && d.data().type !== 'Gallery').map((d) => d.id));
+  // When each visible stone was last changed (name/photos), for the sitemap's <lastmod>.
+  const stoneChangedAt = new Map(
+    materials.docs
+      .filter((d) => d.data().hidden !== true && d.data().type !== 'Gallery')
+      .map((d) => [d.id, Number(d.data().updatedAt) || 0]),
+  );
   const out = {};
   for (const d of details.docs) {
-    if (!visible.has(d.id)) continue;
+    if (!stoneChangedAt.has(d.id)) continue;
     const { updatedAt, updatedBy, ...rest } = d.data();
-    out[d.id] = rest;
+    // updatedAt = the newest change of the details or the stone itself (ms), or left out.
+    const changed = Math.max(Number(updatedAt) || 0, stoneChangedAt.get(d.id));
+    out[d.id] = changed ? { ...rest, updatedAt: changed } : rest;
   }
   return out;
 };

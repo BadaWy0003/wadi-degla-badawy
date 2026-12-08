@@ -2,7 +2,7 @@
 // Every public page in all 12 languages, each with hreflang alternates.
 import { SUPPORTED_LANGS } from '../src/util/supported-langs';
 import { PRIVACY_UPDATED } from '../src/components/Privacy/privacyTexts';
-import { getProductSlugs } from '../src/util/product-slugs';
+import { getProducts, getProductSlugs, getProductDetailsMap, productSlug } from '../src/util/product-slugs';
 import { getProjectIds, getProjectIndexedLangs } from '../src/util/projects-data';
 import { getNewsArticles, getNewsIndexedLangs } from '../src/util/news-data';
 import { pageLastModified } from '../src/util/page-dates';
@@ -257,8 +257,21 @@ const STATIC_PAGES = [
 
 const url = (lang, path) => `${BASE_URL}/${lang}${path}/`;
 
+// slug -> Date of the stone's last change (the first product with that slug, like its page).
+async function stoneChangeDates() {
+  const [products, details] = await Promise.all([getProducts(), getProductDetailsMap()]);
+  const dates = new Map();
+  for (const p of products || []) {
+    const slug = productSlug(p.name);
+    const at = Number(details?.[p.id]?.updatedAt);
+    if (!dates.has(slug)) dates.set(slug, at > 0 ? new Date(at) : null);
+  }
+  return dates;
+}
+
 export default async function sitemap() {
   const productSlugs = [...new Set(await getProductSlugs())];
+  const stoneDates = await stoneChangeDates();
   const news = await getNewsArticles('en'); // from the admin panel
   const projectIds = await getProjectIds(); // from the admin panel
 
@@ -275,12 +288,15 @@ export default async function sitemap() {
       langs: ['en', 'ar'],
       lastModified: () => new Date(PRIVACY_UPDATED),
     },
-    // Products and projects: the API has no "last changed" date for them, so no <lastmod>.
+    // Stone pages: when the stone's photos/name or its details were last changed in the
+    // admin panel (`updatedAt` in GET /api/storage/details); none when unknown.
     ...productSlugs.map((slug) => ({
       path: `/products/${slug}`,
       priority: 0.8,
       changeFrequency: 'monthly',
+      lastModified: () => stoneDates.get(slug) || null,
     })),
+    // Projects: the API has no "last changed" date for them, so no <lastmod>.
     // News and projects: only the languages they are written in (English, Arabic when
     // written); the other language copies show English text and are noindex.
     ...(await Promise.all(

@@ -126,6 +126,7 @@ StorageService.handleMaterialUpload = async ({ id, name, type, finishes, files }
       name,
       type,
       finishes: uploadedFinishes,
+      updatedAt: Date.now(), // the sitemap's <lastmod> for the stone page
     };
     await materialsRef.add(newMaterial);
     return { message: 'Material created successfully', data: newMaterial };
@@ -159,6 +160,7 @@ StorageService.handleMaterialUpload = async ({ id, name, type, finishes, files }
         name,
         type,
         finishes: nextFinishes,
+        updatedAt: Date.now(), // the sitemap's <lastmod> for the stone page
       },
       {
         ignoreUndefinedProperties: true,
@@ -175,6 +177,7 @@ StorageService.handleMaterialUpload = async ({ id, name, type, finishes, files }
         name,
         type,
         finishes: nextFinishes,
+        updatedAt: Date.now(), // the sitemap's <lastmod> for the stone page
       },
     };
   }
