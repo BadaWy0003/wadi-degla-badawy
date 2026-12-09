@@ -62,7 +62,7 @@ export default function StoneGuide({ deep, name, finishes, t }) {
           {finishCards.length > 0 && (
             <section id="sg-finishes" className="spd-deep-part">
               <h3>{fill(c.finishesTitle, name)}</h3>
-              <p>{fill(c.finishesIntro, name)}</p>
+              <p>{fill(deep.finishesIntro || c.finishesIntro, name)}</p>
               <ul className="spd-deep-finishes">
                 {finishCards.map((f) => (
                   <li key={f.finish}>
