@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useEffect, useState } from 'react';
+import React, { Suspense, useEffect, useState } from 'react';
 import dynamic from 'next/dynamic';
 
 import { I18nextProvider } from 'react-i18next';
@@ -89,7 +89,10 @@ export default function AppShell({ children, lang, messages }) {
             <div id="main-content" className="main-content">
               <div className="route-wrapper">{children}</div>
             </div>
-            <Footer />
+            {/* own Suspense boundary: hydrated as a separate, smaller step (speed, 2026-12-09) */}
+            <Suspense fallback={null}>
+              <Footer />
+            </Suspense>
             {extras && <CookieBanner />}
             {extras && <ChatLauncher />}
           </div>
