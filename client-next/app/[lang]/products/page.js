@@ -3,6 +3,7 @@ import { getProducts, getProductDetailsMap, productSlug } from '../../../src/uti
 import { stoneFacets, colourList } from '../../../src/util/stone-facets';
 import { siteData } from '../../../src/util/site-content';
 import Products from '../../../src/components/Products/Products';
+import { withTexts } from '../../../src/util/page-texts';
 
 const BASE = 'https://www.wadidegla-eg.com';
 
@@ -42,7 +43,7 @@ export async function generateMetadata(props) {
 
 // The product list is fetched at build time so the product cards (names, photos, links to
 // each product page) are in the static HTML. Products refreshes it in the browser.
-export default async function ProductsPage(props) {
+async function ProductsPage(props) {
   const params = await props.params;
   const lang = params?.lang || 'en';
   const products = (await getProducts()) || [];
@@ -101,3 +102,6 @@ export default async function ProductsPage(props) {
     </>
   );
 }
+
+// only the texts this page uses are sent with it (scripts/page-texts.js)
+export default withTexts(ProductsPage, 'products');

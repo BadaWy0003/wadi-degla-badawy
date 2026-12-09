@@ -1,6 +1,7 @@
 import { t, buildAlternates, buildSocial } from '../../../src/util/meta';
 import Packing from '../../../src/components/Packing/Packing';
 import RelatedPages from '../../../src/components/RelatedPages/RelatedPages';
+import { withTexts } from '../../../src/util/page-texts';
 
 export async function generateMetadata(props) {
   const params = await props.params;
@@ -15,7 +16,7 @@ export async function generateMetadata(props) {
   };
 }
 
-export default async function PackingPage(props) {
+async function PackingPage(props) {
   const params = await props.params;
   return (
     <Packing>
@@ -23,3 +24,6 @@ export default async function PackingPage(props) {
     </Packing>
   );
 }
+
+// only the texts this page uses are sent with it (scripts/page-texts.js)
+export default withTexts(PackingPage, 'packing');

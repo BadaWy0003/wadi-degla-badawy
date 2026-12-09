@@ -1,5 +1,6 @@
 import { t, buildAlternates, buildSocial } from '../../../src/components/../util/meta';
 import StoneCreation from '../../../src/components/StoneCreation/StoneCreation';
+import { withTexts } from '../../../src/util/page-texts';
 
 export async function generateMetadata(props) {
   const params = await props.params;
@@ -14,7 +15,10 @@ export async function generateMetadata(props) {
   };
 }
 
-export default async function StoneCreationPage(props) {
+async function StoneCreationPage(props) {
   const params = await props.params;
   return <StoneCreation />;
 }
+
+// only the texts this page uses are sent with it (scripts/page-texts.js)
+export default withTexts(StoneCreationPage, 'stone-creations');

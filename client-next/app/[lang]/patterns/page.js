@@ -1,6 +1,7 @@
 import { t, buildAlternates, buildSocial } from '../../../src/components/../util/meta';
 import Patterns from '../../../src/components/Patterns/Patterns';
 import RelatedPages from '../../../src/components/RelatedPages/RelatedPages';
+import { withTexts } from '../../../src/util/page-texts';
 
 export async function generateMetadata(props) {
   const params = await props.params;
@@ -15,7 +16,7 @@ export async function generateMetadata(props) {
   };
 }
 
-export default async function PatternsPage(props) {
+async function PatternsPage(props) {
   const params = await props.params;
   return (
     <Patterns>
@@ -23,3 +24,6 @@ export default async function PatternsPage(props) {
     </Patterns>
   );
 }
+
+// only the texts this page uses are sent with it (scripts/page-texts.js)
+export default withTexts(PatternsPage, 'patterns');

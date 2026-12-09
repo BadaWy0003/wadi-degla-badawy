@@ -1,5 +1,6 @@
 import { t, buildAlternates, buildSocial } from '../../../src/util/meta';
 import Certificates from '../../../src/components/Certificates/Certificates';
+import { withTexts } from '../../../src/util/page-texts';
 
 export async function generateMetadata(props) {
   const params = await props.params;
@@ -14,6 +15,9 @@ export async function generateMetadata(props) {
   };
 }
 
-export default function CertificatesPage() {
+function CertificatesPage() {
   return <Certificates />;
 }
+
+// only the texts this page uses are sent with it (scripts/page-texts.js)
+export default withTexts(CertificatesPage, 'certificates');

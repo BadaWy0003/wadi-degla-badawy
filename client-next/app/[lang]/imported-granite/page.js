@@ -1,5 +1,6 @@
 import TopicPage from '../../../src/components/Topic/TopicPage';
 import { topicMetadata, topicData, topicBreadcrumb } from '../../../src/util/topic-build';
+import { withTexts } from '../../../src/util/page-texts';
 
 // Topic page: texts in content/topics/<lang>.json, layout in src/components/Topic/.
 const KEY = 'importedGranite';
@@ -9,7 +10,7 @@ export async function generateMetadata(props) {
   return topicMetadata(params.lang, KEY);
 }
 
-export default async function Page(props) {
+async function Page(props) {
   const params = await props.params;
   const { lang } = params;
   const { products, projects } = await topicData(lang, KEY);
@@ -23,3 +24,6 @@ export default async function Page(props) {
     </>
   );
 }
+
+// only the texts this page uses are sent with it (scripts/page-texts.js)
+export default withTexts(Page, 'imported-granite');

@@ -20,6 +20,7 @@ import {
 } from '../../../../src/util/product-seo';
 import { getProjects } from '../../../../src/util/projects-data';
 import { stoneContent } from '../../../../src/util/stone-content';
+import { withTexts } from '../../../../src/util/page-texts';
 
 const BASE = 'https://www.wadidegla-eg.com';
 
@@ -94,7 +95,7 @@ const breadcrumbSchema = (lang, slug, heading) => ({
 // and links are in the static HTML (for Google). ProductDetails still refreshes the product
 // from the API in the browser, so photo/finish changes in the admin panel show up without
 // a redeploy.
-export default async function ProductDetailsPage(props) {
+async function ProductDetailsPage(props) {
   const params = await props.params;
   const { lang, productName } = params;
   const product = await getProductBySlug(productName);
@@ -146,3 +147,6 @@ export default async function ProductDetailsPage(props) {
     </>
   );
 }
+
+// only the texts this page uses are sent with it (scripts/page-texts.js)
+export default withTexts(ProductDetailsPage, 'products/[productName]');

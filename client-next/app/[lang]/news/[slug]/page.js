@@ -7,6 +7,7 @@ import {
   getNewsArticles,
   getNewsIndexedLangs,
 } from '../../../../src/util/news-data';
+import { withTexts } from '../../../../src/util/page-texts';
 
 // One page per article and language, from the admin panel (read at build time).
 // With no visible articles (e.g. all hidden), a static export can't have an empty dynamic
@@ -43,7 +44,7 @@ export async function generateMetadata(props) {
   };
 }
 
-export default async function NewsDetailPage(props) {
+async function NewsDetailPage(props) {
   const params = await props.params;
   const article = await getNewsArticle(params.slug, params.lang);
   // "More news": the three newest other articles.
@@ -52,3 +53,6 @@ export default async function NewsDetailPage(props) {
     .slice(0, 3);
   return <NewsDetail article={article} more={more} lang={params.lang} />;
 }
+
+// only the texts this page uses are sent with it (scripts/page-texts.js)
+export default withTexts(NewsDetailPage, 'news/[slug]');

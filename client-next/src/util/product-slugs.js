@@ -155,7 +155,7 @@ export async function getGalleryItems() {
   try {
     const res = await fetch(GALLERY_API_URL, { cache: 'force-cache' });
     const json = await res.json();
-    return Array.isArray(json?.data) ? json.data : [];
+    return Array.isArray(json?.data) ? normalizeProducts(json.data) : [];
   } catch (e) {
     console.warn(
       `[product-slugs] Gallery API unreachable at build time (${e?.cause?.code || e?.message}).`,

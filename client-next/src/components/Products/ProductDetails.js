@@ -1,5 +1,5 @@
 'use client';
-import React, { useState, useEffect, useRef, useCallback } from 'react';
+import React, { Suspense, useState, useEffect, useRef, useCallback } from 'react';
 import './Products.css';
 import './ProductDetailsPage.css';
 import { WHATSAPP_URL } from '../Contact/contactData';
@@ -399,139 +399,150 @@ export default function ProductDetails({ initialProduct = null, seo = null }) {
           </div>
         </div>
 
-        <div className="spd-about">
-          <section>
-            <h2>{k('aboutTitle', { name: heading })}</h2>
-            {(seo?.intro || []).map((text, i) => (
-              <p key={i}>{text}</p>
-            ))}
-            {seo?.guide && (
-              <LangLink href={seo.guide.href} className="spd-guide">
-                <span>{seo.guide.read}</span>
-                <strong>{seo.guide.label}</strong>
-                <span aria-hidden="true">→</span>
-              </LangLink>
-            )}
-          </section>
-          {uses.length > 0 && (
+        {/* The parts below the first screen are separate Suspense boundaries: React then makes
+            them interactive in smaller steps after load, instead of one long task that keeps a
+            phone busy (2026-12-09, speed). Their HTML is unchanged. */}
+        <Suspense fallback={null}>
+          <div className="spd-about">
             <section>
-              <h2>{t('productDetails.usesTitle')}</h2>
-              <ul className="spd-chips">
-                {uses.map((u) => (
-                  <li key={u}>{u}</li>
+              <h2>{k('aboutTitle', { name: heading })}</h2>
+              {(seo?.intro || []).map((text, i) => (
+                <p key={i}>{text}</p>
+              ))}
+              {seo?.guide && (
+                <LangLink href={seo.guide.href} className="spd-guide">
+                  <span>{seo.guide.read}</span>
+                  <strong>{seo.guide.label}</strong>
+                  <span aria-hidden="true">→</span>
+                </LangLink>
+              )}
+            </section>
+            {uses.length > 0 && (
+              <section>
+                <h2>{t('productDetails.usesTitle')}</h2>
+                <ul className="spd-chips">
+                  {uses.map((u) => (
+                    <li key={u}>{u}</li>
+                  ))}
+                </ul>
+              </section>
+            )}
+          </div>
+
+          {specs.length > 0 && (
+            <section className="spd-section">
+              <h2>{t('productDetails.specsTitle')}</h2>
+              <dl className="spd-specs">
+                {specs.map((row) => (
+                  <div key={row.label}>
+                    <dt>{row.label}</dt>
+                    <dd>{row.value}</dd>
+                  </div>
+                ))}
+              </dl>
+              {seo.details.sizesNote && <p className="spd-specs-note">{seo.details.sizesNote}</p>}
+            </section>
+          )}
+
+          {tech.length > 0 && (
+            <section className="spd-section">
+              <h2>{t('productDetails.techTitle')}</h2>
+              <div className="spd-tech-wrap">
+                <table className="spd-tech">
+                  <thead>
+                    <tr>
+                      <th scope="col">{t('productDetails.techTest')}</th>
+                      <th scope="col">{t('productDetails.techMethod')}</th>
+                      <th scope="col">{t('productDetails.techResult')}</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {tech.map((row) => {
+                      // "92 MPa (13,343 psi)": the psi part goes on its own line on phones
+                      const [main, extra] = row.value.split(' (');
+                      return (
+                        <tr key={row.label}>
+                          <td>
+                            {row.label}
+                            <span className="spd-tech-m" dir="ltr">
+                              {row.method}
+                            </span>
+                          </td>
+                          <td dir="ltr">{row.method}</td>
+                          <td dir="ltr">
+                            {main}
+                            {extra && <span className="spd-tech-x"> ({extra}</span>}
+                          </td>
+                        </tr>
+                      );
+                    })}
+                  </tbody>
+                </table>
+              </div>
+            </section>
+          )}
+        </Suspense>
+
+        {seo?.deep && (
+          <Suspense fallback={null}>
+            <StoneGuide deep={seo.deep} name={product.name} finishes={finishes} t={t} />
+          </Suspense>
+        )}
+
+        <Suspense fallback={null}>
+          {rooms.length > 0 && (
+            <section className="spd-section">
+              <h2>{k('inSpaceTitle', { name: heading })}</h2>
+              <div className="spd-rooms">
+                {rooms.map((room) => (
+                  <figure key={room.finish}>
+                    <NearImg
+                      src={room.link}
+                      {...(room.thumb
+                        ? {
+                            srcSet: `${srcsetUrl(room.thumb)} 640w, ${srcsetUrl(room.link)} 1920w`,
+                            sizes: '(max-width: 768px) 100vw, 50vw',
+                          }
+                        : {})}
+                      alt={`${heading} - ${room.label}`}
+                    />
+                    <figcaption>{room.label}</figcaption>
+                  </figure>
+                ))}
+              </div>
+            </section>
+          )}
+
+          {seo?.projects?.length > 0 && (
+            <section className="spd-section">
+              <h2>{t('productDetails.usedInProjects').replace('{{heading}}', heading)}</h2>
+              <ul className="spd-projects">
+                {seo.projects.map((p) => (
+                  <li key={p.id}>
+                    <LangLink href={`/projects/${p.id}/`}>
+                      <NearImg {...cardImageProps(p.thumbnail)} sizes="84px" alt={p.name} />
+                      <span>
+                        <strong>{p.name}</strong>
+                        {[p.city, p.country].filter(Boolean).join(' · ')}
+                      </span>
+                    </LangLink>
+                  </li>
                 ))}
               </ul>
             </section>
           )}
-        </div>
 
-        {specs.length > 0 && (
-          <section className="spd-section">
-            <h2>{t('productDetails.specsTitle')}</h2>
-            <dl className="spd-specs">
-              {specs.map((row) => (
-                <div key={row.label}>
-                  <dt>{row.label}</dt>
-                  <dd>{row.value}</dd>
-                </div>
-              ))}
-            </dl>
-            {seo.details.sizesNote && <p className="spd-specs-note">{seo.details.sizesNote}</p>}
-          </section>
-        )}
-
-        {tech.length > 0 && (
-          <section className="spd-section">
-            <h2>{t('productDetails.techTitle')}</h2>
-            <div className="spd-tech-wrap">
-              <table className="spd-tech">
-                <thead>
-                  <tr>
-                    <th scope="col">{t('productDetails.techTest')}</th>
-                    <th scope="col">{t('productDetails.techMethod')}</th>
-                    <th scope="col">{t('productDetails.techResult')}</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  {tech.map((row) => {
-                    // "92 MPa (13,343 psi)": the psi part goes on its own line on phones
-                    const [main, extra] = row.value.split(' (');
-                    return (
-                      <tr key={row.label}>
-                        <td>
-                          {row.label}
-                          <span className="spd-tech-m" dir="ltr">
-                            {row.method}
-                          </span>
-                        </td>
-                        <td dir="ltr">{row.method}</td>
-                        <td dir="ltr">
-                          {main}
-                          {extra && <span className="spd-tech-x"> ({extra}</span>}
-                        </td>
-                      </tr>
-                    );
-                  })}
-                </tbody>
-              </table>
-            </div>
-          </section>
-        )}
-
-        {seo?.deep && <StoneGuide deep={seo.deep} name={product.name} finishes={finishes} t={t} />}
-
-        {rooms.length > 0 && (
-          <section className="spd-section">
-            <h2>{k('inSpaceTitle', { name: heading })}</h2>
-            <div className="spd-rooms">
-              {rooms.map((room) => (
-                <figure key={room.finish}>
-                  <NearImg
-                    src={room.link}
-                    {...(room.thumb
-                      ? {
-                          srcSet: `${srcsetUrl(room.thumb)} 640w, ${srcsetUrl(room.link)} 1920w`,
-                          sizes: '(max-width: 768px) 100vw, 50vw',
-                        }
-                      : {})}
-                    alt={`${heading} - ${room.label}`}
-                  />
-                  <figcaption>{room.label}</figcaption>
-                </figure>
-              ))}
-            </div>
-          </section>
-        )}
-
-        {seo?.projects?.length > 0 && (
-          <section className="spd-section">
-            <h2>{t('productDetails.usedInProjects').replace('{{heading}}', heading)}</h2>
-            <ul className="spd-projects">
-              {seo.projects.map((p) => (
-                <li key={p.id}>
-                  <LangLink href={`/projects/${p.id}/`}>
-                    <NearImg {...cardImageProps(p.thumbnail)} sizes="84px" alt={p.name} />
-                    <span>
-                      <strong>{p.name}</strong>
-                      {[p.city, p.country].filter(Boolean).join(' · ')}
-                    </span>
-                  </LangLink>
-                </li>
-              ))}
-            </ul>
-          </section>
-        )}
-
-        {seo?.related?.length > 0 && (
-          <section className="spd-section">
-            <h2>{t('productDetails.related').replace('{{type}}', seo.typeLabel)}</h2>
-            <div className="spd-related">
-              {seo.related.map((item) => (
-                <Product key={item.id} item={item} />
-              ))}
-            </div>
-          </section>
-        )}
+          {seo?.related?.length > 0 && (
+            <section className="spd-section">
+              <h2>{t('productDetails.related').replace('{{type}}', seo.typeLabel)}</h2>
+              <div className="spd-related">
+                {seo.related.map((item) => (
+                  <Product key={item.id} item={item} />
+                ))}
+              </div>
+            </section>
+          )}
+        </Suspense>
       </div>
 
       <div className="spd-band">

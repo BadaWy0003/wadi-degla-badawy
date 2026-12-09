@@ -2,6 +2,7 @@ import { t, listText, buildAlternates, buildSocial } from '../../../src/util/met
 import Fairs from '../../../src/components/Fairs/Fairs';
 import { FAIRS, FAQ_KEYS, fairLabels } from '../../../src/components/Fairs/FairsData';
 import RelatedPages from '../../../src/components/RelatedPages/RelatedPages';
+import { withTexts } from '../../../src/util/page-texts';
 
 export async function generateMetadata(props) {
   const params = await props.params;
@@ -22,7 +23,7 @@ export async function generateMetadata(props) {
   };
 }
 
-export default async function FairsPage(props) {
+async function FairsPage(props) {
   const params = await props.params;
   const { lang } = params;
   // each fair's text in this language (admin-panel text or the translation file's)
@@ -53,3 +54,6 @@ export default async function FairsPage(props) {
     </>
   );
 }
+
+// only the texts this page uses are sent with it (scripts/page-texts.js)
+export default withTexts(FairsPage, 'fairs');

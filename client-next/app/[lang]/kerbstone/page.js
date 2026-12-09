@@ -1,6 +1,7 @@
 import { t, buildAlternates, buildSocial } from '../../../src/components/../util/meta';
 import Kerbstone from '../../../src/components/Kerbstone/Kerbstone';
 import RelatedPages from '../../../src/components/RelatedPages/RelatedPages';
+import { withTexts } from '../../../src/util/page-texts';
 
 export async function generateMetadata(props) {
   const params = await props.params;
@@ -15,7 +16,7 @@ export async function generateMetadata(props) {
   };
 }
 
-export default async function KerbstonePage(props) {
+async function KerbstonePage(props) {
   const params = await props.params;
   return (
     <Kerbstone>
@@ -23,3 +24,6 @@ export default async function KerbstonePage(props) {
     </Kerbstone>
   );
 }
+
+// only the texts this page uses are sent with it (scripts/page-texts.js)
+export default withTexts(KerbstonePage, 'kerbstone');

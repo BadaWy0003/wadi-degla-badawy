@@ -1,6 +1,7 @@
 import GuidesHub, { GUIDES_HERO } from '../../../src/components/Topic/GuidesHub';
 import { buildAlternates, buildSocial } from '../../../src/util/meta';
 import { topicText } from '../../../src/util/topic-content';
+import { withTexts } from '../../../src/util/page-texts';
 
 // Stone Guides page: every stone guide (src/util/topic-pages.js GUIDE_ORDER).
 export async function generateMetadata(props) {
@@ -16,7 +17,10 @@ export async function generateMetadata(props) {
   };
 }
 
-export default async function Page(props) {
+async function Page(props) {
   const params = await props.params;
   return <GuidesHub lang={params.lang} />;
 }
+
+// only the texts this page uses are sent with it (scripts/page-texts.js)
+export default withTexts(Page, 'guides');
