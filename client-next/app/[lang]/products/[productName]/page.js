@@ -19,6 +19,7 @@ import {
   relatedProducts,
 } from '../../../../src/util/product-seo';
 import { getProjects } from '../../../../src/util/projects-data';
+import { stoneContent } from '../../../../src/util/stone-content';
 
 const BASE = 'https://www.wadidegla-eg.com';
 
@@ -124,6 +125,8 @@ export default async function ProductDetailsPage(props) {
             }
           : null,
       related: relatedProducts(product, all),
+      // the stone's long guide (content/stones/<lang>.json), when written in this language
+      deep: stoneContent(lang, productName),
       projects: projects
         .filter((p) => p.materials.some((m) => m.id === product.id))
         .map(({ id, name, city, country, thumbnail }) => ({ id, name, city, country, thumbnail })),

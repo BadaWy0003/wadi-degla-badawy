@@ -5,7 +5,7 @@ import { PRIVACY_UPDATED } from '../src/components/Privacy/privacyTexts';
 import { getProducts, getProductSlugs, getProductDetailsMap, productSlug } from '../src/util/product-slugs';
 import { getProjectIds, getProjectIndexedLangs } from '../src/util/projects-data';
 import { getNewsArticles, getNewsIndexedLangs } from '../src/util/news-data';
-import { pageLastModified } from '../src/util/page-dates';
+import { pageLastModified, stoneLastModified } from '../src/util/page-dates';
 
 export const dynamic = 'force-static';
 
@@ -315,7 +315,7 @@ export default async function sitemap() {
       path: `/products/${slug}`,
       priority: 0.8,
       changeFrequency: 'monthly',
-      lastModified: () => stoneDates.get(slug) || null,
+      lastModified: (lang) => stoneLastModified(lang, slug, stoneDates.get(slug) || null),
     })),
     // Projects: the API has no "last changed" date for them, so no <lastmod>.
     // News and projects: only the languages they are written in (English, Arabic when

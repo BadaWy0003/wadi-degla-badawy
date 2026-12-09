@@ -25,6 +25,7 @@ import { finishLabel } from '../../util/finishes';
 import { productSlug } from '../../util/product-slugs';
 import Product from './Product';
 import NearImg from '../NearImg';
+import StoneGuide from './StoneGuide';
 import AddToQuote from '../Quote/AddToQuote';
 import ShareButton from '../ShareButton';
 import { trackEvent } from '../../util/analytics';
@@ -476,6 +477,8 @@ export default function ProductDetails({ initialProduct = null, seo = null }) {
             </div>
           </section>
         )}
+
+        {seo?.deep && <StoneGuide deep={seo.deep} name={product.name} finishes={finishes} t={t} />}
 
         {rooms.length > 0 && (
           <section className="spd-section">
