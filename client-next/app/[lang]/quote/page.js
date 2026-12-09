@@ -1,5 +1,6 @@
 import { t, buildAlternates } from '../../../src/util/meta';
 import Quote from '../../../src/components/Quote/Quote';
+import { withTexts } from '../../../src/util/page-texts';
 
 // The visitor's own quote list (kept in their browser): not for Google, and not in the sitemap.
 export async function generateMetadata(props) {
@@ -13,6 +14,9 @@ export async function generateMetadata(props) {
   };
 }
 
-export default function QuotePage() {
+function QuotePage() {
   return <Quote />;
 }
+
+// only the texts this page uses are sent with it (scripts/page-texts.js)
+export default withTexts(QuotePage, 'quote');

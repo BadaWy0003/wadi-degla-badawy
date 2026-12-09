@@ -2,6 +2,7 @@ import { t, buildAlternates, buildSocial } from '../../../src/components/../util
 import Contact from '../../../src/components/Contact/Contact';
 import HeroPreload from '../../../src/components/HeroPreload';
 import { sitePhoto } from '../../../src/util/site-content';
+import { withTexts } from '../../../src/util/page-texts';
 
 export async function generateMetadata(props) {
   const params = await props.params;
@@ -16,7 +17,7 @@ export async function generateMetadata(props) {
   };
 }
 
-export default async function ContactPage(props) {
+async function ContactPage(props) {
   const params = await props.params;
   return (
     <>
@@ -25,3 +26,6 @@ export default async function ContactPage(props) {
     </>
   );
 }
+
+// only the texts this page uses are sent with it (scripts/page-texts.js)
+export default withTexts(ContactPage, 'contact');

@@ -1,5 +1,6 @@
 import { t, buildSocial } from '../../../src/util/meta';
 import { Signup } from '../../../src/components/Auth/ClientOnlyPages';
+import { withTexts } from '../../../src/util/page-texts';
 
 export async function generateMetadata(props) {
   const params = await props.params;
@@ -15,6 +16,9 @@ export async function generateMetadata(props) {
   };
 }
 
-export default function SignupPage() {
+function SignupPage() {
   return <Signup />;
 }
+
+// only the texts this page uses are sent with it (scripts/page-texts.js)
+export default withTexts(SignupPage, 'signup');

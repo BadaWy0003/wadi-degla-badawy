@@ -8,6 +8,7 @@ import {
 import Home from '../../src/components/Home/Home';
 import HeroPreload from '../../src/components/HeroPreload';
 import { getProducts, productSlug } from '../../src/util/product-slugs';
+import { withTexts } from '../../src/util/page-texts';
 
 // Stones of the home "showroom" (chosen in the admin panel, else the website's own list), read
 // at build time so their names, photos and links are in the static HTML.
@@ -57,7 +58,7 @@ export async function generateMetadata(props) {
   };
 }
 
-export default async function HomePage(props) {
+async function HomePage(props) {
   const params = await props.params;
   const { lang } = params;
   const featured = await featuredStones();
@@ -78,3 +79,6 @@ export default async function HomePage(props) {
     </>
   );
 }
+
+// only the texts this page uses are sent with it (scripts/page-texts.js)
+export default withTexts(HomePage, 'home');

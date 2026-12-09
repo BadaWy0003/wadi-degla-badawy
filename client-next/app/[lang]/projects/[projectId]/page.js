@@ -8,6 +8,7 @@ import {
   getProjects,
   projectCard,
 } from '../../../../src/util/projects-data';
+import { withTexts } from '../../../../src/util/page-texts';
 
 // One page per project and language, from the admin panel (read at build time). The
 // address is the project number (/projects/7). With no visible projects, a static export
@@ -82,7 +83,7 @@ export async function generateMetadata(props) {
 }
 
 // "More projects": the other projects of the same country, or else 3 others.
-export default async function ProjectDetailsPage(props) {
+async function ProjectDetailsPage(props) {
   const params = await props.params;
   const project = await getProject(params.projectId, params.lang);
   const others = project
@@ -98,3 +99,6 @@ export default async function ProjectDetailsPage(props) {
     />
   );
 }
+
+// only the texts this page uses are sent with it (scripts/page-texts.js)
+export default withTexts(ProjectDetailsPage, 'projects/[projectId]');

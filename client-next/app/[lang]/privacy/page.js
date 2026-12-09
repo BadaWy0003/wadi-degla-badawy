@@ -1,6 +1,7 @@
 import { buildAlternates, buildSocial } from '../../../src/util/meta';
 import Privacy from '../../../src/components/Privacy/Privacy';
 import { PRIVACY } from '../../../src/components/Privacy/privacyTexts';
+import { withTexts } from '../../../src/util/page-texts';
 
 // Written in English and Arabic only: the other languages show English and are noindex.
 const WRITTEN = Object.keys(PRIVACY);
@@ -19,7 +20,10 @@ export async function generateMetadata(props) {
   };
 }
 
-export default async function PrivacyPage(props) {
+async function PrivacyPage(props) {
   const { lang } = await props.params;
   return <Privacy lang={lang} />;
 }
+
+// only the texts this page uses are sent with it (scripts/page-texts.js)
+export default withTexts(PrivacyPage, 'privacy');
