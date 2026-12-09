@@ -23,6 +23,34 @@ export function normalizeType(type) {
   return TYPE_ALIASES[t] || t;
 }
 
+// Photos uploaded in the admin panel are served from our own address (2026-12-09, speed):
+// nginx passes /uploads/<path> on to Storage and keeps a copy, so a phone loads them over the
+// page's own connection instead of opening a second one to storage.googleapis.com.
+const STORAGE_UPLOADS =
+  'https://storage.googleapis.com/wadi-degla-app.firebasestorage.app/uploads/';
+const SITE_UPLOADS = 'https://www.wadidegla-eg.com/uploads/';
+const OWN_PHOTOS = process.env.NEXT_PUBLIC_SITE_ENV !== 'staging';
+
+export function photoUrl(url) {
+  if (!OWN_PHOTOS || typeof url !== 'string' || !url.startsWith(STORAGE_UPLOADS)) return url;
+  return SITE_UPLOADS + url.slice(STORAGE_UPLOADS.length);
+}
+
+const ownFinish = (f) =>
+  f && typeof f === 'object'
+    ? { ...f, link: photoUrl(f.link), thumb: photoUrl(f.thumb), mini: photoUrl(f.mini) }
+    : f;
+
 // Apply to every product list read from the API (build time and browser).
 export const normalizeProducts = (list) =>
-  Array.isArray(list) ? list.map((p) => (p ? { ...p, type: normalizeType(p.type) } : p)) : list;
+  Array.isArray(list)
+    ? list.map((p) =>
+        p
+          ? {
+              ...p,
+              type: normalizeType(p.type),
+              ...(Array.isArray(p.finishes) ? { finishes: p.finishes.map(ownFinish) } : {}),
+            }
+          : p,
+      )
+    : list;

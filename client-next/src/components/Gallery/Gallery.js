@@ -5,6 +5,7 @@ import { useTranslation } from 'react-i18next';
 import { FaWhatsapp } from 'react-icons/fa';
 import usePhotoZoom from '../usePhotoZoom';
 import apiClient from '../../util/client';
+import { normalizeProducts } from '../../util/product-types';
 import LangLink from '../LangLink';
 import useReveal from '../News/useReveal';
 import { WHATSAPP_URL } from '../Contact/contactData';
@@ -66,7 +67,7 @@ export default function Gallery({ initialItems = [] }) {
   useEffect(() => {
     apiClient
       .get('/api/storage/type/Gallery', { quiet: true })
-      .then(({ data }) => Array.isArray(data?.data) && setItems(data.data))
+      .then(({ data }) => Array.isArray(data?.data) && setItems(normalizeProducts(data.data)))
       .catch(() => {});
   }, []);
 
