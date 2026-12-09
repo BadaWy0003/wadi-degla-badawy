@@ -1,0 +1,22 @@
+// Fuller stone pages (2026-12-09): a long guide written for one stone (origin, look and
+// selections, what the lab results mean, where to use it, thickness, installing, care,
+// similar stones, ordering), the text for each of its finishes and an FAQ. One JSON file per
+// language in content/stones/, keyed by the stone's address (`galala`). Read only at build time
+// by the stone page's server component, so it adds nothing to the other pages. A stone gets
+// the guide only in the languages it is written in (no English fallback on other languages).
+
+import { fillFactsDeep } from './site-text';
+import en from '../../content/stones/en.json';
+import ar from '../../content/stones/ar.json';
+
+const CONTENT = { en, ar };
+
+export const STONE_GUIDE_LANGS = Object.keys(CONTENT);
+
+// stoneContent('ar', 'galala') -> { ...the stone's texts, common: {...} } or null
+export function stoneContent(lang, slug) {
+  const dict = CONTENT[lang];
+  const entry = dict?.[slug];
+  if (!entry) return null;
+  return fillFactsDeep({ ...entry, common: dict.common }, lang);
+}

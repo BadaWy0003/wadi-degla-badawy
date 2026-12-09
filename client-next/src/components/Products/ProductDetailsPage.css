@@ -848,3 +848,209 @@ html[dir='rtl'] .spd .qt-arrow {
 .spd .spd-guide:hover {
   border-color: #ad9571;
 }
+
+/* Stone guide (fuller stone pages, 2026-12-09, StoneGuide.js). Two classes per rule: the page's
+   own reset (.spd p, .spd h2 …) beats a single class. */
+.spd .spd-deep {
+  scroll-margin-top: 120px;
+}
+.spd .spd-deep-eyebrow {
+  color: var(--spd-gold);
+  font-size: 12.5px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+html[lang='ar'] .spd .spd-deep-eyebrow {
+  letter-spacing: 0;
+}
+.spd .spd-deep-lead {
+  color: var(--spd-body);
+  font-size: 17px;
+  line-height: 1.7;
+  max-width: 760px;
+  margin-top: 12px;
+}
+.spd .spd-deep-grid {
+  display: grid;
+  grid-template-columns: 240px minmax(0, 1fr);
+  gap: 56px;
+  margin-top: 40px;
+  align-items: start;
+}
+.spd .spd-deep-nav {
+  position: sticky;
+  top: 130px;
+  border-inline-start: 1px solid var(--spd-line-strong);
+  padding-inline-start: 18px;
+}
+.spd .spd-deep-nav p {
+  color: var(--spd-gold);
+  font-size: 12px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+.spd .spd-deep-nav ol {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 10px;
+}
+.spd .spd-deep-nav a {
+  color: var(--spd-muted);
+  font-size: 14px;
+  line-height: 1.4;
+  text-decoration: none;
+}
+.spd .spd-deep-nav a:hover {
+  color: var(--spd-gold-hi);
+}
+.spd .spd-deep-body {
+  max-width: 780px;
+}
+.spd .spd-deep-part {
+  padding-bottom: 36px;
+  margin-bottom: 36px;
+  border-bottom: 1px solid var(--spd-line);
+  scroll-margin-top: 120px;
+}
+.spd .spd-deep-part:last-child {
+  border-bottom: 0;
+  margin-bottom: 0;
+}
+.spd .spd-deep-part h3 {
+  font-size: 22px;
+  font-weight: 500;
+  margin-bottom: 14px;
+  color: var(--spd-text);
+}
+.spd .spd-deep-part p {
+  color: var(--spd-body);
+  font-size: 16.5px;
+  line-height: 1.75;
+}
+.spd .spd-deep-part p + p,
+.spd .spd-deep-part ul + p,
+.spd .spd-deep-part p + ul {
+  margin-top: 14px;
+}
+.spd .spd-deep-list {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  gap: 10px;
+}
+.spd .spd-deep-list li {
+  position: relative;
+  padding-inline-start: 22px;
+  color: var(--spd-body);
+  font-size: 16px;
+  line-height: 1.65;
+}
+.spd .spd-deep-list li::before {
+  content: '';
+  position: absolute;
+  inset-inline-start: 2px;
+  top: 0.7em;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--spd-gold);
+}
+.spd .spd-deep-finishes {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+.spd .spd-deep-finishes li {
+  display: grid;
+  grid-template-columns: 84px minmax(0, 1fr);
+  gap: 14px;
+  align-items: start;
+  border: 1px solid var(--spd-line);
+  border-radius: 12px;
+  padding: 12px;
+  background: var(--spd-surface);
+}
+.spd .spd-deep-finishes img {
+  width: 84px;
+  height: 84px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+.spd .spd-deep-finishes strong {
+  display: block;
+  color: var(--spd-gold-hi);
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+.spd .spd-deep-finishes span {
+  color: var(--spd-body);
+  font-size: 14.5px;
+  line-height: 1.55;
+}
+.spd .spd-deep-faq details {
+  border-bottom: 1px solid var(--spd-line);
+  padding: 16px 0;
+}
+.spd .spd-deep-faq summary {
+  cursor: pointer;
+  font-size: 17px;
+  color: var(--spd-text);
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+}
+.spd .spd-deep-faq summary::-webkit-details-marker {
+  display: none;
+}
+.spd .spd-deep-faq summary::after {
+  content: '+';
+  color: var(--spd-gold);
+  font-size: 22px;
+  line-height: 1;
+}
+.spd .spd-deep-faq details[open] summary::after {
+  content: '–';
+}
+.spd .spd-deep-faq details p {
+  margin-top: 10px;
+}
+
+@media (max-width: 900px) {
+  .spd .spd-deep-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+    margin-top: 24px;
+  }
+  .spd .spd-deep-nav {
+    position: static;
+    border: 1px solid var(--spd-line);
+    border-radius: 12px;
+    padding: 16px 18px;
+  }
+  .spd .spd-deep-nav ol {
+    gap: 8px;
+  }
+  .spd .spd-deep-finishes {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 768px) {
+  .spd .spd-deep-part h3 {
+    font-size: 19px;
+  }
+  .spd .spd-deep-part p,
+  .spd .spd-deep-list li {
+    font-size: 15.5px;
+  }
+  .spd .spd-deep-lead {
+    font-size: 16px;
+  }
+}

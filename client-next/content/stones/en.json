@@ -1,0 +1,111 @@
+{
+  "common": {
+    "onThisPage": "On this page",
+    "deepEyebrow": "Stone guide",
+    "finishesTitle": "{{name}} finishes and where to use them",
+    "finishesIntro": "{{name}} is cut and finished in our own factories. These are the finishes we supply it in, each shown on the real stone.",
+    "faqTitle": "Questions about {{name}}"
+  },
+  "galala": {
+    "deepTitle": "Galala limestone: the complete guide",
+    "lead": "Everything buyers, architects and contractors ask us about Galala: where it comes from, how it behaves, which finish and thickness to choose, how to install and look after it, and how it compares with similar stones.",
+    "sections": [
+      {
+        "id": "origin",
+        "title": "Where Galala comes from",
+        "text": "Galala is quarried in the Galala Mountains, the high limestone plateaus on the western side of the Gulf of Suez, close to the port of Ain Sokhna. The plateaus are built of marine limestone laid down in a shallow sea during the Eocene period, roughly 40 to 55 million years ago, and later lifted high above the Gulf.\n\nWadi Degla opened its first quarry here in 1980, and Galala is still the stone the company is best known for. Blocks are cut from our own quarry, sawn and finished in our factories and shipped from Egyptian ports, so the whole chain from mountain to container stays in one company."
+      },
+      {
+        "id": "name",
+        "title": "Marble or limestone?",
+        "text": "Geologically, Galala is a limestone: a sedimentary stone made of calcite. It is sold all over the world as \"Galala marble\" because it is dense enough to take a polish like marble, and the trade has used that name for decades. Both names describe the same stone.\n\nThe difference matters in two ways. Like marble, it reacts with acids (lemon, vinegar, some cleaners), so it is cleaned with neutral products. And as a dense, fine-grained limestone it has a calmer, more even surface than most marbles, which is exactly why designers choose it for large floors."
+      },
+      {
+        "id": "look",
+        "title": "Colour, pattern and selections",
+        "text": "Galala is a cream-beige stone with a fine, even texture and few veins. Small natural spots and occasional fossil marks are part of its character; strong veins and colour patches are rare. Under warm light it reads soft cream, under daylight a neutral beige.\n\nWe supply it in two selections:\n\n- Galala: the standard selection, a calm cream-beige with light natural variation. The usual choice for floors, walls and facades.\n- Galala Extra: the top selection, chosen block by block for the most uniform colour and the cleanest surface. For hotel lobbies, villas and large open floors where every tile must match.\n\nOther suppliers sell Galala under names such as Galala Classic, Galala Cream or Galala Beige. These are trade names for the same stone family; quality depends on the block selection, so always compare real samples."
+      },
+      {
+        "id": "lab",
+        "title": "What the lab results mean",
+        "text": "The figures in the Technical data table above come from tests to ASTM methods. In plain words:\n\n- Density 2,675 kg/m³: a compact, heavy limestone. Denser stone wears more slowly and holds a polish better.\n- Water absorption 0.17%: very low for a limestone, and the lowest of the Egyptian beige limestones we export (Galala Extra: 0.12%). Less water in the stone means fewer stains and better resistance to weather.\n- Compressive strength 121 MPa: how much load it carries before crushing; ample for floors, stairs and facades.\n- Flexural strength 8.6 MPa and modulus of rupture 12.4 MPa: how well a slab resists bending, the figure an engineer uses to size cladding panels and stair treads.\n- Abrasion resistance 31.6 Ha: how well the surface resists foot traffic.\n\nThese values are above the minimums that ASTM C568 sets for high-density limestone (Type III). Galala is rated for medium foot traffic: homes, hotel lobbies, shops and restaurants. For entrances and the busiest routes of airports or stations, a granite is the safer choice."
+      },
+      {
+        "id": "uses",
+        "title": "Where to use Galala",
+        "text": "- Floors: living areas, hotel lobbies, corridors, malls and restaurants. Its even colour hides the joins on large floors.\n- Interior walls: feature walls, reception desks, lift lobbies, cladding in polished or honed finish.\n- Bathrooms: walls, vanity tops and floors, in honed or a textured finish on wet floors; seal it before use.\n- Facades and exterior cladding: sandblasted, bush-hammered, brushed or split-face, the classic warm look of buildings in hot climates.\n- Stairs and window sills: treads, risers, sills and copings, cut to size in our factories.\n- Pool surrounds and terraces: in a textured finish for grip, sealed and rinsed with fresh water.\n\nWe do not recommend Galala for kitchen worktops: like every limestone, acidic food leaves dull marks on it. For kitchens, see our guide on granite and marble for countertops."
+      },
+      {
+        "id": "thickness",
+        "title": "Sizes and thickness",
+        "text": "Galala is supplied as blocks, slabs and tiles. Standard tiles are 30×60, 40×40, 60×60 and 60×120 cm, and we cut other sizes to your drawings. We cut marble and limestone from 1.2 to 8 cm thick.\n\n- Interior floors and walls: usually 2 cm.\n- Exterior paving and terraces: 3 cm or more, thicker where vehicles drive.\n- Stair treads: usually 3 cm; risers 2 cm.\n- Facade cladding: 3 cm or more, fixed with stainless steel anchors as the facade engineer specifies.\n- Window sills and copings: 2 to 4 cm, with the edge profile you choose."
+      },
+      {
+        "id": "install",
+        "title": "Installing Galala",
+        "text": "- Lay floors on a flat, stable, fully cured base, with a light-coloured adhesive made for natural stone, so no grey shadow shows through the cream stone.\n- Keep joins narrow (2–3 mm) and use a grout close to the stone's colour.\n- Mix tiles from several crates while laying, so the natural variation spreads evenly over the floor.\n- For facades, use mechanical stainless steel anchors rather than adhesive alone, and leave movement joints as the engineer specifies.\n- Seal the stone after laying and before grouting, especially honed and textured surfaces."
+      },
+      {
+        "id": "care",
+        "title": "Care and maintenance",
+        "text": "- Clean with a pH-neutral stone cleaner and water. Never use vinegar, lemon, bleach or acidic bathroom cleaners: they etch the surface.\n- Wipe up wine, coffee, juice and oil quickly.\n- Use a penetrating sealer made for limestone, and renew it when water no longer beads on the surface (usually every one to three years on floors).\n- Put mats at entrances: sand and grit are what wear a stone floor down.\n- A worn or marked floor can be honed and re-polished on site, so a Galala floor can look new again after many years.\n- Outdoors, a sealed, dense stone such as Galala resists weather well. For climates with hard frost, tell us your location and we will advise on the finish and thickness."
+      },
+      {
+        "id": "compare",
+        "title": "Galala compared with similar stones",
+        "text": "- Galala Extra: the same stone, the most uniform selection. Choose it when a large floor must look perfectly even.\n- Sunny Light: a warmer beige with visible natural markings, usually the more cost-effective choice.\n- Beige Sinai Pearl: a lighter beige with subtle veining; it absorbs more water, so seal it in wet areas.\n- Creamy White Pearl: a whiter, lighter limestone for a brighter, more modern room.\n- Botticino Classico: an Italian beige marble with more visible veining, for a more classical look.\n\nOur guide \"Galala vs Sunny vs Sinai Pearl\" compares them side by side with their lab results."
+      },
+      {
+        "id": "order",
+        "title": "Ordering Galala from Wadi Degla",
+        "text": "- Free small samples of each finish, sent before you order.\n- Minimum order: one 20-foot container; you can mix Galala with other stones, sizes and finishes in it.\n- Production: about 3–4 weeks for standard tiles and slabs, 6–8 weeks for large or cut-to-size projects.\n- Tiles are packed in wooden crates and slabs in wooden bundles, and shipped from Ain Sokhna, Alexandria or Damietta.\n- For a large project, order the whole quantity in one batch and ask for slabs from the same block, so the colour stays even.\n- Each stone has a spec sheet (PDF) with its photos, sizes and lab results, linked near the top of this page."
+      }
+    ],
+    "finishes": {
+      "Polished": "A mirror shine that brings out the deepest cream colour. Interior floors, walls and reception desks; avoid it on wet or outdoor floors, where it becomes slippery.",
+      "Honed": "A smooth, matt surface. Hides small scratches and acid marks better than polish; the safer choice for bathroom floors and busy interiors.",
+      "Brushed": "A soft, slightly undulating texture with a satin feel. Warm and natural for floors, walls and terraces.",
+      "Antique": "An aged, softly worn surface with rounded edges. For a classic or rustic look in villas, courtyards and restaurants.",
+      "Leather": "A gentle textured surface with a low sheen, pleasant to touch. Floors and walls where you want texture without roughness.",
+      "Sand blasted": "An even, fine-grained matt texture with good grip. Facades, pool surrounds, terraces and outdoor stairs.",
+      "Bush Hammered": "A rough, dotted texture made with a hammering head. Outdoor paving, ramps and stair treads that need strong grip.",
+      "Flamed": "A rough, rugged surface for outdoor paving and landscaping where grip matters more than a smooth look.",
+      "Split Face": "A natural, rough-cut face showing the broken stone. Facade cladding and feature walls with strong shadows.",
+      "Rough": "The raw sawn or quarried surface, for landscaping, walls and projects that will be finished on site."
+    },
+    "faq": [
+      {
+        "q": "Is Galala marble or limestone?",
+        "a": "Galala is a limestone. It is sold as \"Galala marble\" because it takes a polish like marble, and both names refer to the same Egyptian stone."
+      },
+      {
+        "q": "Where is Galala quarried?",
+        "a": "In the Galala Mountains on the western side of the Gulf of Suez, near the port of Ain Sokhna. Wadi Degla opened its first Galala quarry there in 1980."
+      },
+      {
+        "q": "What is the difference between Galala and Galala Extra?",
+        "a": "They are the same stone. Galala Extra is the top selection, with the most uniform colour and the fewest spots and veins; it also has the lowest water absorption in our tests (0.12%)."
+      },
+      {
+        "q": "Can Galala be used outdoors?",
+        "a": "Yes. Galala is used for facades, terraces and pool surrounds in a textured finish such as sandblasted, bush-hammered or split-face, and sealed. For regions with hard frost, ask us first."
+      },
+      {
+        "q": "Is Galala suitable for kitchen countertops?",
+        "a": "We do not recommend it. Like all limestone and marble, Galala is etched by lemon, vinegar and wine. For kitchens, granite is the better choice."
+      },
+      {
+        "q": "Which thickness should I order?",
+        "a": "Usually 2 cm for interior floors and walls, 3 cm for stair treads, exterior paving and facade cladding. We cut Galala from 1.2 to 8 cm."
+      },
+      {
+        "q": "How do I clean Galala?",
+        "a": "With a pH-neutral stone cleaner and water. Avoid acidic and abrasive cleaners, seal the stone, and renew the sealer when water stops beading on the surface."
+      },
+      {
+        "q": "Can I get a sample before ordering?",
+        "a": "Yes. We send free small samples of Galala in the finishes you choose. Use the \"Request a free sample\" button on this page."
+      }
+    ]
+  }
+}
