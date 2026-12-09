@@ -8,8 +8,18 @@
 import { fillFactsDeep } from './site-text';
 import en from '../../content/stones/en.json';
 import ar from '../../content/stones/ar.json';
+import fr from '../../content/stones/fr.json';
+import es from '../../content/stones/es.json';
+import de from '../../content/stones/de.json';
+import it from '../../content/stones/it.json';
+import ro from '../../content/stones/ro.json';
+import ko from '../../content/stones/ko.json';
+import sq from '../../content/stones/sq.json';
+import ru from '../../content/stones/ru.json';
+import ja from '../../content/stones/ja.json';
+import zh from '../../content/stones/zh.json';
 
-const CONTENT = { en, ar };
+const CONTENT = { en, ar, fr, es, de, it, ro, ko, sq, ru, ja, zh };
 
 export const STONE_GUIDE_LANGS = Object.keys(CONTENT);
 
