@@ -3,12 +3,13 @@ const puppeteer = require('puppeteer');
 const hbs = require('handlebars');
 const fs = require('fs');
 const path = require('path');
-const { Firestore } = require('@google-cloud/firestore');
-const { bucket } = require('../start/firebase');
+const { Timestamp } = require('firebase-admin/firestore');
+const { bucket, db } = require('../start/firebase');
 const { col, storagePath, canDeleteStoragePath } = require('../start/data-area');
 const SiteMeta = require('./site-meta.service');
 
-const firestore = new Firestore();
+// the shared Firestore client (it used to make its own @google-cloud/firestore client)
+const firestore = db;
 
 const PdfExportService = {};
 
@@ -177,7 +178,7 @@ PdfExportService.generateAndUploadPdf = async (data, metadata) => {
   const ref = await firestore.collection(col('documents')).add({
     ...metadata,
     path: destination,
-    createdAt: Firestore.Timestamp.now(),
+    createdAt: Timestamp.now(),
   });
   return ref.id;
 };

@@ -1,8 +1,9 @@
-const { Firestore } = require('@google-cloud/firestore');
+const { Timestamp } = require('firebase-admin/firestore');
 const hashPassword = require('../utils/password-hasher');
 const { col } = require('../start/data-area');
 
-const firestore = new Firestore();
+// the shared Firestore client (it used to make its own @google-cloud/firestore client)
+const { db: firestore } = require('../start/firebase');
 const adminsCollection = firestore.collection(col('admins'));
 const customersCollection = firestore.collection(col('customers'));
 
@@ -27,7 +28,7 @@ AdminService.createAdmin = async (adminData) => {
     email,
     password: hashedPassword,
     role,
-    createdAt: Firestore.Timestamp.now(),
+    createdAt: Timestamp.now(),
   };
 
   const docRef = await adminsCollection.add(newAdmin);
@@ -108,7 +109,7 @@ AdminService.currentAdminUpdate = async (adminId, newAdmin) => {
   }
 
   // Only the username can be changed here; the rest of the document is left as it is.
-  const changes = { username: newAdmin.username, updatedAt: Firestore.Timestamp.now() };
+  const changes = { username: newAdmin.username, updatedAt: Timestamp.now() };
   await adminsCollection.doc(adminId).update(changes);
 
   const { password, ...adminData } = { ...adminDoc.data(), ...changes }; // never send the hash
