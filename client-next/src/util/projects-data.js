@@ -5,6 +5,7 @@
 // If the API can't be reached, the build FAILS on purpose: the live site then keeps its
 // last good version instead of being deployed without projects.
 
+import { photoUrl } from './product-types';
 import { getProducts } from './product-slugs';
 
 const API_BASE =
@@ -74,8 +75,8 @@ export async function getProjects(lang = 'en') {
         lang === 'en' || (lang === 'ar' && p.description?.ar?.trim())
           ? shorten(String(description).split(/\n\s*\n/)[0])
           : '',
-      thumbnail: p.thumbnail,
-      images: (p.images || []).map((img) => ({ src: img.src, alt: img.alt })),
+      thumbnail: photoUrl(p.thumbnail),
+      images: (p.images || []).map((img) => ({ src: photoUrl(img.src), alt: img.alt })),
       materials: (p.materials || [])
         .map((m) => productById.get(m.id))
         .filter(Boolean)

@@ -4,6 +4,7 @@
 //
 // If the API can't be reached, the build FAILS on purpose: the live site then keeps its
 // last good version instead of being deployed with an empty news section.
+import { photoUrl } from './product-types';
 
 const API_BASE =
   process.env.NEXT_PUBLIC_BASE_API_URL || 'https://server-withered-wildflower-1595.fly.dev';
@@ -73,10 +74,10 @@ export async function getNewsArticles(lang = 'en') {
       date: formatNewsDate(a.year, a.month, lang),
       year: a.year,
       month: a.month,
-      thumbnail: a.thumbnail,
+      thumbnail: photoUrl(a.thumbnail),
       author: a.author,
       pinned: !!a.pinned,
-      images: (a.images || []).map((img) => ({ src: img.src, alt: img.alt })),
+      images: (a.images || []).map((img) => ({ src: photoUrl(img.src), alt: img.alt })),
     };
   });
 }

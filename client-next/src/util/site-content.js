@@ -2,7 +2,19 @@
 // (fairs, partners, certificates, patterns, company...), fetched before each build
 // (scripts/fetch-site-content.js). Small and client-safe. An empty object means "not changed":
 // use the website's own values.
-import SITE_DATA from '@site-content/data.json';
+import RAW_SITE_DATA from '@site-content/data.json';
+import { photoUrl } from './product-types';
+
+// Photos uploaded in the admin panel are served from our own address (see photoUrl()).
+const ownPhotos = (v) =>
+  typeof v === 'string'
+    ? photoUrl(v)
+    : Array.isArray(v)
+      ? v.map(ownPhotos)
+      : v && typeof v === 'object'
+        ? Object.fromEntries(Object.entries(v).map(([k, x]) => [k, ownPhotos(x)]))
+        : v;
+const SITE_DATA = ownPhotos(RAW_SITE_DATA);
 
 export const siteData = (blockId) => SITE_DATA[blockId] || {};
 
