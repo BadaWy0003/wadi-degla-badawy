@@ -1,10 +1,10 @@
 const StorageService = {};
-const { Firestore } = require('@google-cloud/firestore');
-const { bucket } = require('../start/firebase');
+const { bucket, db } = require('../start/firebase');
 const sharp = require('sharp');
 const { col, storagePath, canDeleteStoragePath } = require('../start/data-area');
 
-const firestore = new Firestore();
+// the shared Firestore client (it used to make its own @google-cloud/firestore client)
+const firestore = db;
 
 // Public URL prefix of files in our bucket (used to turn a link back into a file path).
 const bucketUrlPrefix = () => `https://storage.googleapis.com/${bucket.name}/`;

@@ -1,4 +1,12 @@
 require('dotenv').config();
+
+// A failed background call (e.g. Google sign-in for Firebase failing for a moment) must not stop
+// the whole server: firebase-admin 14's database library raises that failure outside the
+// promise the code awaits, and Node stops the process on an unhandled rejection. Log it
+// instead; the call itself still fails and is handled where it was made (2026-12-10).
+process.on('unhandledRejection', (err) => {
+  console.error('[unhandled rejection]', err?.message || err);
+});
 const express = require('express');
 const cookieParser = require('cookie-parser');
 const cors = require('cors');
