@@ -1,7 +1,8 @@
 # syntax = docker/dockerfile:1
 
-# Adjust NODE_VERSION as desired
-ARG NODE_VERSION=22.11.0
+# Adjust NODE_VERSION as desired. Puppeteer 26 needs Node 22.12+; "-bookworm" keeps the
+# Debian release (and so its Chromium package) the image had with 22.11 (2026-12-10).
+ARG NODE_VERSION=22.23.5-bookworm
 FROM node:${NODE_VERSION}-slim AS base
 
 LABEL fly_launch_runtime="Node.js"
@@ -20,9 +21,10 @@ FROM base AS build
 RUN apt-get update -qq && \
     apt-get install --no-install-recommends -y build-essential node-gyp pkg-config python-is-python3
 
-# Install node modules
+# Install node modules (Puppeteer's own Chrome download is skipped: the app uses Debian's
+# Chromium, PUPPETEER_EXECUTABLE_PATH below)
 COPY package-lock.json package.json ./
-RUN npm ci
+RUN PUPPETEER_SKIP_DOWNLOAD=true npm ci
 
 # Copy application code
 COPY . .
