@@ -118,4 +118,25 @@ AuditFixes.applySecond = async () => {
   console.log('[audit-fixes-2] applied', JSON.stringify(done));
 };
 
+// Gandolla's description (owner, 2026-12-11, Search Console: 500 Google views, no clicks): its first
+// sentence is the stone page's Google description, and it only said "quarried and processed
+// locally". All 12 languages, only while the English is still the old text (flag
+// site_meta/news.gandollaTextAt). Data: server/src/data/gandolla-text-2026-12-11.json.
+AuditFixes.gandollaText = async () => {
+  const meta = await SiteMeta.get();
+  if (meta.gandollaTextAt) return;
+  const fix = require('../data/gandolla-text-2026-12-11.json');
+  const ref = db.collection(col('product_details')).doc(fix.id);
+  const doc = await ref.get();
+  const now = Date.now();
+  let changed = false;
+  if (doc.exists && String(doc.data().description?.en || '').trim() === fix.oldEn.trim()) {
+    await ref.set({ description: fix.description, updatedAt: now, updatedBy: 'gandolla text' }, { merge: true });
+    changed = true;
+  }
+  await SiteMeta.set({ gandollaTextAt: now });
+  if (changed) await SiteMeta.markChanged('gandolla text');
+  console.log('[gandolla-text]', changed ? 'applied' : 'skipped (text edited since)');
+};
+
 module.exports = AuditFixes;
