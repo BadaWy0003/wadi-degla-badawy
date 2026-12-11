@@ -5,6 +5,7 @@
 // If the API can't be reached, the build FAILS on purpose: the live site then keeps its
 // last good version instead of being deployed with an empty news section.
 import { photoUrl } from './product-types';
+import { SUPPORTED_LANGS } from './supported-langs';
 
 const API_BASE =
   process.env.NEXT_PUBLIC_BASE_API_URL || 'https://server-withered-wildflower-1595.fly.dev';
@@ -30,8 +31,11 @@ async function fetchArticles() {
   return cache;
 }
 
-// Arabic site: Arabic text when it was written, otherwise English. Other languages: English.
-const pick = (field, lang) => (lang === 'ar' && field?.ar?.trim() ? field.ar : field?.en || '');
+// The page's language when that text is written (Arabic by the client; the other 10 languages
+// are translations of the English, dropped by the server when the English changes),
+// otherwise English.
+const pick = (field, lang) => (field?.[lang]?.trim() ? field[lang] : field?.en || '');
+const written = (field, lang) => Boolean(field?.[lang]?.trim());
 
 // Same display as before ("June 2025"), with the month name in the page's language.
 export const formatNewsDate = (year, month, lang) => {
@@ -82,13 +86,13 @@ export async function getNewsArticles(lang = 'en') {
   });
 }
 
-// The languages an article is really written in: English, plus Arabic when its Arabic title
-// and text exist. The other language pages show the English text, so they are noindex and
+// The languages an article is really written in: English, plus every language its title and
+// text are written in. The other language pages show the English text, so they are noindex and
 // not in the sitemap (duplicate content); they stay visible to visitors.
 export async function getNewsIndexedLangs(slug) {
   const a = (await fetchArticles()).find((x) => x.slug === slug);
   if (!a) return [];
-  return a.title?.ar?.trim() && a.content?.ar?.trim() ? ['en', 'ar'] : ['en'];
+  return SUPPORTED_LANGS.filter((l) => l === 'en' || (written(a.title, l) && written(a.content, l)));
 }
 
 export async function getNewsSlugs() {
