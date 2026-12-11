@@ -120,21 +120,22 @@ AuditFixes.applySecond = async () => {
 
 // Gandolla's description (owner, 2026-12-11, Search Console: 500 Google views, no clicks): its first
 // sentence is the stone page's Google description, and it only said "quarried and processed
-// locally". All 12 languages, only while the English is still the old text (flag
-// site_meta/news.gandollaTextAt). Data: server/src/data/gandolla-text-2026-12-11.json.
+// locally". All 12 languages, only while the English is still the old text or the first version
+// of this fix, whose first sentence was too long for Google (flag site_meta/news.gandollaText2At). Data: server/src/data/gandolla-text-2026-12-11.json.
 AuditFixes.gandollaText = async () => {
   const meta = await SiteMeta.get();
-  if (meta.gandollaTextAt) return;
+  if (meta.gandollaText2At) return;
   const fix = require('../data/gandolla-text-2026-12-11.json');
   const ref = db.collection(col('product_details')).doc(fix.id);
   const doc = await ref.get();
   const now = Date.now();
   let changed = false;
-  if (doc.exists && String(doc.data().description?.en || '').trim() === fix.oldEn.trim()) {
+  const en = String((doc.exists && doc.data().description?.en) || '').trim();
+  if (en === fix.oldEn.trim() || en === fix.previousEn.trim()) {
     await ref.set({ description: fix.description, updatedAt: now, updatedBy: 'gandolla text' }, { merge: true });
     changed = true;
   }
-  await SiteMeta.set({ gandollaTextAt: now });
+  await SiteMeta.set({ gandollaText2At: now });
   if (changed) await SiteMeta.markChanged('gandolla text');
   console.log('[gandolla-text]', changed ? 'applied' : 'skipped (text edited since)');
 };
