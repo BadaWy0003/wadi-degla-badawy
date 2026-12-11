@@ -1,0 +1,998 @@
+{
+ "countries": [
+  {
+   "id": "ujB9UDTZPRz2SDVsjtBE",
+   "name": {
+    "en": "The Caribbean",
+    "tr": {
+     "fr": "Caraïbes",
+     "es": "El Caribe",
+     "de": "Karibik",
+     "it": "Caraibi",
+     "ro": "Caraibe",
+     "sq": "Karaibet",
+     "ru": "Карибский регион",
+     "ko": "카리브해",
+     "ja": "カリブ海",
+     "zh": "加勒比地区"
+    }
+   }
+  },
+  {
+   "id": "U40TaAjJuAmB3bMcrGHx",
+   "name": {
+    "en": "Kenya",
+    "tr": {
+     "fr": "Kenya",
+     "es": "Kenia",
+     "de": "Kenia",
+     "it": "Kenya",
+     "ro": "Kenya",
+     "sq": "Kenia",
+     "ru": "Кения",
+     "ko": "케냐",
+     "ja": "ケニア",
+     "zh": "肯尼亚"
+    }
+   }
+  },
+  {
+   "id": "usliAaf4wDncmQ0klTDr",
+   "name": {
+    "en": "Latin America",
+    "tr": {
+     "fr": "Amérique latine",
+     "es": "América Latina",
+     "de": "Lateinamerika",
+     "it": "America Latina",
+     "ro": "America Latină",
+     "sq": "Amerika Latine",
+     "ru": "Латинская Америка",
+     "ko": "라틴아메리카",
+     "ja": "ラテンアメリカ",
+     "zh": "拉丁美洲"
+    }
+   }
+  },
+  {
+   "id": "Vj5aRQo6tEJ18lNJXyAA",
+   "name": {
+    "en": "Kuwait",
+    "tr": {
+     "fr": "Koweït",
+     "es": "Kuwait",
+     "de": "Kuwait",
+     "it": "Kuwait",
+     "ro": "Kuweit",
+     "sq": "Kuvajti",
+     "ru": "Кувейт",
+     "ko": "쿠웨이트",
+     "ja": "クウェート",
+     "zh": "科威特"
+    }
+   }
+  },
+  {
+   "id": "seMIRniDscsGffOBMr9M",
+   "name": {
+    "en": "Romania",
+    "tr": {
+     "fr": "Roumanie",
+     "es": "Rumanía",
+     "de": "Rumänien",
+     "it": "Romania",
+     "ro": "România",
+     "sq": "Rumania",
+     "ru": "Румыния",
+     "ko": "루마니아",
+     "ja": "ルーマニア",
+     "zh": "罗马尼亚"
+    }
+   }
+  },
+  {
+   "id": "LQiWX4nleuPpxk0rROIA",
+   "name": {
+    "en": "Egypt",
+    "tr": {
+     "fr": "Égypte",
+     "es": "Egipto",
+     "de": "Ägypten",
+     "it": "Egitto",
+     "ro": "Egipt",
+     "sq": "Egjipti",
+     "ru": "Египет",
+     "ko": "이집트",
+     "ja": "エジプト",
+     "zh": "埃及"
+    }
+   }
+  },
+  {
+   "id": "hgBfmvHXrBM3sLrf4KX6",
+   "name": {
+    "en": "Australia",
+    "tr": {
+     "fr": "Australie",
+     "es": "Australia",
+     "de": "Australien",
+     "it": "Australia",
+     "ro": "Australia",
+     "sq": "Australia",
+     "ru": "Австралия",
+     "ko": "호주",
+     "ja": "オーストラリア",
+     "zh": "澳大利亚"
+    }
+   }
+  }
+ ],
+ "projects": [
+  {
+   "id": "1",
+   "description": {
+    "en": "Wadi Degla was the exclusive supplier of all natural stone at Viva Miches by Wyndham, a Caribbean resort: floors, walls, stairs, cladding and countertops.\n\nEight of our stones were used across the resort, among them Creamy White Pearl, Beige Sinai Pearl and Sunny Light Egyptian limestone, Black Aswan Egyptian granite and Turkish Carrara marble. Our CEO attended the resort's grand opening with the leadership of Viva Resorts by Wyndham.",
+    "tr": {
+     "fr": "Wadi Degla a été le fournisseur exclusif de toute la pierre naturelle du Viva Miches by Wyndham, un complexe hôtelier des Caraïbes : sols, murs, escaliers, revêtements et plans de travail.\n\nHuit de nos pierres ont été utilisées dans tout le complexe, dont les calcaires égyptiens Creamy White Pearl, Beige Sinai Pearl et Sunny Light, le granit égyptien Black Aswan et le marbre Turkish Carrara. Notre PDG a assisté à l'inauguration du complexe aux côtés de la direction de Viva Resorts by Wyndham.",
+     "es": "Wadi Degla fue el proveedor exclusivo de toda la piedra natural del Viva Miches by Wyndham, un resort del Caribe: suelos, paredes, escaleras, revestimientos y encimeras.\n\nOcho de nuestras piedras se usaron en todo el resort, entre ellas las calizas egipcias Creamy White Pearl, Beige Sinai Pearl y Sunny Light, el granito egipcio Black Aswan y el mármol Turkish Carrara. Nuestro director general asistió a la inauguración del resort junto a la dirección de Viva Resorts by Wyndham.",
+     "de": "Wadi Degla war der exklusive Lieferant des gesamten Natursteins für das Viva Miches by Wyndham, ein Resort in der Karibik: Böden, Wände, Treppen, Verkleidungen und Arbeitsplatten.\n\nAcht unserer Steine wurden im ganzen Resort verwendet, darunter die ägyptischen Kalksteine Creamy White Pearl, Beige Sinai Pearl und Sunny Light, der ägyptische Granit Black Aswan und der Marmor Turkish Carrara. Unser CEO nahm mit der Leitung von Viva Resorts by Wyndham an der Eröffnung des Resorts teil.",
+     "it": "Wadi Degla è stata il fornitore esclusivo di tutta la pietra naturale del Viva Miches by Wyndham, un resort ai Caraibi: pavimenti, pareti, scale, rivestimenti e piani di lavoro.\n\nOtto delle nostre pietre sono state usate in tutto il resort, tra cui i calcari egiziani Creamy White Pearl, Beige Sinai Pearl e Sunny Light, il granito egiziano Black Aswan e il marmo Turkish Carrara. Il nostro amministratore delegato ha partecipato all'inaugurazione del resort insieme ai vertici di Viva Resorts by Wyndham.",
+     "ro": "Wadi Degla a fost furnizorul exclusiv al întregii pietre naturale de la Viva Miches by Wyndham, un resort din Caraibe: pardoseli, pereți, scări, placări și blaturi.\n\nOpt dintre pietrele noastre au fost folosite în tot resortul, printre care calcarele egiptene Creamy White Pearl, Beige Sinai Pearl și Sunny Light, granitul egiptean Black Aswan și marmura Turkish Carrara. Directorul nostru general a participat la inaugurarea resortului alături de conducerea Viva Resorts by Wyndham.",
+     "sq": "Wadi Degla ishte furnizuesi i vetëm i gjithë gurit natyror në Viva Miches by Wyndham, një resort në Karaibe: dysheme, mure, shkallë, veshje dhe sipërfaqe pune.\n\nTetë nga gurët tanë u përdorën në të gjithë resortin, mes tyre gurët gëlqerorë egjiptianë Creamy White Pearl, Beige Sinai Pearl dhe Sunny Light, graniti egjiptian Black Aswan dhe mermeri Turkish Carrara. Drejtori ynë i përgjithshëm mori pjesë në hapjen e resortit së bashku me drejtuesit e Viva Resorts by Wyndham.",
+     "ru": "Wadi Degla была единственным поставщиком всего натурального камня для курорта Viva Miches by Wyndham на Карибах: полы, стены, лестницы, облицовка и столешницы.\n\nНа курорте использовано восемь наших камней, среди них египетские известняки Creamy White Pearl, Beige Sinai Pearl и Sunny Light, египетский гранит Black Aswan и мрамор Turkish Carrara. Наш генеральный директор присутствовал на открытии курорта вместе с руководством Viva Resorts by Wyndham.",
+     "ko": "와디 데글라는 카리브해의 리조트 Viva Miches by Wyndham에 바닥, 벽, 계단, 외장재, 상판 등 모든 천연석을 독점 공급했습니다.\n\n리조트 전체에 저희 석재 8종이 사용되었으며, 그중에는 이집트 석회암 Creamy White Pearl, Beige Sinai Pearl, Sunny Light, 이집트 화강암 Black Aswan, 대리석 Turkish Carrara가 있습니다. 저희 CEO는 Viva Resorts by Wyndham 경영진과 함께 리조트 개장식에 참석했습니다.",
+     "ja": "ワディ・デグラは、カリブ海のリゾート Viva Miches by Wyndham の床、壁、階段、外装、カウンターに使われたすべての天然石を独占的に供給しました。\n\nリゾート全体で当社の石材8種類が使われ、その中にはエジプト産石灰岩の Creamy White Pearl、Beige Sinai Pearl、Sunny Light、エジプト産花崗岩の Black Aswan、大理石の Turkish Carrara が含まれます。当社のCEOは Viva Resorts by Wyndham の経営陣とともにリゾートの開業式に出席しました。",
+     "zh": "瓦迪·德格拉是加勒比度假村 Viva Miches by Wyndham 全部天然石材的独家供应商，涵盖地面、墙面、楼梯、外墙饰面和台面。\n\n整个度假村使用了我们的八种石材，其中包括埃及石灰石 Creamy White Pearl、Beige Sinai Pearl 和 Sunny Light，埃及花岗岩 Black Aswan，以及 Turkish Carrara 大理石。我们的首席执行官与 Viva Resorts by Wyndham 的管理层一同出席了度假村的开业典礼。"
+    }
+   }
+  },
+  {
+   "id": "2",
+   "name": {
+    "en": "Viva Dominicus Palace by Wyndham (Full Renovation)",
+    "tr": {
+     "fr": "Viva Dominicus Palace by Wyndham (rénovation complète)",
+     "es": "Viva Dominicus Palace by Wyndham (renovación completa)",
+     "de": "Viva Dominicus Palace by Wyndham (Komplettrenovierung)",
+     "it": "Viva Dominicus Palace by Wyndham (ristrutturazione completa)",
+     "ro": "Viva Dominicus Palace by Wyndham (renovare completă)",
+     "sq": "Viva Dominicus Palace by Wyndham (rinovim i plotë)",
+     "ru": "Viva Dominicus Palace by Wyndham (полная реконструкция)",
+     "ko": "Viva Dominicus Palace by Wyndham (전면 리노베이션)",
+     "ja": "Viva Dominicus Palace by Wyndham（全面改装）",
+     "zh": "Viva Dominicus Palace by Wyndham（全面翻新）"
+    }
+   },
+   "description": {
+    "en": "Sunny Light Egyptian limestone from Wadi Degla was used in the full renovation of Viva Dominicus Palace by Wyndham, a resort in the Caribbean.\n\nIt is one of three Viva resorts by Wyndham supplied by Wadi Degla, with Viva Miches and Viva Tangerine.",
+    "tr": {
+     "fr": "Le calcaire égyptien Sunny Light de Wadi Degla a été utilisé pour la rénovation complète du Viva Dominicus Palace by Wyndham, un complexe hôtelier des Caraïbes.\n\nC'est l'un des trois complexes Viva by Wyndham fournis par Wadi Degla, avec Viva Miches et Viva Tangerine.",
+     "es": "La caliza egipcia Sunny Light de Wadi Degla se usó en la renovación completa del Viva Dominicus Palace by Wyndham, un resort del Caribe.\n\nEs uno de los tres resorts Viva by Wyndham suministrados por Wadi Degla, junto con Viva Miches y Viva Tangerine.",
+     "de": "Der ägyptische Kalkstein Sunny Light von Wadi Degla wurde bei der Komplettrenovierung des Viva Dominicus Palace by Wyndham verwendet, eines Resorts in der Karibik.\n\nEs ist eines von drei Viva-Resorts by Wyndham, die Wadi Degla beliefert hat, zusammen mit Viva Miches und Viva Tangerine.",
+     "it": "Il calcare egiziano Sunny Light di Wadi Degla è stato usato nella ristrutturazione completa del Viva Dominicus Palace by Wyndham, un resort ai Caraibi.\n\nÈ uno dei tre resort Viva by Wyndham forniti da Wadi Degla, insieme a Viva Miches e Viva Tangerine.",
+     "ro": "Calcarul egiptean Sunny Light de la Wadi Degla a fost folosit la renovarea completă a Viva Dominicus Palace by Wyndham, un resort din Caraibe.\n\nEste unul dintre cele trei resorturi Viva by Wyndham aprovizionate de Wadi Degla, alături de Viva Miches și Viva Tangerine.",
+     "sq": "Guri gëlqeror egjiptian Sunny Light i Wadi Degla u përdor në rinovimin e plotë të Viva Dominicus Palace by Wyndham, një resort në Karaibe.\n\nËshtë një nga tre resortet Viva by Wyndham të furnizuara nga Wadi Degla, së bashku me Viva Miches dhe Viva Tangerine.",
+     "ru": "Египетский известняк Sunny Light от Wadi Degla использован при полной реконструкции курорта Viva Dominicus Palace by Wyndham на Карибах.\n\nЭто один из трёх курортов Viva by Wyndham, которые снабжает Wadi Degla, вместе с Viva Miches и Viva Tangerine.",
+     "ko": "와디 데글라의 이집트 석회암 Sunny Light가 카리브해의 리조트 Viva Dominicus Palace by Wyndham의 전면 리노베이션에 사용되었습니다.\n\n와디 데글라가 공급한 Viva by Wyndham 리조트 세 곳 중 하나이며, 나머지는 Viva Miches와 Viva Tangerine입니다.",
+     "ja": "ワディ・デグラのエジプト産石灰岩 Sunny Light が、カリブ海のリゾート Viva Dominicus Palace by Wyndham の全面改装に使われました。\n\nワディ・デグラが供給した Viva by Wyndham の3つのリゾートの一つで、ほかは Viva Miches と Viva Tangerine です。",
+     "zh": "瓦迪·德格拉的埃及石灰石 Sunny Light 用于加勒比度假村 Viva Dominicus Palace by Wyndham 的全面翻新。\n\n这是瓦迪·德格拉供货的三家 Viva by Wyndham 度假村之一，另外两家是 Viva Miches 和 Viva Tangerine。"
+    }
+   }
+  },
+  {
+   "id": "15",
+   "name": {
+    "en": "Viva Tangerine by Wyndham (Full Renovation)",
+    "tr": {
+     "fr": "Viva Tangerine by Wyndham (rénovation complète)",
+     "es": "Viva Tangerine by Wyndham (renovación completa)",
+     "de": "Viva Tangerine by Wyndham (Komplettrenovierung)",
+     "it": "Viva Tangerine by Wyndham (ristrutturazione completa)",
+     "ro": "Viva Tangerine by Wyndham (renovare completă)",
+     "sq": "Viva Tangerine by Wyndham (rinovim i plotë)",
+     "ru": "Viva Tangerine by Wyndham (полная реконструкция)",
+     "ko": "Viva Tangerine by Wyndham (전면 리노베이션)",
+     "ja": "Viva Tangerine by Wyndham（全面改装）",
+     "zh": "Viva Tangerine by Wyndham（全面翻新）"
+    }
+   },
+   "description": {
+    "en": "Wadi Degla supplied Sunny Light Egyptian limestone and New Halayeb Egyptian granite for the full renovation of Viva Tangerine by Wyndham in the Caribbean.\n\nIt is one of three Viva resorts by Wyndham supplied by Wadi Degla, with Viva Miches and Viva Dominicus Palace.",
+    "tr": {
+     "fr": "Wadi Degla a fourni le calcaire égyptien Sunny Light et le granit égyptien New Halayeb pour la rénovation complète du Viva Tangerine by Wyndham, dans les Caraïbes.\n\nC'est l'un des trois complexes Viva by Wyndham fournis par Wadi Degla, avec Viva Miches et Viva Dominicus Palace.",
+     "es": "Wadi Degla suministró la caliza egipcia Sunny Light y el granito egipcio New Halayeb para la renovación completa del Viva Tangerine by Wyndham, en el Caribe.\n\nEs uno de los tres resorts Viva by Wyndham suministrados por Wadi Degla, junto con Viva Miches y Viva Dominicus Palace.",
+     "de": "Wadi Degla lieferte den ägyptischen Kalkstein Sunny Light und den ägyptischen Granit New Halayeb für die Komplettrenovierung des Viva Tangerine by Wyndham in der Karibik.\n\nEs ist eines von drei Viva-Resorts by Wyndham, die Wadi Degla beliefert hat, zusammen mit Viva Miches und Viva Dominicus Palace.",
+     "it": "Wadi Degla ha fornito il calcare egiziano Sunny Light e il granito egiziano New Halayeb per la ristrutturazione completa del Viva Tangerine by Wyndham, ai Caraibi.\n\nÈ uno dei tre resort Viva by Wyndham forniti da Wadi Degla, insieme a Viva Miches e Viva Dominicus Palace.",
+     "ro": "Wadi Degla a furnizat calcarul egiptean Sunny Light și granitul egiptean New Halayeb pentru renovarea completă a Viva Tangerine by Wyndham, în Caraibe.\n\nEste unul dintre cele trei resorturi Viva by Wyndham aprovizionate de Wadi Degla, alături de Viva Miches și Viva Dominicus Palace.",
+     "sq": "Wadi Degla furnizoi gurin gëlqeror egjiptian Sunny Light dhe granitin egjiptian New Halayeb për rinovimin e plotë të Viva Tangerine by Wyndham në Karaibe.\n\nËshtë një nga tre resortet Viva by Wyndham të furnizuara nga Wadi Degla, së bashku me Viva Miches dhe Viva Dominicus Palace.",
+     "ru": "Wadi Degla поставила египетский известняк Sunny Light и египетский гранит New Halayeb для полной реконструкции курорта Viva Tangerine by Wyndham на Карибах.\n\nЭто один из трёх курортов Viva by Wyndham, которые снабжает Wadi Degla, вместе с Viva Miches и Viva Dominicus Palace.",
+     "ko": "와디 데글라는 카리브해 Viva Tangerine by Wyndham의 전면 리노베이션에 이집트 석회암 Sunny Light와 이집트 화강암 New Halayeb을 공급했습니다.\n\n와디 데글라가 공급한 Viva by Wyndham 리조트 세 곳 중 하나이며, 나머지는 Viva Miches와 Viva Dominicus Palace입니다.",
+     "ja": "ワディ・デグラは、カリブ海の Viva Tangerine by Wyndham の全面改装にエジプト産石灰岩 Sunny Light とエジプト産花崗岩 New Halayeb を供給しました。\n\nワディ・デグラが供給した Viva by Wyndham の3つのリゾートの一つで、ほかは Viva Miches と Viva Dominicus Palace です。",
+     "zh": "瓦迪·德格拉为加勒比的 Viva Tangerine by Wyndham 全面翻新供应了埃及石灰石 Sunny Light 和埃及花岗岩 New Halayeb。\n\n这是瓦迪·德格拉供货的三家 Viva by Wyndham 度假村之一，另外两家是 Viva Miches 和 Viva Dominicus Palace。"
+    }
+   }
+  },
+  {
+   "id": "3",
+   "description": {
+    "en": "Wadi Degla supplied New Halayeb Egyptian granite for Blu Terrenas in the Caribbean.\n\nAsk us for a free sample of New Halayeb for your own project.",
+    "tr": {
+     "fr": "Wadi Degla a fourni le granit égyptien New Halayeb pour Blu Terrenas, dans les Caraïbes.\n\nDemandez-nous un échantillon gratuit de New Halayeb pour votre propre projet.",
+     "es": "Wadi Degla suministró el granito egipcio New Halayeb para Blu Terrenas, en el Caribe.\n\nPídanos una muestra gratuita de New Halayeb para su propio proyecto.",
+     "de": "Wadi Degla lieferte den ägyptischen Granit New Halayeb für Blu Terrenas in der Karibik.\n\nFragen Sie uns nach einem kostenlosen Muster von New Halayeb für Ihr eigenes Projekt.",
+     "it": "Wadi Degla ha fornito il granito egiziano New Halayeb per Blu Terrenas, ai Caraibi.\n\nChiedeteci un campione gratuito di New Halayeb per il vostro progetto.",
+     "ro": "Wadi Degla a furnizat granitul egiptean New Halayeb pentru Blu Terrenas, în Caraibe.\n\nCereți-ne o mostră gratuită de New Halayeb pentru propriul proiect.",
+     "sq": "Wadi Degla furnizoi granitin egjiptian New Halayeb për Blu Terrenas në Karaibe.\n\nNa kërkoni një mostër falas të New Halayeb për projektin tuaj.",
+     "ru": "Wadi Degla поставила египетский гранит New Halayeb для Blu Terrenas на Карибах.\n\nЗакажите у нас бесплатный образец New Halayeb для своего проекта.",
+     "ko": "와디 데글라는 카리브해의 Blu Terrenas에 이집트 화강암 New Halayeb을 공급했습니다.\n\n여러분의 프로젝트를 위해 New Halayeb 무료 샘플을 요청하세요.",
+     "ja": "ワディ・デグラは、カリブ海の Blu Terrenas にエジプト産花崗岩 New Halayeb を供給しました。\n\nご自身のプロジェクト用に New Halayeb の無料サンプルをお申し込みください。",
+     "zh": "瓦迪·德格拉为加勒比的 Blu Terrenas 供应了埃及花岗岩 New Halayeb。\n\n欢迎为您的项目索取 New Halayeb 免费样品。"
+    }
+   }
+  },
+  {
+   "id": "4",
+   "name": {
+    "en": "J&M Apartments",
+    "tr": {
+     "fr": "Appartements J&M",
+     "es": "Apartamentos J&M",
+     "de": "J&M Apartments",
+     "it": "Appartamenti J&M",
+     "ro": "Apartamentele J&M",
+     "sq": "Apartamentet J&M",
+     "ru": "Апартаменты J&M",
+     "ko": "J&M 아파트",
+     "ja": "J&M アパートメント",
+     "zh": "J&M 公寓"
+    }
+   },
+   "city": {
+    "en": "Nairobi",
+    "tr": {
+     "fr": "Nairobi",
+     "es": "Nairobi",
+     "de": "Nairobi",
+     "it": "Nairobi",
+     "ro": "Nairobi",
+     "sq": "Nairobi",
+     "ru": "Найроби",
+     "ko": "나이로비",
+     "ja": "ナイロビ",
+     "zh": "内罗毕"
+    }
+   },
+   "description": {
+    "en": "J&M Apartments in Nairobi, Kenya, uses Creamy White Pearl Egyptian limestone and Emperador Egyptian marble supplied by Wadi Degla.\n\nOne of three residential projects in Nairobi built with our stone.",
+    "tr": {
+     "fr": "Les appartements J&M à Nairobi, au Kenya, utilisent le calcaire égyptien Creamy White Pearl et le marbre égyptien Emperador fournis par Wadi Degla.\n\nL'un des trois projets résidentiels de Nairobi réalisés avec notre pierre.",
+     "es": "Los apartamentos J&M en Nairobi, Kenia, usan la caliza egipcia Creamy White Pearl y el mármol egipcio Emperador suministrados por Wadi Degla.\n\nUno de los tres proyectos residenciales de Nairobi construidos con nuestra piedra.",
+     "de": "Die J&M Apartments in Nairobi, Kenia, verwenden den ägyptischen Kalkstein Creamy White Pearl und den ägyptischen Marmor Emperador von Wadi Degla.\n\nEines von drei Wohnprojekten in Nairobi, die mit unserem Stein gebaut wurden.",
+     "it": "Gli appartamenti J&M a Nairobi, in Kenya, usano il calcare egiziano Creamy White Pearl e il marmo egiziano Emperador forniti da Wadi Degla.\n\nUno dei tre progetti residenziali di Nairobi realizzati con la nostra pietra.",
+     "ro": "Apartamentele J&M din Nairobi, Kenya, folosesc calcarul egiptean Creamy White Pearl și marmura egipteană Emperador furnizate de Wadi Degla.\n\nUnul dintre cele trei proiecte rezidențiale din Nairobi construite cu piatra noastră.",
+     "sq": "Apartamentet J&M në Nairobi, Kenia, përdorin gurin gëlqeror egjiptian Creamy White Pearl dhe mermerin egjiptian Emperador të furnizuar nga Wadi Degla.\n\nNjë nga tre projektet e banimit në Nairobi të ndërtuara me gurin tonë.",
+     "ru": "В апартаментах J&M в Найроби (Кения) использованы египетский известняк Creamy White Pearl и египетский мрамор Emperador от Wadi Degla.\n\nОдин из трёх жилых проектов в Найроби, построенных с нашим камнем.",
+     "ko": "케냐 나이로비의 J&M 아파트에는 와디 데글라가 공급한 이집트 석회암 Creamy White Pearl과 이집트 대리석 Emperador가 사용되었습니다.\n\n저희 석재로 지은 나이로비 주거 프로젝트 세 곳 중 하나입니다.",
+     "ja": "ケニア・ナイロビの J&M アパートメントには、ワディ・デグラが供給したエジプト産石灰岩 Creamy White Pearl とエジプト産大理石 Emperador が使われています。\n\n当社の石材で建てられたナイロビの3つの住宅プロジェクトの一つです。",
+     "zh": "肯尼亚内罗毕的 J&M 公寓使用了瓦迪·德格拉供应的埃及石灰石 Creamy White Pearl 和埃及大理石 Emperador。\n\n这是内罗毕使用我们石材建造的三个住宅项目之一。"
+    }
+   }
+  },
+  {
+   "id": "5",
+   "name": {
+    "en": "South C Project",
+    "tr": {
+     "fr": "Projet South C",
+     "es": "Proyecto South C",
+     "de": "Projekt South C",
+     "it": "Progetto South C",
+     "ro": "Proiectul South C",
+     "sq": "Projekti South C",
+     "ru": "Проект South C",
+     "ko": "South C 프로젝트",
+     "ja": "South C プロジェクト",
+     "zh": "South C 项目"
+    }
+   },
+   "city": {
+    "en": "Nairobi",
+    "tr": {
+     "fr": "Nairobi",
+     "es": "Nairobi",
+     "de": "Nairobi",
+     "it": "Nairobi",
+     "ro": "Nairobi",
+     "sq": "Nairobi",
+     "ru": "Найроби",
+     "ko": "나이로비",
+     "ja": "ナイロビ",
+     "zh": "内罗毕"
+    }
+   },
+   "description": {
+    "en": "The South C project in Nairobi, Kenya, uses Creamy White Pearl and Dark Sinai Pearl Egyptian limestone supplied by Wadi Degla.\n\nOne of three residential projects in Nairobi built with our stone.",
+    "tr": {
+     "fr": "Le projet South C à Nairobi, au Kenya, utilise les calcaires égyptiens Creamy White Pearl et Dark Sinai Pearl fournis par Wadi Degla.\n\nL'un des trois projets résidentiels de Nairobi réalisés avec notre pierre.",
+     "es": "El proyecto South C en Nairobi, Kenia, usa las calizas egipcias Creamy White Pearl y Dark Sinai Pearl suministradas por Wadi Degla.\n\nUno de los tres proyectos residenciales de Nairobi construidos con nuestra piedra.",
+     "de": "Das Projekt South C in Nairobi, Kenia, verwendet die ägyptischen Kalksteine Creamy White Pearl und Dark Sinai Pearl von Wadi Degla.\n\nEines von drei Wohnprojekten in Nairobi, die mit unserem Stein gebaut wurden.",
+     "it": "Il progetto South C a Nairobi, in Kenya, usa i calcari egiziani Creamy White Pearl e Dark Sinai Pearl forniti da Wadi Degla.\n\nUno dei tre progetti residenziali di Nairobi realizzati con la nostra pietra.",
+     "ro": "Proiectul South C din Nairobi, Kenya, folosește calcarele egiptene Creamy White Pearl și Dark Sinai Pearl furnizate de Wadi Degla.\n\nUnul dintre cele trei proiecte rezidențiale din Nairobi construite cu piatra noastră.",
+     "sq": "Projekti South C në Nairobi, Kenia, përdor gurët gëlqerorë egjiptianë Creamy White Pearl dhe Dark Sinai Pearl të furnizuar nga Wadi Degla.\n\nNjë nga tre projektet e banimit në Nairobi të ndërtuara me gurin tonë.",
+     "ru": "В проекте South C в Найроби (Кения) использованы египетские известняки Creamy White Pearl и Dark Sinai Pearl от Wadi Degla.\n\nОдин из трёх жилых проектов в Найроби, построенных с нашим камнем.",
+     "ko": "케냐 나이로비의 South C 프로젝트에는 와디 데글라가 공급한 이집트 석회암 Creamy White Pearl과 Dark Sinai Pearl이 사용되었습니다.\n\n저희 석재로 지은 나이로비 주거 프로젝트 세 곳 중 하나입니다.",
+     "ja": "ケニア・ナイロビの South C プロジェクトには、ワディ・デグラが供給したエジプト産石灰岩 Creamy White Pearl と Dark Sinai Pearl が使われています。\n\n当社の石材で建てられたナイロビの3つの住宅プロジェクトの一つです。",
+     "zh": "肯尼亚内罗毕的 South C 项目使用了瓦迪·德格拉供应的埃及石灰石 Creamy White Pearl 和 Dark Sinai Pearl。\n\n这是内罗毕使用我们石材建造的三个住宅项目之一。"
+    }
+   }
+  },
+  {
+   "id": "6",
+   "name": {
+    "en": "Theta Lane Project",
+    "tr": {
+     "fr": "Projet Theta Lane",
+     "es": "Proyecto Theta Lane",
+     "de": "Projekt Theta Lane",
+     "it": "Progetto Theta Lane",
+     "ro": "Proiectul Theta Lane",
+     "sq": "Projekti Theta Lane",
+     "ru": "Проект Theta Lane",
+     "ko": "Theta Lane 프로젝트",
+     "ja": "Theta Lane プロジェクト",
+     "zh": "Theta Lane 项目"
+    }
+   },
+   "city": {
+    "en": "Nairobi",
+    "tr": {
+     "fr": "Nairobi",
+     "es": "Nairobi",
+     "de": "Nairobi",
+     "it": "Nairobi",
+     "ro": "Nairobi",
+     "sq": "Nairobi",
+     "ru": "Найроби",
+     "ko": "나이로비",
+     "ja": "ナイロビ",
+     "zh": "内罗毕"
+    }
+   },
+   "description": {
+    "en": "The Theta Lane project in Nairobi, Kenya, uses Creamy White Pearl and Dark Sinai Pearl Egyptian limestone supplied by Wadi Degla.\n\nOne of three residential projects in Nairobi built with our stone.",
+    "tr": {
+     "fr": "Le projet Theta Lane à Nairobi, au Kenya, utilise les calcaires égyptiens Creamy White Pearl et Dark Sinai Pearl fournis par Wadi Degla.\n\nL'un des trois projets résidentiels de Nairobi réalisés avec notre pierre.",
+     "es": "El proyecto Theta Lane en Nairobi, Kenia, usa las calizas egipcias Creamy White Pearl y Dark Sinai Pearl suministradas por Wadi Degla.\n\nUno de los tres proyectos residenciales de Nairobi construidos con nuestra piedra.",
+     "de": "Das Projekt Theta Lane in Nairobi, Kenia, verwendet die ägyptischen Kalksteine Creamy White Pearl und Dark Sinai Pearl von Wadi Degla.\n\nEines von drei Wohnprojekten in Nairobi, die mit unserem Stein gebaut wurden.",
+     "it": "Il progetto Theta Lane a Nairobi, in Kenya, usa i calcari egiziani Creamy White Pearl e Dark Sinai Pearl forniti da Wadi Degla.\n\nUno dei tre progetti residenziali di Nairobi realizzati con la nostra pietra.",
+     "ro": "Proiectul Theta Lane din Nairobi, Kenya, folosește calcarele egiptene Creamy White Pearl și Dark Sinai Pearl furnizate de Wadi Degla.\n\nUnul dintre cele trei proiecte rezidențiale din Nairobi construite cu piatra noastră.",
+     "sq": "Projekti Theta Lane në Nairobi, Kenia, përdor gurët gëlqerorë egjiptianë Creamy White Pearl dhe Dark Sinai Pearl të furnizuar nga Wadi Degla.\n\nNjë nga tre projektet e banimit në Nairobi të ndërtuara me gurin tonë.",
+     "ru": "В проекте Theta Lane в Найроби (Кения) использованы египетские известняки Creamy White Pearl и Dark Sinai Pearl от Wadi Degla.\n\nОдин из трёх жилых проектов в Найроби, построенных с нашим камнем.",
+     "ko": "케냐 나이로비의 Theta Lane 프로젝트에는 와디 데글라가 공급한 이집트 석회암 Creamy White Pearl과 Dark Sinai Pearl이 사용되었습니다.\n\n저희 석재로 지은 나이로비 주거 프로젝트 세 곳 중 하나입니다.",
+     "ja": "ケニア・ナイロビの Theta Lane プロジェクトには、ワディ・デグラが供給したエジプト産石灰岩 Creamy White Pearl と Dark Sinai Pearl が使われています。\n\n当社の石材で建てられたナイロビの3つの住宅プロジェクトの一つです。",
+     "zh": "肯尼亚内罗毕的 Theta Lane 项目使用了瓦迪·德格拉供应的埃及石灰石 Creamy White Pearl 和 Dark Sinai Pearl。\n\n这是内罗毕使用我们石材建造的三个住宅项目之一。"
+    }
+   }
+  },
+  {
+   "id": "7",
+   "name": {
+    "en": "Lila Modern Cuisine (Restaurant)",
+    "tr": {
+     "fr": "Lila Modern Cuisine (restaurant)",
+     "es": "Lila Modern Cuisine (restaurante)",
+     "de": "Lila Modern Cuisine (Restaurant)",
+     "it": "Lila Modern Cuisine (ristorante)",
+     "ro": "Lila Modern Cuisine (restaurant)",
+     "sq": "Lila Modern Cuisine (restorant)",
+     "ru": "Lila Modern Cuisine (ресторан)",
+     "ko": "Lila Modern Cuisine (레스토랑)",
+     "ja": "Lila Modern Cuisine（レストラン）",
+     "zh": "Lila Modern Cuisine（餐厅）"
+    }
+   },
+   "description": {
+    "en": "Lila Modern Cuisine, a restaurant in Latin America, uses Sunny Light Egyptian limestone supplied by Wadi Degla.\n\nAsk us for a free sample of Sunny Light for your own project.",
+    "tr": {
+     "fr": "Lila Modern Cuisine, un restaurant d'Amérique latine, utilise le calcaire égyptien Sunny Light fourni par Wadi Degla.\n\nDemandez-nous un échantillon gratuit de Sunny Light pour votre propre projet.",
+     "es": "Lila Modern Cuisine, un restaurante de América Latina, usa la caliza egipcia Sunny Light suministrada por Wadi Degla.\n\nPídanos una muestra gratuita de Sunny Light para su propio proyecto.",
+     "de": "Lila Modern Cuisine, ein Restaurant in Lateinamerika, verwendet den ägyptischen Kalkstein Sunny Light von Wadi Degla.\n\nFragen Sie uns nach einem kostenlosen Muster von Sunny Light für Ihr eigenes Projekt.",
+     "it": "Lila Modern Cuisine, un ristorante in America Latina, usa il calcare egiziano Sunny Light fornito da Wadi Degla.\n\nChiedeteci un campione gratuito di Sunny Light per il vostro progetto.",
+     "ro": "Lila Modern Cuisine, un restaurant din America Latină, folosește calcarul egiptean Sunny Light furnizat de Wadi Degla.\n\nCereți-ne o mostră gratuită de Sunny Light pentru propriul proiect.",
+     "sq": "Lila Modern Cuisine, një restorant në Amerikën Latine, përdor gurin gëlqeror egjiptian Sunny Light të furnizuar nga Wadi Degla.\n\nNa kërkoni një mostër falas të Sunny Light për projektin tuaj.",
+     "ru": "В ресторане Lila Modern Cuisine в Латинской Америке использован египетский известняк Sunny Light от Wadi Degla.\n\nЗакажите у нас бесплатный образец Sunny Light для своего проекта.",
+     "ko": "라틴아메리카의 레스토랑 Lila Modern Cuisine에는 와디 데글라가 공급한 이집트 석회암 Sunny Light가 사용되었습니다.\n\n여러분의 프로젝트를 위해 Sunny Light 무료 샘플을 요청하세요.",
+     "ja": "ラテンアメリカのレストラン Lila Modern Cuisine には、ワディ・デグラが供給したエジプト産石灰岩 Sunny Light が使われています。\n\nご自身のプロジェクト用に Sunny Light の無料サンプルをお申し込みください。",
+     "zh": "拉丁美洲的 Lila Modern Cuisine 餐厅使用了瓦迪·德格拉供应的埃及石灰石 Sunny Light。\n\n欢迎为您的项目索取 Sunny Light 免费样品。"
+    }
+   }
+  },
+  {
+   "id": "8",
+   "name": {
+    "en": "Egyptian Embassy in Kuwait",
+    "tr": {
+     "fr": "Ambassade d'Égypte au Koweït",
+     "es": "Embajada de Egipto en Kuwait",
+     "de": "Ägyptische Botschaft in Kuwait",
+     "it": "Ambasciata d'Egitto in Kuwait",
+     "ro": "Ambasada Egiptului în Kuweit",
+     "sq": "Ambasada e Egjiptit në Kuvajt",
+     "ru": "Посольство Египта в Кувейте",
+     "ko": "주쿠웨이트 이집트 대사관",
+     "ja": "在クウェート・エジプト大使館",
+     "zh": "埃及驻科威特大使馆"
+    }
+   },
+   "city": {
+    "en": "Kuwait City",
+    "tr": {
+     "fr": "Koweït",
+     "es": "Ciudad de Kuwait",
+     "de": "Kuwait-Stadt",
+     "it": "Kuwait City",
+     "ro": "Kuweit",
+     "sq": "Qyteti i Kuvajtit",
+     "ru": "Эль-Кувейт",
+     "ko": "쿠웨이트시티",
+     "ja": "クウェート市",
+     "zh": "科威特城"
+    }
+   },
+   "description": {
+    "en": "Wadi Degla supplied Sunny Light Egyptian limestone for the Egyptian Embassy in Kuwait City.\n\nAsk us for a free sample of Sunny Light for your own project.",
+    "tr": {
+     "fr": "Wadi Degla a fourni le calcaire égyptien Sunny Light pour l'ambassade d'Égypte à Koweït.\n\nDemandez-nous un échantillon gratuit de Sunny Light pour votre propre projet.",
+     "es": "Wadi Degla suministró la caliza egipcia Sunny Light para la Embajada de Egipto en la ciudad de Kuwait.\n\nPídanos una muestra gratuita de Sunny Light para su propio proyecto.",
+     "de": "Wadi Degla lieferte den ägyptischen Kalkstein Sunny Light für die Ägyptische Botschaft in Kuwait-Stadt.\n\nFragen Sie uns nach einem kostenlosen Muster von Sunny Light für Ihr eigenes Projekt.",
+     "it": "Wadi Degla ha fornito il calcare egiziano Sunny Light per l'Ambasciata d'Egitto a Kuwait City.\n\nChiedeteci un campione gratuito di Sunny Light per il vostro progetto.",
+     "ro": "Wadi Degla a furnizat calcarul egiptean Sunny Light pentru Ambasada Egiptului din orașul Kuweit.\n\nCereți-ne o mostră gratuită de Sunny Light pentru propriul proiect.",
+     "sq": "Wadi Degla furnizoi gurin gëlqeror egjiptian Sunny Light për Ambasadën e Egjiptit në qytetin e Kuvajtit.\n\nNa kërkoni një mostër falas të Sunny Light për projektin tuaj.",
+     "ru": "Wadi Degla поставила египетский известняк Sunny Light для посольства Египта в Эль-Кувейте.\n\nЗакажите у нас бесплатный образец Sunny Light для своего проекта.",
+     "ko": "와디 데글라는 쿠웨이트시티의 이집트 대사관에 이집트 석회암 Sunny Light를 공급했습니다.\n\n여러분의 프로젝트를 위해 Sunny Light 무료 샘플을 요청하세요.",
+     "ja": "ワディ・デグラは、クウェート市のエジプト大使館にエジプト産石灰岩 Sunny Light を供給しました。\n\nご自身のプロジェクト用に Sunny Light の無料サンプルをお申し込みください。",
+     "zh": "瓦迪·德格拉为位于科威特城的埃及大使馆供应了埃及石灰石 Sunny Light。\n\n欢迎为您的项目索取 Sunny Light 免费样品。"
+    }
+   }
+  },
+  {
+   "id": "9",
+   "name": {
+    "en": "Romania Project",
+    "tr": {
+     "fr": "Projet en Roumanie",
+     "es": "Proyecto en Rumanía",
+     "de": "Projekt in Rumänien",
+     "it": "Progetto in Romania",
+     "ro": "Proiect în România",
+     "sq": "Projekti në Rumani",
+     "ru": "Проект в Румынии",
+     "ko": "루마니아 프로젝트",
+     "ja": "ルーマニアのプロジェクト",
+     "zh": "罗马尼亚项目"
+    }
+   },
+   "city": {
+    "en": "Bucharest",
+    "tr": {
+     "fr": "Bucarest",
+     "es": "Bucarest",
+     "de": "Bukarest",
+     "it": "Bucarest",
+     "ro": "București",
+     "sq": "Bukuresht",
+     "ru": "Бухарест",
+     "ko": "부쿠레슈티",
+     "ja": "ブカレスト",
+     "zh": "布加勒斯特"
+    }
+   },
+   "description": {
+    "en": "A project in Bucharest, Romania, built with Creamy White Pearl Egyptian limestone supplied by Wadi Degla.\n\nAsk us for a free sample of Creamy White Pearl for your own project.",
+    "tr": {
+     "fr": "Un projet à Bucarest, en Roumanie, réalisé avec le calcaire égyptien Creamy White Pearl fourni par Wadi Degla.\n\nDemandez-nous un échantillon gratuit de Creamy White Pearl pour votre propre projet.",
+     "es": "Un proyecto en Bucarest, Rumanía, construido con la caliza egipcia Creamy White Pearl suministrada por Wadi Degla.\n\nPídanos una muestra gratuita de Creamy White Pearl para su propio proyecto.",
+     "de": "Ein Projekt in Bukarest, Rumänien, gebaut mit dem ägyptischen Kalkstein Creamy White Pearl von Wadi Degla.\n\nFragen Sie uns nach einem kostenlosen Muster von Creamy White Pearl für Ihr eigenes Projekt.",
+     "it": "Un progetto a Bucarest, in Romania, realizzato con il calcare egiziano Creamy White Pearl fornito da Wadi Degla.\n\nChiedeteci un campione gratuito di Creamy White Pearl per il vostro progetto.",
+     "ro": "Un proiect din București, România, realizat cu calcarul egiptean Creamy White Pearl furnizat de Wadi Degla.\n\nCereți-ne o mostră gratuită de Creamy White Pearl pentru propriul proiect.",
+     "sq": "Një projekt në Bukuresht, Rumani, i ndërtuar me gurin gëlqeror egjiptian Creamy White Pearl të furnizuar nga Wadi Degla.\n\nNa kërkoni një mostër falas të Creamy White Pearl për projektin tuaj.",
+     "ru": "Проект в Бухаресте (Румыния), построенный с египетским известняком Creamy White Pearl от Wadi Degla.\n\nЗакажите у нас бесплатный образец Creamy White Pearl для своего проекта.",
+     "ko": "루마니아 부쿠레슈티의 프로젝트로, 와디 데글라가 공급한 이집트 석회암 Creamy White Pearl로 시공되었습니다.\n\n여러분의 프로젝트를 위해 Creamy White Pearl 무료 샘플을 요청하세요.",
+     "ja": "ルーマニア・ブカレストのプロジェクトで、ワディ・デグラが供給したエジプト産石灰岩 Creamy White Pearl を使って建てられました。\n\nご自身のプロジェクト用に Creamy White Pearl の無料サンプルをお申し込みください。",
+     "zh": "罗马尼亚布加勒斯特的一个项目，使用瓦迪·德格拉供应的埃及石灰石 Creamy White Pearl 建造。\n\n欢迎为您的项目索取 Creamy White Pearl 免费样品。"
+    }
+   }
+  },
+  {
+   "id": "10",
+   "name": {
+    "en": "CFC Podiums",
+    "tr": {
+     "fr": "Podiums CFC",
+     "es": "Podios CFC",
+     "de": "CFC-Podien",
+     "it": "Podi CFC",
+     "ro": "Podiumurile CFC",
+     "sq": "Podiumet CFC",
+     "ru": "Подиумы CFC",
+     "ko": "CFC 포디움",
+     "ja": "CFC ポディウム",
+     "zh": "CFC 裙楼"
+    }
+   },
+   "city": {
+    "en": "Cairo",
+    "tr": {
+     "fr": "Le Caire",
+     "es": "El Cairo",
+     "de": "Kairo",
+     "it": "Il Cairo",
+     "ro": "Cairo",
+     "sq": "Kajro",
+     "ru": "Каир",
+     "ko": "카이로",
+     "ja": "カイロ",
+     "zh": "开罗"
+    }
+   },
+   "description": {
+    "en": "For the CFC podiums in Cairo, Wadi Degla supplied Pietra Grey and Calacatta Italy marble with Karnak Grey and Fantastic White Egyptian granite.\n\nImported and Egyptian stones in one order, from one supplier.",
+    "tr": {
+     "fr": "Pour les podiums CFC au Caire, Wadi Degla a fourni les marbres Pietra Grey et Calacatta Italy ainsi que les granits égyptiens Karnak Grey et Fantastic White.\n\nDes pierres importées et égyptiennes dans une seule commande, chez un seul fournisseur.",
+     "es": "Para los podios CFC en El Cairo, Wadi Degla suministró los mármoles Pietra Grey y Calacatta Italy y los granitos egipcios Karnak Grey y Fantastic White.\n\nPiedras importadas y egipcias en un solo pedido, de un solo proveedor.",
+     "de": "Für die CFC-Podien in Kairo lieferte Wadi Degla die Marmore Pietra Grey und Calacatta Italy sowie die ägyptischen Granite Karnak Grey und Fantastic White.\n\nImportierte und ägyptische Steine in einer Bestellung, von einem Lieferanten.",
+     "it": "Per i podi CFC al Cairo, Wadi Degla ha fornito i marmi Pietra Grey e Calacatta Italy e i graniti egiziani Karnak Grey e Fantastic White.\n\nPietre importate ed egiziane in un solo ordine, da un solo fornitore.",
+     "ro": "Pentru podiumurile CFC din Cairo, Wadi Degla a furnizat marmurele Pietra Grey și Calacatta Italy și granitele egiptene Karnak Grey și Fantastic White.\n\nPietre importate și egiptene într-o singură comandă, de la un singur furnizor.",
+     "sq": "Për podiumet CFC në Kajro, Wadi Degla furnizoi mermerët Pietra Grey dhe Calacatta Italy dhe granitet egjiptiane Karnak Grey dhe Fantastic White.\n\nGurë të importuar dhe egjiptianë në një porosi, nga një furnizues.",
+     "ru": "Для подиумов CFC в Каире Wadi Degla поставила мраморы Pietra Grey и Calacatta Italy, а также египетские граниты Karnak Grey и Fantastic White.\n\nИмпортный и египетский камень в одном заказе, от одного поставщика.",
+     "ko": "카이로의 CFC 포디움을 위해 와디 데글라는 대리석 Pietra Grey와 Calacatta Italy, 이집트 화강암 Karnak Grey와 Fantastic White를 공급했습니다.\n\n수입 석재와 이집트 석재를 한 번의 주문으로, 한 공급업체에서.",
+     "ja": "カイロの CFC ポディウムに、ワディ・デグラは大理石の Pietra Grey と Calacatta Italy、エジプト産花崗岩の Karnak Grey と Fantastic White を供給しました。\n\n輸入石材とエジプト産石材を、一つの注文で一社から。",
+     "zh": "瓦迪·德格拉为开罗的 CFC 裙楼供应了 Pietra Grey 和 Calacatta Italy 大理石，以及埃及花岗岩 Karnak Grey 和 Fantastic White。\n\n进口石材与埃及石材，一个订单，一家供应商。"
+    }
+   }
+  },
+  {
+   "id": "11",
+   "name": {
+    "en": "Mivida Business Buildings",
+    "tr": {
+     "fr": "Immeubles de bureaux Mivida",
+     "es": "Edificios de oficinas Mivida",
+     "de": "Mivida Bürogebäude",
+     "it": "Edifici per uffici Mivida",
+     "ro": "Clădirile de birouri Mivida",
+     "sq": "Ndërtesat e zyrave Mivida",
+     "ru": "Офисные здания Mivida",
+     "ko": "Mivida 업무용 빌딩",
+     "ja": "Mivida オフィスビル",
+     "zh": "Mivida 商务楼"
+    }
+   },
+   "city": {
+    "en": "Cairo",
+    "tr": {
+     "fr": "Le Caire",
+     "es": "El Cairo",
+     "de": "Kairo",
+     "it": "Il Cairo",
+     "ro": "Cairo",
+     "sq": "Kajro",
+     "ru": "Каир",
+     "ko": "카이로",
+     "ja": "カイロ",
+     "zh": "开罗"
+    }
+   },
+   "description": {
+    "en": "The Mivida business buildings by Emaar in Cairo use Pietra Grey and Calacatta Italy marble and Beige Sinai Pearl Egyptian limestone supplied by Wadi Degla.\n\nImported and Egyptian stones in one order, from one supplier.",
+    "tr": {
+     "fr": "Les immeubles de bureaux Mivida d'Emaar au Caire utilisent les marbres Pietra Grey et Calacatta Italy et le calcaire égyptien Beige Sinai Pearl fournis par Wadi Degla.\n\nDes pierres importées et égyptiennes dans une seule commande, chez un seul fournisseur.",
+     "es": "Los edificios de oficinas Mivida de Emaar en El Cairo usan los mármoles Pietra Grey y Calacatta Italy y la caliza egipcia Beige Sinai Pearl suministrados por Wadi Degla.\n\nPiedras importadas y egipcias en un solo pedido, de un solo proveedor.",
+     "de": "Die Mivida Bürogebäude von Emaar in Kairo verwenden die Marmore Pietra Grey und Calacatta Italy und den ägyptischen Kalkstein Beige Sinai Pearl von Wadi Degla.\n\nImportierte und ägyptische Steine in einer Bestellung, von einem Lieferanten.",
+     "it": "Gli edifici per uffici Mivida di Emaar al Cairo usano i marmi Pietra Grey e Calacatta Italy e il calcare egiziano Beige Sinai Pearl forniti da Wadi Degla.\n\nPietre importate ed egiziane in un solo ordine, da un solo fornitore.",
+     "ro": "Clădirile de birouri Mivida ale Emaar din Cairo folosesc marmurele Pietra Grey și Calacatta Italy și calcarul egiptean Beige Sinai Pearl furnizate de Wadi Degla.\n\nPietre importate și egiptene într-o singură comandă, de la un singur furnizor.",
+     "sq": "Ndërtesat e zyrave Mivida të Emaar në Kajro përdorin mermerët Pietra Grey dhe Calacatta Italy dhe gurin gëlqeror egjiptian Beige Sinai Pearl të furnizuar nga Wadi Degla.\n\nGurë të importuar dhe egjiptianë në një porosi, nga një furnizues.",
+     "ru": "В офисных зданиях Mivida компании Emaar в Каире использованы мраморы Pietra Grey и Calacatta Italy и египетский известняк Beige Sinai Pearl от Wadi Degla.\n\nИмпортный и египетский камень в одном заказе, от одного поставщика.",
+     "ko": "카이로에 있는 Emaar의 Mivida 업무용 빌딩에는 와디 데글라가 공급한 대리석 Pietra Grey와 Calacatta Italy, 이집트 석회암 Beige Sinai Pearl이 사용되었습니다.\n\n수입 석재와 이집트 석재를 한 번의 주문으로, 한 공급업체에서.",
+     "ja": "カイロにある Emaar の Mivida オフィスビルには、ワディ・デグラが供給した大理石の Pietra Grey と Calacatta Italy、エジプト産石灰岩 Beige Sinai Pearl が使われています。\n\n輸入石材とエジプト産石材を、一つの注文で一社から。",
+     "zh": "Emaar 在开罗的 Mivida 商务楼使用了瓦迪·德格拉供应的 Pietra Grey 和 Calacatta Italy 大理石，以及埃及石灰石 Beige Sinai Pearl。\n\n进口石材与埃及石材，一个订单，一家供应商。"
+    }
+   }
+  },
+  {
+   "id": "12",
+   "name": {
+    "en": "Oriana Villas",
+    "tr": {
+     "fr": "Villas Oriana",
+     "es": "Villas Oriana",
+     "de": "Oriana Villen",
+     "it": "Ville Oriana",
+     "ro": "Vilele Oriana",
+     "sq": "Vilat Oriana",
+     "ru": "Виллы Oriana",
+     "ko": "Oriana 빌라",
+     "ja": "Oriana ヴィラ",
+     "zh": "Oriana 别墅"
+    }
+   },
+   "city": {
+    "en": "Cairo",
+    "tr": {
+     "fr": "Le Caire",
+     "es": "El Cairo",
+     "de": "Kairo",
+     "it": "Il Cairo",
+     "ro": "Cairo",
+     "sq": "Kajro",
+     "ru": "Каир",
+     "ko": "카이로",
+     "ja": "カイロ",
+     "zh": "开罗"
+    }
+   },
+   "description": {
+    "en": "Oriana Villas in Cairo uses six Wadi Degla stones: Dark Sinai Pearl, Sunny Light, Breccia Daino, Arabescato, Calacatta Italy and Red Fersan.\n\nEgyptian limestone (Dark Sinai Pearl, Sunny Light), imported marble (Breccia Daino, Arabescato, Calacatta Italy) and Egyptian granite (Red Fersan), in one order from one supplier.",
+    "tr": {
+     "fr": "Les villas Oriana au Caire utilisent six pierres de Wadi Degla : Dark Sinai Pearl, Sunny Light, Breccia Daino, Arabescato, Calacatta Italy et Red Fersan.\n\nCalcaire égyptien (Dark Sinai Pearl, Sunny Light), marbre importé (Breccia Daino, Arabescato, Calacatta Italy) et granit égyptien (Red Fersan), dans une seule commande chez un seul fournisseur.",
+     "es": "Las villas Oriana en El Cairo usan seis piedras de Wadi Degla: Dark Sinai Pearl, Sunny Light, Breccia Daino, Arabescato, Calacatta Italy y Red Fersan.\n\nCaliza egipcia (Dark Sinai Pearl, Sunny Light), mármol importado (Breccia Daino, Arabescato, Calacatta Italy) y granito egipcio (Red Fersan), en un solo pedido de un solo proveedor.",
+     "de": "Die Oriana Villen in Kairo verwenden sechs Steine von Wadi Degla: Dark Sinai Pearl, Sunny Light, Breccia Daino, Arabescato, Calacatta Italy und Red Fersan.\n\nÄgyptischer Kalkstein (Dark Sinai Pearl, Sunny Light), importierter Marmor (Breccia Daino, Arabescato, Calacatta Italy) und ägyptischer Granit (Red Fersan) in einer Bestellung von einem Lieferanten.",
+     "it": "Le ville Oriana al Cairo usano sei pietre di Wadi Degla: Dark Sinai Pearl, Sunny Light, Breccia Daino, Arabescato, Calacatta Italy e Red Fersan.\n\nCalcare egiziano (Dark Sinai Pearl, Sunny Light), marmo importato (Breccia Daino, Arabescato, Calacatta Italy) e granito egiziano (Red Fersan), in un solo ordine da un solo fornitore.",
+     "ro": "Vilele Oriana din Cairo folosesc șase pietre Wadi Degla: Dark Sinai Pearl, Sunny Light, Breccia Daino, Arabescato, Calacatta Italy și Red Fersan.\n\nCalcar egiptean (Dark Sinai Pearl, Sunny Light), marmură importată (Breccia Daino, Arabescato, Calacatta Italy) și granit egiptean (Red Fersan), într-o singură comandă de la un singur furnizor.",
+     "sq": "Vilat Oriana në Kajro përdorin gjashtë gurë të Wadi Degla: Dark Sinai Pearl, Sunny Light, Breccia Daino, Arabescato, Calacatta Italy dhe Red Fersan.\n\nGur gëlqeror egjiptian (Dark Sinai Pearl, Sunny Light), mermer i importuar (Breccia Daino, Arabescato, Calacatta Italy) dhe granit egjiptian (Red Fersan), në një porosi nga një furnizues.",
+     "ru": "В виллах Oriana в Каире использованы шесть камней Wadi Degla: Dark Sinai Pearl, Sunny Light, Breccia Daino, Arabescato, Calacatta Italy и Red Fersan.\n\nЕгипетский известняк (Dark Sinai Pearl, Sunny Light), импортный мрамор (Breccia Daino, Arabescato, Calacatta Italy) и египетский гранит (Red Fersan) в одном заказе от одного поставщика.",
+     "ko": "카이로의 Oriana 빌라에는 와디 데글라 석재 6종이 사용되었습니다: Dark Sinai Pearl, Sunny Light, Breccia Daino, Arabescato, Calacatta Italy, Red Fersan.\n\n이집트 석회암(Dark Sinai Pearl, Sunny Light), 수입 대리석(Breccia Daino, Arabescato, Calacatta Italy), 이집트 화강암(Red Fersan)을 한 번의 주문으로 한 공급업체에서 받았습니다.",
+     "ja": "カイロの Oriana ヴィラには、ワディ・デグラの石材6種類が使われています：Dark Sinai Pearl、Sunny Light、Breccia Daino、Arabescato、Calacatta Italy、Red Fersan。\n\nエジプト産石灰岩（Dark Sinai Pearl、Sunny Light）、輸入大理石（Breccia Daino、Arabescato、Calacatta Italy）、エジプト産花崗岩（Red Fersan）を、一つの注文で一社から。",
+     "zh": "开罗的 Oriana 别墅使用了瓦迪·德格拉的六种石材：Dark Sinai Pearl、Sunny Light、Breccia Daino、Arabescato、Calacatta Italy 和 Red Fersan。\n\n埃及石灰石（Dark Sinai Pearl、Sunny Light）、进口大理石（Breccia Daino、Arabescato、Calacatta Italy）和埃及花岗岩（Red Fersan），一个订单，一家供应商。"
+    }
+   }
+  },
+  {
+   "id": "13",
+   "city": {
+    "en": "North Coast",
+    "tr": {
+     "fr": "Côte Nord",
+     "es": "Costa Norte",
+     "de": "Nordküste",
+     "it": "Costa Nord",
+     "ro": "Coasta de Nord",
+     "sq": "Bregu Verior",
+     "ru": "Северное побережье",
+     "ko": "북부 해안",
+     "ja": "北海岸",
+     "zh": "北海岸"
+    }
+   },
+   "description": {
+    "en": "Mountain View Ras El-Hekma on Egypt's North Coast uses Creamy White Pearl limestone, Pietra Grey marble and Karnak Grey granite supplied by Wadi Degla.\n\nImported and Egyptian stones in one order, from one supplier.",
+    "tr": {
+     "fr": "Mountain View Ras El-Hekma, sur la côte nord de l'Égypte, utilise le calcaire Creamy White Pearl, le marbre Pietra Grey et le granit Karnak Grey fournis par Wadi Degla.\n\nDes pierres importées et égyptiennes dans une seule commande, chez un seul fournisseur.",
+     "es": "Mountain View Ras El-Hekma, en la costa norte de Egipto, usa la caliza Creamy White Pearl, el mármol Pietra Grey y el granito Karnak Grey suministrados por Wadi Degla.\n\nPiedras importadas y egipcias en un solo pedido, de un solo proveedor.",
+     "de": "Mountain View Ras El-Hekma an der ägyptischen Nordküste verwendet den Kalkstein Creamy White Pearl, den Marmor Pietra Grey und den Granit Karnak Grey von Wadi Degla.\n\nImportierte und ägyptische Steine in einer Bestellung, von einem Lieferanten.",
+     "it": "Mountain View Ras El-Hekma, sulla costa nord dell'Egitto, usa il calcare Creamy White Pearl, il marmo Pietra Grey e il granito Karnak Grey forniti da Wadi Degla.\n\nPietre importate ed egiziane in un solo ordine, da un solo fornitore.",
+     "ro": "Mountain View Ras El-Hekma, pe coasta de nord a Egiptului, folosește calcarul Creamy White Pearl, marmura Pietra Grey și granitul Karnak Grey furnizate de Wadi Degla.\n\nPietre importate și egiptene într-o singură comandă, de la un singur furnizor.",
+     "sq": "Mountain View Ras El-Hekma, në bregun verior të Egjiptit, përdor gurin gëlqeror Creamy White Pearl, mermerin Pietra Grey dhe granitin Karnak Grey të furnizuar nga Wadi Degla.\n\nGurë të importuar dhe egjiptianë në një porosi, nga një furnizues.",
+     "ru": "В комплексе Mountain View Ras El-Hekma на северном побережье Египта использованы известняк Creamy White Pearl, мрамор Pietra Grey и гранит Karnak Grey от Wadi Degla.\n\nИмпортный и египетский камень в одном заказе, от одного поставщика.",
+     "ko": "이집트 북부 해안의 Mountain View Ras El-Hekma에는 와디 데글라가 공급한 석회암 Creamy White Pearl, 대리석 Pietra Grey, 화강암 Karnak Grey가 사용되었습니다.\n\n수입 석재와 이집트 석재를 한 번의 주문으로, 한 공급업체에서.",
+     "ja": "エジプト北海岸の Mountain View Ras El-Hekma には、ワディ・デグラが供給した石灰岩 Creamy White Pearl、大理石 Pietra Grey、花崗岩 Karnak Grey が使われています。\n\n輸入石材とエジプト産石材を、一つの注文で一社から。",
+     "zh": "位于埃及北海岸的 Mountain View Ras El-Hekma 使用了瓦迪·德格拉供应的 Creamy White Pearl 石灰石、Pietra Grey 大理石和 Karnak Grey 花岗岩。\n\n进口石材与埃及石材，一个订单，一家供应商。"
+    }
+   }
+  },
+  {
+   "id": "14",
+   "city": {
+    "en": "Red Sea",
+    "tr": {
+     "fr": "Mer Rouge",
+     "es": "Mar Rojo",
+     "de": "Rotes Meer",
+     "it": "Mar Rosso",
+     "ro": "Marea Roșie",
+     "sq": "Deti i Kuq",
+     "ru": "Красное море",
+     "ko": "홍해",
+     "ja": "紅海",
+     "zh": "红海"
+    }
+   },
+   "description": {
+    "en": "Murano Ain Sokhna by WD Developments, on Egypt's Red Sea coast, uses Sunny Light Egyptian limestone and New Halayeb granite supplied by Wadi Degla.\n\nAsk us for free samples of the same stones for your own project.",
+    "tr": {
+     "fr": "Murano Ain Sokhna de WD Developments, sur la côte égyptienne de la mer Rouge, utilise le calcaire égyptien Sunny Light et le granit New Halayeb fournis par Wadi Degla.\n\nDemandez-nous des échantillons gratuits des mêmes pierres pour votre propre projet.",
+     "es": "Murano Ain Sokhna de WD Developments, en la costa egipcia del mar Rojo, usa la caliza egipcia Sunny Light y el granito New Halayeb suministrados por Wadi Degla.\n\nPídanos muestras gratuitas de las mismas piedras para su propio proyecto.",
+     "de": "Murano Ain Sokhna von WD Developments an der ägyptischen Küste des Roten Meeres verwendet den ägyptischen Kalkstein Sunny Light und den Granit New Halayeb von Wadi Degla.\n\nFragen Sie uns nach kostenlosen Mustern derselben Steine für Ihr eigenes Projekt.",
+     "it": "Murano Ain Sokhna di WD Developments, sulla costa egiziana del Mar Rosso, usa il calcare egiziano Sunny Light e il granito New Halayeb forniti da Wadi Degla.\n\nChiedeteci campioni gratuiti delle stesse pietre per il vostro progetto.",
+     "ro": "Murano Ain Sokhna de la WD Developments, pe coasta egipteană a Mării Roșii, folosește calcarul egiptean Sunny Light și granitul New Halayeb furnizate de Wadi Degla.\n\nCereți-ne mostre gratuite din aceleași pietre pentru propriul proiect.",
+     "sq": "Murano Ain Sokhna nga WD Developments, në bregun egjiptian të Detit të Kuq, përdor gurin gëlqeror egjiptian Sunny Light dhe granitin New Halayeb të furnizuar nga Wadi Degla.\n\nNa kërkoni mostra falas të të njëjtëve gurë për projektin tuaj.",
+     "ru": "В комплексе Murano Ain Sokhna компании WD Developments на египетском побережье Красного моря использованы египетский известняк Sunny Light и гранит New Halayeb от Wadi Degla.\n\nЗакажите у нас бесплатные образцы тех же камней для своего проекта.",
+     "ko": "이집트 홍해 연안에 있는 WD Developments의 Murano Ain Sokhna에는 와디 데글라가 공급한 이집트 석회암 Sunny Light와 화강암 New Halayeb이 사용되었습니다.\n\n여러분의 프로젝트를 위해 같은 석재의 무료 샘플을 요청하세요.",
+     "ja": "エジプトの紅海沿岸にある WD Developments の Murano Ain Sokhna には、ワディ・デグラが供給したエジプト産石灰岩 Sunny Light と花崗岩 New Halayeb が使われています。\n\nご自身のプロジェクト用に、同じ石材の無料サンプルをお申し込みください。",
+     "zh": "WD Developments 位于埃及红海沿岸的 Murano Ain Sokhna 使用了瓦迪·德格拉供应的埃及石灰石 Sunny Light 和 New Halayeb 花岗岩。\n\n欢迎为您的项目索取同款石材的免费样品。"
+    }
+   }
+  },
+  {
+   "id": "16",
+   "name": {
+    "en": "Australia Project",
+    "tr": {
+     "fr": "Projet en Australie",
+     "es": "Proyecto en Australia",
+     "de": "Projekt in Australien",
+     "it": "Progetto in Australia",
+     "ro": "Proiect în Australia",
+     "sq": "Projekti në Australi",
+     "ru": "Проект в Австралии",
+     "ko": "호주 프로젝트",
+     "ja": "オーストラリアのプロジェクト",
+     "zh": "澳大利亚项目"
+    }
+   },
+   "city": {
+    "en": "Sydney",
+    "tr": {
+     "fr": "Sydney",
+     "es": "Sídney",
+     "de": "Sydney",
+     "it": "Sydney",
+     "ro": "Sydney",
+     "sq": "Sidnei",
+     "ru": "Сидней",
+     "ko": "시드니",
+     "ja": "シドニー",
+     "zh": "悉尼"
+    }
+   },
+   "description": {
+    "en": "A project in Sydney, Australia, built with Galala and Beige Sinai Pearl Egyptian limestone supplied by Wadi Degla.\n\nOur Australian partners visited our factories in Egypt to select the stones for it.",
+    "tr": {
+     "fr": "Un projet à Sydney, en Australie, réalisé avec les calcaires égyptiens Galala et Beige Sinai Pearl fournis par Wadi Degla.\n\nNos partenaires australiens ont visité nos usines en Égypte pour choisir les pierres de ce projet.",
+     "es": "Un proyecto en Sídney, Australia, construido con las calizas egipcias Galala y Beige Sinai Pearl suministradas por Wadi Degla.\n\nNuestros socios australianos visitaron nuestras fábricas en Egipto para elegir las piedras de este proyecto.",
+     "de": "Ein Projekt in Sydney, Australien, gebaut mit den ägyptischen Kalksteinen Galala und Beige Sinai Pearl von Wadi Degla.\n\nUnsere australischen Partner besuchten unsere Werke in Ägypten, um die Steine dafür auszuwählen.",
+     "it": "Un progetto a Sydney, in Australia, realizzato con i calcari egiziani Galala e Beige Sinai Pearl forniti da Wadi Degla.\n\nI nostri partner australiani hanno visitato i nostri stabilimenti in Egitto per scegliere le pietre.",
+     "ro": "Un proiect din Sydney, Australia, realizat cu calcarele egiptene Galala și Beige Sinai Pearl furnizate de Wadi Degla.\n\nPartenerii noștri australieni au vizitat fabricile noastre din Egipt pentru a alege pietrele.",
+     "sq": "Një projekt në Sidnei, Australi, i ndërtuar me gurët gëlqerorë egjiptianë Galala dhe Beige Sinai Pearl të furnizuar nga Wadi Degla.\n\nPartnerët tanë australianë vizituan fabrikat tona në Egjipt për të zgjedhur gurët.",
+     "ru": "Проект в Сиднее (Австралия), построенный с египетскими известняками Galala и Beige Sinai Pearl от Wadi Degla.\n\nНаши австралийские партнёры приезжали на наши заводы в Египте, чтобы выбрать для него камень.",
+     "ko": "호주 시드니의 프로젝트로, 와디 데글라가 공급한 이집트 석회암 Galala와 Beige Sinai Pearl로 시공되었습니다.\n\n호주 파트너들이 이 프로젝트의 석재를 고르기 위해 이집트의 저희 공장을 방문했습니다.",
+     "ja": "オーストラリア・シドニーのプロジェクトで、ワディ・デグラが供給したエジプト産石灰岩 Galala と Beige Sinai Pearl を使って建てられました。\n\nオーストラリアのパートナーが石材を選ぶため、エジプトの当社工場を訪れました。",
+     "zh": "澳大利亚悉尼的一个项目，使用瓦迪·德格拉供应的埃及石灰石 Galala 和 Beige Sinai Pearl 建造。\n\n我们的澳大利亚合作伙伴曾到访我们在埃及的工厂，为该项目挑选石材。"
+    }
+   }
+  }
+ ],
+ "news": [
+  {
+   "id": "cSUBI571AvnjbVhYzp4S",
+   "title": {
+    "en": "Grand Opening of Viva Miches Resort by Wyndham in the Caribbean",
+    "tr": {
+     "fr": "Inauguration du Viva Miches Resort by Wyndham dans les Caraïbes",
+     "es": "Inauguración del Viva Miches Resort by Wyndham en el Caribe",
+     "de": "Eröffnung des Viva Miches Resort by Wyndham in der Karibik",
+     "it": "Inaugurazione del Viva Miches Resort by Wyndham ai Caraibi",
+     "ro": "Inaugurarea Viva Miches Resort by Wyndham în Caraibe",
+     "sq": "Hapja e Viva Miches Resort by Wyndham në Karaibe",
+     "ru": "Открытие курорта Viva Miches by Wyndham на Карибах",
+     "ko": "카리브해 Viva Miches Resort by Wyndham 개장",
+     "ja": "カリブ海の Viva Miches Resort by Wyndham が開業",
+     "zh": "加勒比 Viva Miches Resort by Wyndham 盛大开业"
+    }
+   },
+   "content": {
+    "en": "Our CEO mr saed alghanam At the prestigious grand opening of Viva Miches resort by wyndham in the Caribbean — one of the most important and high-profile hospitality projects in the entire region — Wadi Degla proudly stood as the exclusive supplier of all marble used throughout the resort , including the floors, wall ,stairs , cladding, and countertops. This iconic development showcases the exceptional quality, elegance, and durability of our materials across every space. I had the honor of attending this remarkable event alongside Mr. Ettore Collusi, President of Viva resorts by wyndham , mss Dominique Colussi the general coordinator for all viva resorts and Mr. Claudio Natella  the Operations Manager for all Viva Resorts, whose leadership and coordination were instrumental to the project’s success. Our trusted Caribbean representative, ensured smooth execution and high-level oversight on site. The grand opening was further elevated by the presence of His Excellency Luis Abinader  the President of the Dominican Republic and Mr Gustavo Viescas  the President of Wyndham Hotels Latin America — and his excellency David Collado  the minister of tourism of dominican republic — a testament to the global impact and significance of this project.",
+    "tr": {
+     "fr": "Notre PDG, M. Saed Alghanam, était présent à la prestigieuse inauguration du complexe Viva Miches by Wyndham dans les Caraïbes, l'un des projets hôteliers les plus importants et les plus remarqués de toute la région. Wadi Degla a été fier d'en être le fournisseur exclusif de tout le marbre utilisé dans le complexe : sols, murs, escaliers, revêtements et plans de travail. Ce projet emblématique montre la qualité exceptionnelle, l'élégance et la durabilité de nos matériaux dans chaque espace. J'ai eu l'honneur d'assister à cet événement remarquable aux côtés de M. Ettore Colussi, président de Viva Resorts by Wyndham, de Mme Dominique Colussi, coordinatrice générale de tous les complexes Viva, et de M. Claudio Natella, directeur des opérations de tous les complexes Viva, dont la direction et la coordination ont été essentielles au succès du projet. Notre représentant de confiance dans les Caraïbes a assuré une exécution sans accroc et un suivi de haut niveau sur place. L'inauguration a été rehaussée par la présence de Son Excellence Luis Abinader, président de la République dominicaine, de M. Gustavo Viescas, président de Wyndham Hotels Amérique latine, et de Son Excellence David Collado, ministre du Tourisme de la République dominicaine, ce qui témoigne de l'impact et de l'importance internationale de ce projet.",
+     "es": "Nuestro director general, el Sr. Saed Alghanam, asistió a la prestigiosa inauguración del resort Viva Miches by Wyndham en el Caribe, uno de los proyectos hoteleros más importantes y destacados de toda la región. Wadi Degla fue con orgullo el proveedor exclusivo de todo el mármol usado en el resort: suelos, paredes, escaleras, revestimientos y encimeras. Este proyecto emblemático muestra la calidad excepcional, la elegancia y la durabilidad de nuestros materiales en cada espacio. Tuve el honor de asistir a este gran evento junto al Sr. Ettore Colussi, presidente de Viva Resorts by Wyndham, la Sra. Dominique Colussi, coordinadora general de todos los resorts Viva, y el Sr. Claudio Natella, director de operaciones de todos los resorts Viva, cuyo liderazgo y coordinación fueron clave para el éxito del proyecto. Nuestro representante de confianza en el Caribe aseguró una ejecución impecable y una supervisión de alto nivel en la obra. La inauguración contó además con la presencia de Su Excelencia Luis Abinader, presidente de la República Dominicana, del Sr. Gustavo Viescas, presidente de Wyndham Hotels Latinoamérica, y de Su Excelencia David Collado, ministro de Turismo de la República Dominicana, una muestra del alcance y la importancia internacional de este proyecto.",
+     "de": "Unser CEO, Herr Saed Alghanam, war bei der feierlichen Eröffnung des Resorts Viva Miches by Wyndham in der Karibik dabei, eines der wichtigsten und bekanntesten Hotelprojekte der gesamten Region. Wadi Degla war stolz, der exklusive Lieferant des gesamten im Resort verwendeten Marmors zu sein: Böden, Wände, Treppen, Verkleidungen und Arbeitsplatten. Dieses besondere Projekt zeigt die außergewöhnliche Qualität, Eleganz und Haltbarkeit unserer Materialien in jedem Bereich. Ich hatte die Ehre, an diesem besonderen Ereignis gemeinsam mit Herrn Ettore Colussi, Präsident von Viva Resorts by Wyndham, Frau Dominique Colussi, Generalkoordinatorin aller Viva-Resorts, und Herrn Claudio Natella, Betriebsleiter aller Viva-Resorts, teilzunehmen, deren Führung und Koordination entscheidend für den Erfolg des Projekts waren. Unser vertrauenswürdiger Vertreter in der Karibik sorgte für eine reibungslose Ausführung und eine Aufsicht auf hohem Niveau vor Ort. Die Eröffnung wurde durch die Anwesenheit Seiner Exzellenz Luis Abinader, Präsident der Dominikanischen Republik, von Herrn Gustavo Viescas, Präsident von Wyndham Hotels Lateinamerika, und Seiner Exzellenz David Collado, Tourismusminister der Dominikanischen Republik, zusätzlich aufgewertet, ein Zeichen für die internationale Wirkung und Bedeutung dieses Projekts.",
+     "it": "Il nostro amministratore delegato, il signor Saed Alghanam, era presente alla prestigiosa inaugurazione del resort Viva Miches by Wyndham ai Caraibi, uno dei progetti alberghieri più importanti e di maggior rilievo dell'intera regione. Wadi Degla è stata con orgoglio il fornitore esclusivo di tutto il marmo usato nel resort: pavimenti, pareti, scale, rivestimenti e piani di lavoro. Questo progetto simbolo mostra la qualità eccezionale, l'eleganza e la durata dei nostri materiali in ogni ambiente. Ho avuto l'onore di partecipare a questo straordinario evento insieme al signor Ettore Colussi, presidente di Viva Resorts by Wyndham, alla signora Dominique Colussi, coordinatrice generale di tutti i resort Viva, e al signor Claudio Natella, direttore operativo di tutti i resort Viva, la cui guida e coordinamento sono stati fondamentali per il successo del progetto. Il nostro rappresentante di fiducia ai Caraibi ha garantito un'esecuzione senza intoppi e una supervisione di alto livello in cantiere. L'inaugurazione è stata ulteriormente impreziosita dalla presenza di Sua Eccellenza Luis Abinader, presidente della Repubblica Dominicana, del signor Gustavo Viescas, presidente di Wyndham Hotels America Latina, e di Sua Eccellenza David Collado, ministro del Turismo della Repubblica Dominicana, a testimonianza della portata e dell'importanza internazionale di questo progetto.",
+     "ro": "Directorul nostru general, domnul Saed Alghanam, a fost prezent la prestigioasa inaugurare a resortului Viva Miches by Wyndham din Caraibe, unul dintre cele mai importante și mai cunoscute proiecte hoteliere din întreaga regiune. Wadi Degla a fost cu mândrie furnizorul exclusiv al întregii marmure folosite în resort: pardoseli, pereți, scări, placări și blaturi. Acest proiect emblematic arată calitatea excepțională, eleganța și durabilitatea materialelor noastre în fiecare spațiu. Am avut onoarea de a participa la acest eveniment deosebit alături de domnul Ettore Colussi, președintele Viva Resorts by Wyndham, doamna Dominique Colussi, coordonatoarea generală a tuturor resorturilor Viva, și domnul Claudio Natella, directorul de operațiuni al tuturor resorturilor Viva, a căror conducere și coordonare au fost esențiale pentru succesul proiectului. Reprezentantul nostru de încredere din Caraibe a asigurat o execuție fără probleme și o supraveghere de nivel înalt pe șantier. Inaugurarea a fost onorată și de prezența Excelenței Sale Luis Abinader, președintele Republicii Dominicane, a domnului Gustavo Viescas, președintele Wyndham Hotels America Latină, și a Excelenței Sale David Collado, ministrul turismului din Republica Dominicană, o dovadă a impactului și importanței internaționale a acestui proiect.",
+     "sq": "Drejtori ynë i përgjithshëm, z. Saed Alghanam, ishte i pranishëm në hapjen prestigjioze të resortit Viva Miches by Wyndham në Karaibe, një nga projektet hoteliere më të rëndësishme dhe më të njohura në të gjithë rajonin. Wadi Degla ishte me krenari furnizuesi i vetëm i gjithë mermerit të përdorur në resort: dysheme, mure, shkallë, veshje dhe sipërfaqe pune. Ky projekt i veçantë tregon cilësinë e jashtëzakonshme, elegancën dhe qëndrueshmërinë e materialeve tona në çdo hapësirë. Pata nderin të merrja pjesë në këtë ngjarje të veçantë së bashku me z. Ettore Colussi, presidentin e Viva Resorts by Wyndham, znj. Dominique Colussi, koordinatoren e përgjithshme të të gjitha resorteve Viva, dhe z. Claudio Natella, drejtorin e operacioneve të të gjitha resorteve Viva, drejtimi dhe koordinimi i të cilëve ishin thelbësorë për suksesin e projektit. Përfaqësuesi ynë i besuar në Karaibe siguroi një zbatim pa probleme dhe mbikëqyrje të nivelit të lartë në vend. Hapja u nderua edhe nga prania e Shkëlqesisë së Tij Luis Abinader, presidentit të Republikës Dominikane, z. Gustavo Viescas, presidentit të Wyndham Hotels Amerika Latine, dhe Shkëlqesisë së Tij David Collado, ministrit të Turizmit të Republikës Dominikane, dëshmi e ndikimit dhe rëndësisë ndërkombëtare të këtij projekti.",
+     "ru": "Наш генеральный директор, г-н Саед Альганам, присутствовал на торжественном открытии курорта Viva Miches by Wyndham на Карибах, одного из самых важных и заметных гостиничных проектов во всём регионе. Wadi Degla с гордостью стала единственным поставщиком всего мрамора, использованного на курорте: полы, стены, лестницы, облицовка и столешницы. Этот знаковый проект показывает исключительное качество, элегантность и долговечность наших материалов в каждом помещении. Я имел честь присутствовать на этом замечательном событии вместе с г-ном Этторе Колусси, президентом Viva Resorts by Wyndham, г-жой Доминик Колусси, генеральным координатором всех курортов Viva, и г-ном Клаудио Нателлой, операционным директором всех курортов Viva, чьё руководство и координация сыграли ключевую роль в успехе проекта. Наш надёжный представитель на Карибах обеспечил слаженную работу и контроль на высоком уровне на объекте. Открытие посетили Его Превосходительство Луис Абинадер, президент Доминиканской Республики, г-н Густаво Вьескас, президент Wyndham Hotels в Латинской Америке, и Его Превосходительство Давид Кольядо, министр туризма Доминиканской Республики, что подтверждает международное значение этого проекта.",
+     "ko": "저희 CEO 사에드 알가남 대표는 카리브해에서 열린 Viva Miches by Wyndham 리조트의 성대한 개장식에 참석했습니다. 이 리조트는 지역 전체에서 가장 중요하고 주목받는 호텔 프로젝트 중 하나입니다. 와디 데글라는 바닥, 벽, 계단, 외장재, 상판 등 리조트 전체에 사용된 모든 대리석의 독점 공급업체로서 자부심을 느낍니다. 이 상징적인 프로젝트는 모든 공간에서 저희 자재의 뛰어난 품질, 우아함, 내구성을 보여줍니다. 저는 Viva Resorts by Wyndham의 에토레 콜루시 회장, 모든 Viva 리조트의 총괄 코디네이터 도미니크 콜루시 여사, 모든 Viva 리조트의 운영 책임자 클라우디오 나텔라 씨와 함께 이 뜻깊은 행사에 참석하는 영광을 누렸습니다. 이분들의 리더십과 조율은 프로젝트 성공에 결정적인 역할을 했습니다. 카리브해의 신뢰할 수 있는 저희 대리인은 현장에서 원활한 시공과 높은 수준의 관리를 보장했습니다. 개장식에는 도미니카공화국 대통령 루이스 아비나데르 각하, Wyndham Hotels 라틴아메리카 회장 구스타보 비에스카스 씨, 도미니카공화국 관광부 장관 다비드 콜라도 각하도 참석해, 이 프로젝트의 국제적인 영향력과 중요성을 보여주었습니다.",
+     "ja": "当社CEOのサエド・アルガナムは、カリブ海で行われた Viva Miches by Wyndham リゾートの盛大な開業式に出席しました。このリゾートは、地域全体でも最も重要で注目度の高いホテルプロジェクトの一つです。ワディ・デグラは、床、壁、階段、外装、カウンターなど、リゾート全体に使われたすべての大理石の独占供給業者であることを誇りに思います。この象徴的なプロジェクトは、あらゆる空間で当社の素材の卓越した品質、エレガンス、耐久性を示しています。私は、Viva Resorts by Wyndham 会長のエットーレ・コルッシ氏、全 Viva リゾートの総合コーディネーターであるドミニク・コルッシ氏、全 Viva リゾートの運営責任者クラウディオ・ナテッラ氏とともに、この素晴らしい式典に出席する光栄に浴しました。三氏の指揮と調整がプロジェクト成功の鍵となりました。カリブ海の信頼できる当社代理人は、現場での円滑な施工と高いレベルの管理を確保しました。開業式には、ドミニカ共和国大統領ルイス・アビナデル閣下、Wyndham Hotels ラテンアメリカ社長グスタボ・ビエスカス氏、ドミニカ共和国観光大臣ダビド・コジャド閣下も出席され、このプロジェクトの国際的な影響と重要性を物語っています。",
+     "zh": "我们的首席执行官 Saed Alghanam 先生出席了加勒比 Viva Miches by Wyndham 度假村的盛大开业典礼，这是整个地区最重要、最受瞩目的酒店项目之一。瓦迪·德格拉很荣幸成为度假村所用全部大理石的独家供应商，涵盖地面、墙面、楼梯、外墙饰面和台面。这一标志性项目在每个空间都展现了我们材料的卓越品质、优雅与耐久。我很荣幸与 Viva Resorts by Wyndham 总裁 Ettore Colussi 先生、所有 Viva 度假村总协调人 Dominique Colussi 女士以及所有 Viva 度假村运营总监 Claudio Natella 先生一同出席这一盛会，他们的领导与协调对项目的成功至关重要。我们在加勒比值得信赖的代表确保了现场施工的顺利进行和高水平的监督。多米尼加共和国总统路易斯·阿比纳德尔阁下、温德姆酒店拉丁美洲总裁 Gustavo Viescas 先生以及多米尼加共和国旅游部长 David Collado 阁下也出席了开业典礼，体现了该项目的国际影响力和重要意义。"
+    }
+   }
+  },
+  {
+   "id": "SfPKZFREl87nYL2EL8Ci",
+   "title": {
+    "en": "Our USA Client Visit",
+    "tr": {
+     "fr": "Visite de notre client des États-Unis",
+     "es": "Visita de nuestro cliente de Estados Unidos",
+     "de": "Besuch unseres Kunden aus den USA",
+     "it": "Visita del nostro cliente dagli Stati Uniti",
+     "ro": "Vizita clientului nostru din SUA",
+     "sq": "Vizita e klientit tonë nga SHBA",
+     "ru": "Визит нашего клиента из США",
+     "ko": "미국 고객의 방문",
+     "ja": "米国のお客様のご来訪",
+     "zh": "美国客户来访"
+    }
+   },
+   "content": {
+    "en": "Our client from the USA visited our factories to experience our manufacturing excellence and explore our wide range of premium marble and granite materials. The visit provided an opportunity to discuss upcoming projects, evaluate new selections, and strengthen our long-term international partnership.",
+    "tr": {
+     "fr": "Notre client des États-Unis a visité nos usines pour découvrir notre savoir-faire de fabrication et notre large gamme de marbres et de granits de qualité. La visite a permis de discuter des projets à venir, d'évaluer de nouvelles sélections et de renforcer notre partenariat international à long terme.",
+     "es": "Nuestro cliente de Estados Unidos visitó nuestras fábricas para conocer nuestra excelencia en la fabricación y nuestra amplia gama de mármoles y granitos de calidad. La visita fue una oportunidad para hablar de los próximos proyectos, evaluar nuevas selecciones y reforzar nuestra alianza internacional a largo plazo.",
+     "de": "Unser Kunde aus den USA besuchte unsere Werke, um unsere hochwertige Fertigung kennenzulernen und unser breites Angebot an hochwertigem Marmor und Granit zu entdecken. Der Besuch bot Gelegenheit, kommende Projekte zu besprechen, neue Auswahlen zu prüfen und unsere langfristige internationale Partnerschaft zu stärken.",
+     "it": "Il nostro cliente dagli Stati Uniti ha visitato i nostri stabilimenti per conoscere l'eccellenza della nostra produzione e la nostra ampia gamma di marmi e graniti di qualità. La visita è stata l'occasione per parlare dei prossimi progetti, valutare nuove selezioni e rafforzare la nostra collaborazione internazionale di lungo periodo.",
+     "ro": "Clientul nostru din SUA ne-a vizitat fabricile pentru a cunoaște calitatea producției noastre și gama largă de marmură și granit de calitate. Vizita a fost o ocazie de a discuta despre proiectele viitoare, de a evalua noi selecții și de a consolida parteneriatul nostru internațional pe termen lung.",
+     "sq": "Klienti ynë nga SHBA vizitoi fabrikat tona për të njohur cilësinë e prodhimit tonë dhe gamën tonë të gjerë të mermerit dhe granitit të cilësisë së lartë. Vizita ishte një rast për të diskutuar projektet e ardhshme, për të vlerësuar përzgjedhje të reja dhe për të forcuar partneritetin tonë ndërkombëtar afatgjatë.",
+     "ru": "Наш клиент из США посетил наши заводы, чтобы познакомиться с качеством нашего производства и широким выбором мрамора и гранита высокого качества. Визит дал возможность обсудить предстоящие проекты, оценить новые подборки и укрепить наше долгосрочное международное партнёрство.",
+     "ko": "미국 고객이 저희 공장을 방문해 뛰어난 제조 역량을 직접 확인하고 다양한 고급 대리석과 화강암을 살펴보았습니다. 이번 방문은 향후 프로젝트를 논의하고 새로운 석재를 평가하며 장기적인 국제 파트너십을 강화하는 기회가 되었습니다.",
+     "ja": "米国のお客様が当社工場を訪れ、当社の優れた製造力を体験し、高品質な大理石と花崗岩の幅広い品揃えをご覧になりました。今回の来訪は、今後のプロジェクトについて話し合い、新しい石材を評価し、長期的な国際パートナーシップを強める機会となりました。",
+     "zh": "我们的美国客户参观了我们的工厂，亲身了解我们卓越的生产能力，并考察了我们丰富的优质大理石和花岗岩产品。此次来访为双方讨论即将开展的项目、评估新的石材选择以及加强长期国际合作提供了机会。"
+    }
+   }
+  },
+  {
+   "id": "ZTct8ys7DML9y496wG2l",
+   "title": {
+    "en": "Our UK Client Visit",
+    "tr": {
+     "fr": "Visite de notre client du Royaume-Uni",
+     "es": "Visita de nuestro cliente del Reino Unido",
+     "de": "Besuch unseres Kunden aus Großbritannien",
+     "it": "Visita del nostro cliente dal Regno Unito",
+     "ro": "Vizita clientului nostru din Regatul Unit",
+     "sq": "Vizita e klientit tonë nga Mbretëria e Bashkuar",
+     "ru": "Визит нашего клиента из Великобритании",
+     "ko": "영국 고객의 방문",
+     "ja": "英国のお客様のご来訪",
+     "zh": "英国客户来访"
+    }
+   },
+   "content": {
+    "en": "Our client from the UK visited our factories to explore our production processes and discover our latest marble and granite collections. The visit highlighted our commitment to quality craftsmanship, while also opening discussions for upcoming projects and future supply opportunities.",
+    "tr": {
+     "fr": "Notre client du Royaume-Uni a visité nos usines pour découvrir nos procédés de production et nos dernières collections de marbre et de granit. La visite a souligné notre engagement envers un travail de qualité et a ouvert des discussions sur les projets à venir et les futures possibilités d'approvisionnement.",
+     "es": "Nuestro cliente del Reino Unido visitó nuestras fábricas para conocer nuestros procesos de producción y descubrir nuestras últimas colecciones de mármol y granito. La visita mostró nuestro compromiso con un trabajo de calidad y abrió conversaciones sobre próximos proyectos y futuras oportunidades de suministro.",
+     "de": "Unser Kunde aus Großbritannien besuchte unsere Werke, um unsere Produktionsabläufe kennenzulernen und unsere neuesten Marmor- und Granitkollektionen zu entdecken. Der Besuch zeigte unseren Anspruch an hochwertige Verarbeitung und eröffnete Gespräche über kommende Projekte und künftige Lieferungen.",
+     "it": "Il nostro cliente dal Regno Unito ha visitato i nostri stabilimenti per conoscere i nostri processi produttivi e scoprire le nostre ultime collezioni di marmo e granito. La visita ha mostrato il nostro impegno per una lavorazione di qualità e ha aperto il dialogo su prossimi progetti e future forniture.",
+     "ro": "Clientul nostru din Regatul Unit ne-a vizitat fabricile pentru a cunoaște procesele noastre de producție și a descoperi cele mai noi colecții de marmură și granit. Vizita a arătat angajamentul nostru față de o execuție de calitate și a deschis discuții despre proiectele viitoare și noi oportunități de aprovizionare.",
+     "sq": "Klienti ynë nga Mbretëria e Bashkuar vizitoi fabrikat tona për të njohur proceset tona të prodhimit dhe për të zbuluar koleksionet tona më të reja të mermerit dhe granitit. Vizita tregoi angazhimin tonë për punë cilësore dhe hapi bisedime për projektet e ardhshme dhe mundësitë e furnizimit në të ardhmen.",
+     "ru": "Наш клиент из Великобритании посетил наши заводы, чтобы познакомиться с нашими производственными процессами и новыми коллекциями мрамора и гранита. Визит показал нашу приверженность качественной работе и открыл обсуждение предстоящих проектов и будущих поставок.",
+     "ko": "영국 고객이 저희 공장을 방문해 생산 공정을 살펴보고 최신 대리석과 화강암 컬렉션을 확인했습니다. 이번 방문은 품질 높은 가공에 대한 저희의 의지를 보여주었으며, 향후 프로젝트와 공급 기회에 대한 논의의 계기가 되었습니다.",
+     "ja": "英国のお客様が当社工場を訪れ、生産工程を見学し、最新の大理石と花崗岩のコレクションをご覧になりました。今回の来訪では、質の高いものづくりへの当社の取り組みをお伝えし、今後のプロジェクトや供給についての話し合いも始まりました。",
+     "zh": "我们的英国客户参观了我们的工厂，了解了我们的生产流程，并欣赏了我们最新的大理石和花岗岩系列。此次来访展示了我们对优质工艺的承诺，也开启了关于后续项目和未来供货机会的讨论。"
+    }
+   }
+  },
+  {
+   "id": "mx1bTMurVAvLzeiWN1SA",
+   "title": {
+    "en": "Our Romania Client Visit",
+    "tr": {
+     "fr": "Visite de nos clients de Roumanie",
+     "es": "Visita de nuestros clientes de Rumanía",
+     "de": "Besuch unserer Kunden aus Rumänien",
+     "it": "Visita dei nostri clienti dalla Romania",
+     "ro": "Vizita clienților noștri din România",
+     "sq": "Vizita e klientëve tanë nga Rumania",
+     "ru": "Визит наших клиентов из Румынии",
+     "ko": "루마니아 고객의 방문",
+     "ja": "ルーマニアのお客様のご来訪",
+     "zh": "罗马尼亚客户来访"
+    }
+   },
+   "content": {
+    "en": "Our clients from Romania visited our factories to plan the upcoming New Year supply strategy and strengthen our ongoing partnership. The visit included an in-depth selection process for new marble and granite materials, ensuring premium quality and tailored choices for their next order and future projects.",
+    "tr": {
+     "fr": "Nos clients de Roumanie ont visité nos usines pour préparer la stratégie d'approvisionnement de la nouvelle année et renforcer notre partenariat. La visite comprenait une sélection approfondie de nouveaux marbres et granits, pour garantir une qualité supérieure et des choix adaptés à leur prochaine commande et à leurs futurs projets.",
+     "es": "Nuestros clientes de Rumanía visitaron nuestras fábricas para planificar la estrategia de suministro del Año Nuevo y reforzar nuestra alianza. La visita incluyó una selección detallada de nuevos mármoles y granitos, para asegurar una calidad superior y opciones a medida para su próximo pedido y sus futuros proyectos.",
+     "de": "Unsere Kunden aus Rumänien besuchten unsere Werke, um die Lieferstrategie für das neue Jahr zu planen und unsere Partnerschaft zu stärken. Der Besuch umfasste eine gründliche Auswahl neuer Marmor- und Granitsorten, um höchste Qualität und passende Lösungen für ihre nächste Bestellung und künftige Projekte zu sichern.",
+     "it": "I nostri clienti dalla Romania hanno visitato i nostri stabilimenti per pianificare la strategia di fornitura del nuovo anno e rafforzare la nostra collaborazione. La visita ha incluso una selezione approfondita di nuovi marmi e graniti, per garantire qualità superiore e scelte su misura per il loro prossimo ordine e i progetti futuri.",
+     "ro": "Clienții noștri din România ne-au vizitat fabricile pentru a planifica strategia de aprovizionare pentru noul an și a consolida parteneriatul nostru. Vizita a inclus o selecție atentă de noi tipuri de marmură și granit, pentru a asigura o calitate superioară și alegeri potrivite pentru următoarea lor comandă și proiectele viitoare.",
+     "sq": "Klientët tanë nga Rumania vizituan fabrikat tona për të planifikuar strategjinë e furnizimit për vitin e ri dhe për të forcuar partneritetin tonë. Vizita përfshiu një përzgjedhje të kujdesshme të mermerëve dhe graniteve të rinj, për të siguruar cilësi të lartë dhe zgjedhje të përshtatura për porosinë e tyre të radhës dhe projektet e ardhshme.",
+     "ru": "Наши клиенты из Румынии посетили наши заводы, чтобы спланировать поставки на новый год и укрепить наше партнёрство. Во время визита они подробно отобрали новые виды мрамора и гранита, чтобы обеспечить высокое качество и подходящий выбор для следующего заказа и будущих проектов.",
+     "ko": "루마니아 고객들이 저희 공장을 방문해 새해 공급 계획을 세우고 파트너십을 강화했습니다. 방문 중에는 새로운 대리석과 화강암을 꼼꼼히 선별하여, 다음 주문과 향후 프로젝트를 위한 높은 품질과 맞춤 선택을 확보했습니다.",
+     "ja": "ルーマニアのお客様が当社工場を訪れ、新年の供給計画を立て、パートナーシップを強めました。来訪中には新しい大理石と花崗岩を丁寧に選定し、次回のご注文と今後のプロジェクトに向けて、高い品質とご要望に合った選択を確保しました。",
+     "zh": "我们的罗马尼亚客户参观了我们的工厂，共同规划新年的供货策略，并进一步加强双方的合作。来访期间，客户对新的大理石和花岗岩进行了细致挑选，为下一批订单和未来项目确保了优质的品质和合适的选择。"
+    }
+   }
+  },
+  {
+   "id": "6LHu7J5yw4xz0lB2whMd",
+   "title": {
+    "en": "Our Australian Partners Visit",
+    "tr": {
+     "fr": "Visite de nos partenaires australiens",
+     "es": "Visita de nuestros socios australianos",
+     "de": "Besuch unserer australischen Partner",
+     "it": "Visita dei nostri partner australiani",
+     "ro": "Vizita partenerilor noștri din Australia",
+     "sq": "Vizita e partnerëve tanë australianë",
+     "ru": "Визит наших австралийских партнёров",
+     "ko": "호주 파트너의 방문",
+     "ja": "オーストラリアのパートナーのご来訪",
+     "zh": "澳大利亚合作伙伴来访"
+    }
+   },
+   "content": {
+    "en": "Our Australian partners visited our factories to select premium marble and granite stones for a major project in Sydney. The visit focused on reviewing a wide range of high-quality materials, ensuring the perfect selection to meet the project’s design, durability, and performance requirements while reinforcing our international collaboration.",
+    "tr": {
+     "fr": "Nos partenaires australiens ont visité nos usines pour choisir des marbres et des granits de qualité pour un grand projet à Sydney. La visite a porté sur l'examen d'un large choix de matériaux de haute qualité, afin de trouver la sélection idéale répondant aux exigences de design, de durabilité et de performance du projet, tout en renforçant notre collaboration internationale.",
+     "es": "Nuestros socios australianos visitaron nuestras fábricas para elegir mármoles y granitos de calidad para un gran proyecto en Sídney. La visita se centró en revisar una amplia gama de materiales de alta calidad, para lograr la selección perfecta según los requisitos de diseño, durabilidad y rendimiento del proyecto, reforzando a la vez nuestra colaboración internacional.",
+     "de": "Unsere australischen Partner besuchten unsere Werke, um hochwertigen Marmor und Granit für ein großes Projekt in Sydney auszuwählen. Im Mittelpunkt stand die Prüfung einer großen Auswahl hochwertiger Materialien, um die perfekte Auswahl für die Anforderungen des Projekts an Design, Haltbarkeit und Leistung zu treffen und zugleich unsere internationale Zusammenarbeit zu stärken.",
+     "it": "I nostri partner australiani hanno visitato i nostri stabilimenti per scegliere marmi e graniti di qualità per un grande progetto a Sydney. La visita si è concentrata sull'esame di un'ampia gamma di materiali di alta qualità, per trovare la selezione perfetta secondo i requisiti di design, durata e prestazioni del progetto, rafforzando allo stesso tempo la nostra collaborazione internazionale.",
+     "ro": "Partenerii noștri din Australia ne-au vizitat fabricile pentru a alege marmură și granit de calitate pentru un proiect important în Sydney. Vizita s-a concentrat pe analiza unei game largi de materiale de înaltă calitate, pentru selecția perfectă potrivit cerințelor de design, durabilitate și performanță ale proiectului, consolidând totodată colaborarea noastră internațională.",
+     "sq": "Partnerët tanë australianë vizituan fabrikat tona për të zgjedhur mermer dhe granit të cilësisë së lartë për një projekt të madh në Sidnei. Vizita u përqendrua në shqyrtimin e një game të gjerë materialesh të cilësisë së lartë, për përzgjedhjen e përsosur sipas kërkesave të projektit për dizajn, qëndrueshmëri dhe performancë, duke forcuar njëkohësisht bashkëpunimin tonë ndërkombëtar.",
+     "ru": "Наши австралийские партнёры посетили наши заводы, чтобы выбрать мрамор и гранит высокого качества для крупного проекта в Сиднее. Во время визита они изучили широкий выбор качественных материалов, чтобы подобрать идеальный вариант под требования проекта к дизайну, долговечности и эксплуатационным свойствам, и укрепили наше международное сотрудничество.",
+     "ko": "호주 파트너들이 시드니의 대형 프로젝트에 사용할 고급 대리석과 화강암을 고르기 위해 저희 공장을 방문했습니다. 방문은 다양한 고품질 자재를 검토하는 데 중점을 두었으며, 프로젝트의 디자인, 내구성, 성능 요구에 맞는 최적의 석재를 선택하는 동시에 국제 협력을 강화했습니다.",
+     "ja": "オーストラリアのパートナーが、シドニーの大型プロジェクトに使う高品質な大理石と花崗岩を選ぶため、当社工場を訪れました。来訪では幅広い高品質素材を確認し、プロジェクトのデザイン、耐久性、性能の要件に合う最適な石材を選ぶとともに、国際的な協力関係を深めました。",
+     "zh": "我们的澳大利亚合作伙伴参观了我们的工厂，为悉尼的一个大型项目挑选优质大理石和花岗岩。此次来访重点考察了多种高品质材料，以选出最符合项目设计、耐久性和性能要求的石材，同时也加强了我们的国际合作。"
+    }
+   }
+  },
+  {
+   "id": "xJEMsvnpxZ95rPW6A1aI",
+   "title": {
+    "en": "On-Site Project Inspection in the Caribbean",
+    "tr": {
+     "fr": "Inspection de projets sur place dans les Caraïbes",
+     "es": "Inspección de proyectos en el Caribe",
+     "de": "Projektbesichtigung vor Ort in der Karibik",
+     "it": "Sopralluogo ai progetti nei Caraibi",
+     "ro": "Inspecție la fața locului a proiectelor din Caraibe",
+     "sq": "Inspektim i projekteve në vend në Karaibe",
+     "ru": "Проверка проектов на месте на Карибах",
+     "ko": "카리브해 현장 프로젝트 점검",
+     "ja": "カリブ海でのプロジェクト現地視察",
+     "zh": "加勒比项目现场考察"
+    }
+   },
+   "content": {
+    "en": "Our team carried out a comprehensive on-site visit in the Caribbean to review and monitor the progress of ongoing projects supplied by Wadi Degla. The projects feature premium marble and granite materials sourced from both our Egypt and Turkey branches, reflecting our global supply capabilities.\n\nDuring the visit, we closely assessed installation quality, adherence to design specifications, and overall project execution to ensure everything aligns with our high standards. This hands-on approach allows us to maintain consistency, support our partners on the ground, and guarantee that every project delivers exceptional results in both performance and aesthetics.",
+    "tr": {
+     "fr": "Notre équipe a effectué une visite complète sur place dans les Caraïbes pour examiner et suivre l'avancement des projets en cours fournis par Wadi Degla. Ces projets utilisent des marbres et des granits de qualité provenant de nos branches d'Égypte et de Turquie, ce qui reflète notre capacité d'approvisionnement mondiale.\n\nPendant la visite, nous avons évalué de près la qualité de la pose, le respect des spécifications de conception et l'exécution globale des projets, pour que tout corresponde à nos exigences élevées. Cette présence sur le terrain nous permet de garantir la constance, d'accompagner nos partenaires sur place et d'assurer que chaque projet offre des résultats exceptionnels, en performance comme en esthétique.",
+     "es": "Nuestro equipo realizó una visita completa en el Caribe para revisar y seguir el avance de los proyectos en curso suministrados por Wadi Degla. Los proyectos usan mármoles y granitos de calidad procedentes de nuestras sedes de Egipto y Turquía, lo que refleja nuestra capacidad de suministro global.\n\nDurante la visita evaluamos de cerca la calidad de la instalación, el cumplimiento de las especificaciones de diseño y la ejecución general de los proyectos, para asegurar que todo cumpla nuestros altos estándares. Este trabajo sobre el terreno nos permite mantener la coherencia, apoyar a nuestros socios en el lugar y garantizar que cada proyecto ofrezca resultados excepcionales, tanto en rendimiento como en estética.",
+     "de": "Unser Team führte einen umfassenden Besuch vor Ort in der Karibik durch, um den Fortschritt laufender, von Wadi Degla belieferter Projekte zu prüfen und zu begleiten. Die Projekte verwenden hochwertigen Marmor und Granit aus unseren Niederlassungen in Ägypten und der Türkei, was unsere weltweiten Liefermöglichkeiten zeigt.\n\nBei dem Besuch prüften wir die Qualität der Verlegung, die Einhaltung der Planungsvorgaben und die gesamte Projektausführung genau, damit alles unseren hohen Ansprüchen entspricht. Diese Arbeit vor Ort ermöglicht es uns, gleichbleibende Qualität zu sichern, unsere Partner vor Ort zu unterstützen und dafür zu sorgen, dass jedes Projekt in Leistung und Ästhetik hervorragende Ergebnisse liefert.",
+     "it": "Il nostro team ha effettuato un sopralluogo completo ai Caraibi per verificare e seguire l'avanzamento dei progetti in corso forniti da Wadi Degla. I progetti usano marmi e graniti di qualità provenienti dalle nostre sedi in Egitto e in Turchia, a conferma della nostra capacità di fornitura globale.\n\nDurante la visita abbiamo valutato da vicino la qualità della posa, il rispetto delle specifiche di progetto e l'esecuzione complessiva, perché tutto rispetti i nostri elevati standard. Questo lavoro sul campo ci permette di mantenere la costanza, sostenere i nostri partner sul posto e garantire che ogni progetto offra risultati eccezionali, sia nelle prestazioni sia nell'estetica.",
+     "ro": "Echipa noastră a efectuat o vizită completă la fața locului în Caraibe pentru a verifica și urmări progresul proiectelor în desfășurare aprovizionate de Wadi Degla. Proiectele folosesc marmură și granit de calitate provenite din filialele noastre din Egipt și Turcia, ceea ce arată capacitatea noastră de aprovizionare globală.\n\nÎn timpul vizitei am evaluat îndeaproape calitatea montajului, respectarea specificațiilor de proiectare și execuția generală, pentru ca totul să corespundă standardelor noastre înalte. Această prezență pe teren ne permite să menținem constanța, să ne sprijinim partenerii la fața locului și să garantăm că fiecare proiect oferă rezultate excepționale, atât ca performanță, cât și ca estetică.",
+     "sq": "Ekipi ynë kreu një vizitë të plotë në vend në Karaibe për të shqyrtuar dhe ndjekur ecurinë e projekteve në zhvillim të furnizuara nga Wadi Degla. Projektet përdorin mermer dhe granit të cilësisë së lartë nga degët tona në Egjipt dhe Turqi, gjë që tregon aftësinë tonë për furnizim global.\n\nGjatë vizitës vlerësuam nga afër cilësinë e vendosjes, respektimin e specifikimeve të projektimit dhe zbatimin e përgjithshëm, që gjithçka të përputhet me standardet tona të larta. Kjo punë në terren na lejon të ruajmë qëndrueshmërinë, të mbështesim partnerët tanë në vend dhe të garantojmë që çdo projekt jep rezultate të jashtëzakonshme, si në performancë ashtu edhe në estetikë.",
+     "ru": "Наша команда провела подробный выезд на Карибы, чтобы проверить ход текущих проектов, которые снабжает Wadi Degla. В проектах используются качественный мрамор и гранит из наших филиалов в Египте и Турции, что отражает наши возможности глобальных поставок.\n\nВо время визита мы внимательно оценили качество укладки, соответствие проектным требованиям и общее выполнение работ, чтобы всё отвечало нашим высоким стандартам. Работа на месте позволяет нам сохранять стабильное качество, поддерживать наших партнёров и гарантировать, что каждый проект даёт отличный результат и по свойствам, и по внешнему виду.",
+     "ko": "저희 팀은 와디 데글라가 공급한 진행 중인 프로젝트의 공정을 점검하고 확인하기 위해 카리브해 현장을 종합적으로 방문했습니다. 이 프로젝트들에는 이집트와 튀르키예 지사에서 공급한 고급 대리석과 화강암이 사용되어, 저희의 글로벌 공급 역량을 보여줍니다.\n\n방문 기간 동안 시공 품질, 설계 사양 준수, 전반적인 프로젝트 진행을 면밀히 평가하여 모든 것이 저희의 높은 기준에 맞도록 했습니다. 이러한 현장 중심의 접근으로 품질의 일관성을 유지하고, 현지 파트너를 지원하며, 모든 프로젝트가 성능과 미관 모두에서 뛰어난 결과를 내도록 보장합니다.",
+     "ja": "当社チームはカリブ海を訪れ、ワディ・デグラが供給している進行中のプロジェクトの状況を現地で詳しく確認しました。これらのプロジェクトには、当社のエジプトとトルコの拠点から供給した高品質な大理石と花崗岩が使われており、当社の世界的な供給力を示しています。\n\n視察中は、施工品質、設計仕様の遵守、プロジェクト全体の進行を細かく確認し、すべてが当社の高い基準を満たすようにしました。このような現場重視の取り組みにより、品質の一貫性を保ち、現地のパートナーを支え、すべてのプロジェクトが性能と美観の両面で優れた結果を出せるようにしています。",
+     "zh": "我们的团队在加勒比进行了全面的现场考察，检查并跟进由瓦迪·德格拉供货的在建项目进度。这些项目使用了来自我们埃及和土耳其分公司的优质大理石和花岗岩，体现了我们的全球供货能力。\n\n考察期间，我们仔细评估了安装质量、设计规范的执行情况以及项目的整体施工，确保一切都符合我们的高标准。这种深入现场的方式使我们能够保持品质稳定，就地支持合作伙伴，并确保每个项目在性能和美观上都取得出色的成果。"
+    }
+   }
+  },
+  {
+   "id": "PN4y24Cn5mJGz32gdvbf",
+   "title": {
+    "en": "Our Turkish Partner Visit",
+    "tr": {
+     "fr": "Visite de notre partenaire turc",
+     "es": "Visita de nuestro socio turco",
+     "de": "Besuch unseres türkischen Partners",
+     "it": "Visita del nostro partner turco",
+     "ro": "Vizita partenerului nostru din Turcia",
+     "sq": "Vizita e partnerit tonë turk",
+     "ru": "Визит нашего партнёра из Турции",
+     "ko": "튀르키예 파트너의 방문",
+     "ja": "トルコのパートナーのご来訪",
+     "zh": "土耳其合作伙伴来访"
+    }
+   },
+   "content": {
+    "en": "Our partner from Turkey visited our factories to finalize and sign the 2026 supply contract, marking an important step in strengthening our international collaboration. During the visit, they also reviewed and selected new marble and granite materials for the upcoming orders, ensuring the highest quality standards and a diverse product range for future projects.",
+    "tr": {
+     "fr": "Notre partenaire de Turquie a visité nos usines pour finaliser et signer le contrat d'approvisionnement 2026, une étape importante pour renforcer notre collaboration internationale. Pendant la visite, il a aussi examiné et choisi de nouveaux marbres et granits pour les prochaines commandes, afin de garantir les plus hauts standards de qualité et une gamme variée pour les futurs projets.",
+     "es": "Nuestro socio de Turquía visitó nuestras fábricas para cerrar y firmar el contrato de suministro de 2026, un paso importante para reforzar nuestra colaboración internacional. Durante la visita también revisó y eligió nuevos mármoles y granitos para los próximos pedidos, asegurando los más altos estándares de calidad y una gama variada de productos para futuros proyectos.",
+     "de": "Unser Partner aus der Türkei besuchte unsere Werke, um den Liefervertrag für 2026 abzuschließen und zu unterzeichnen, ein wichtiger Schritt zur Stärkung unserer internationalen Zusammenarbeit. Bei dem Besuch prüfte und wählte er auch neue Marmor- und Granitsorten für die kommenden Bestellungen aus, um höchste Qualitätsstandards und ein vielfältiges Sortiment für künftige Projekte zu sichern.",
+     "it": "Il nostro partner dalla Turchia ha visitato i nostri stabilimenti per definire e firmare il contratto di fornitura 2026, un passo importante per rafforzare la nostra collaborazione internazionale. Durante la visita ha anche esaminato e scelto nuovi marmi e graniti per i prossimi ordini, garantendo i più alti standard di qualità e una gamma varia di prodotti per i progetti futuri.",
+     "ro": "Partenerul nostru din Turcia ne-a vizitat fabricile pentru a finaliza și semna contractul de aprovizionare pentru 2026, un pas important în consolidarea colaborării noastre internaționale. În timpul vizitei a analizat și a ales și noi tipuri de marmură și granit pentru comenzile următoare, asigurând cele mai înalte standarde de calitate și o gamă variată de produse pentru proiectele viitoare.",
+     "sq": "Partneri ynë nga Turqia vizitoi fabrikat tona për të përfunduar dhe nënshkruar kontratën e furnizimit për vitin 2026, një hap i rëndësishëm për forcimin e bashkëpunimit tonë ndërkombëtar. Gjatë vizitës, ai shqyrtoi dhe zgjodhi edhe mermerë dhe granite të rinj për porositë e ardhshme, duke siguruar standardet më të larta të cilësisë dhe një gamë të larmishme produktesh për projektet e ardhshme.",
+     "ru": "Наш партнёр из Турции посетил наши заводы, чтобы согласовать и подписать контракт на поставки на 2026 год, что стало важным шагом в укреплении нашего международного сотрудничества. Во время визита он также осмотрел и выбрал новые виды мрамора и гранита для ближайших заказов, обеспечив высочайшие стандарты качества и разнообразный ассортимент для будущих проектов.",
+     "ko": "튀르키예 파트너가 2026년 공급 계약을 마무리하고 서명하기 위해 저희 공장을 방문했으며, 이는 국제 협력을 강화하는 중요한 한 걸음이 되었습니다. 방문 중에는 다가오는 주문을 위한 새로운 대리석과 화강암도 검토하고 선택하여, 최고 수준의 품질과 향후 프로젝트를 위한 다양한 제품군을 확보했습니다.",
+     "ja": "トルコのパートナーが当社工場を訪れ、2026年の供給契約をまとめて署名しました。これは国際的な協力関係を強める重要な一歩です。来訪中には、今後の注文に向けた新しい大理石と花崗岩も確認・選定し、最高水準の品質と、今後のプロジェクトのための幅広い製品ラインアップを確保しました。",
+     "zh": "我们的土耳其合作伙伴参观了我们的工厂，敲定并签署了 2026 年供货合同，这是加强我们国际合作的重要一步。来访期间，他们还为即将到来的订单查看并挑选了新的大理石和花岗岩，确保最高的质量标准，并为未来项目提供多样的产品选择。"
+    }
+   }
+  }
+ ]
+}

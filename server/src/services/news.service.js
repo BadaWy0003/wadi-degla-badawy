@@ -9,6 +9,7 @@ const { col } = require('../start/data-area');
 const StorageService = require('./storage.service');
 const SiteMeta = require('./site-meta.service');
 const importArticles = require('../data/news-import.json');
+const { keepTranslations } = require('../utils/translations');
 
 const newsCollection = () => db.collection(col('news'));
 
@@ -104,6 +105,8 @@ NewsService.update = async (id, body, by) => {
   checkPhotos(body);
   const before = await NewsService.get(id);
   const data = { ...clean(body), updatedAt: Date.now(), updatedBy: by || null };
+  // Translations into the other 10 languages stay while their English text is unchanged.
+  for (const field of ['title', 'content', 'excerpt']) data[field] = keepTranslations(data[field], before[field]);
   if (typeof body.pinned === 'boolean') data.pinned = body.pinned;
   await newsCollection().doc(id).update(data);
   if (data.pinned) await unpinOthers(id);
