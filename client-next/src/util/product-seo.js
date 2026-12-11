@@ -87,7 +87,9 @@ function fitSentence(sentence, max, stop = '.') {
   if (!body || max < 2) return '';
   if (body.length + 1 <= max) return body + stop;
   const breaks = [...body.slice(0, max - 1).matchAll(/\s*[:：–—]\s/g)].map((m) => m.index);
-  const at = breaks.filter((b) => b > 12).pop();
+  // The part before the colon/dash must be a sentence of its own, not just the stone's name
+  // (Russian writes "Name — …" for "Name is …").
+  const at = breaks.filter((b) => b >= 40).pop();
   return at ? body.slice(0, at).trim() + stop : '';
 }
 
