@@ -175,4 +175,43 @@ AuditFixes.firstSentences = async () => {
   console.log('[first-sentences]', done, 'of', fixes.length, 'applied');
 };
 
+// Project and news texts in the website's other 10 languages (owner, 2026-12-11), so those
+// language pages can be shown by Google. Data: server/src/data/translations-2026-12-11.json
+// (translations of the English texts of that day). A text gets its translations only while
+// its English is still the one they were made from; written once (flag
+// site_meta/news.translationsAt). Editing the English in the admin panel later drops them.
+AuditFixes.translations = async () => {
+  const meta = await SiteMeta.get();
+  if (meta.translationsAt) return;
+  const data = require('../data/translations-2026-12-11.json');
+  const now = Date.now();
+  const done = { countries: 0, projects: 0, news: 0, skipped: 0 };
+  const apply = async (collection, item, fields, counter) => {
+    const ref = db.collection(col(collection)).doc(String(item.id));
+    const doc = await ref.get();
+    if (!doc.exists) return;
+    const update = {};
+    for (const field of fields) {
+      const tr = item[field];
+      if (!tr) continue;
+      const current = doc.data()[field] || {};
+      if (String(current.en || '').trim() !== String(tr.en || '').trim()) {
+        done.skipped += 1;
+        continue;
+      }
+      update[field] = { ...current, ...tr.tr };
+    }
+    if (Object.keys(update).length) {
+      await ref.update(update);
+      done[counter] += 1;
+    }
+  };
+  for (const c of data.countries) await apply('project_countries', c, ['name'], 'countries');
+  for (const p of data.projects) await apply('projects', p, ['name', 'city', 'description'], 'projects');
+  for (const a of data.news) await apply('news', a, ['title', 'content'], 'news');
+  await SiteMeta.set({ translationsAt: now });
+  if (done.countries + done.projects + done.news) await SiteMeta.markChanged('translations');
+  console.log('[translations] applied', JSON.stringify(done));
+};
+
 module.exports = AuditFixes;

@@ -17,6 +17,7 @@ const { col } = require('../start/data-area');
 const StorageService = require('./storage.service');
 const SiteMeta = require('./site-meta.service');
 const importData = require('../data/projects-import.json');
+const { withTranslations, keepTranslations } = require('../utils/translations');
 
 const projectsCol = () => db.collection(col('projects'));
 const countriesCol = () => db.collection(col('project_countries'));
@@ -68,14 +69,16 @@ ProjectsService.listPublic = async () => {
     countries,
   );
   return {
-    countries: countries.filter((c) => visible.some((p) => p.countryId === c.id)).map((c) => ({ id: c.id, name: text(c.name) })),
+    countries: countries
+      .filter((c) => visible.some((p) => p.countryId === c.id))
+      .map((c) => ({ id: c.id, name: withTranslations(c.name) })),
     projects: visible.map((p) => ({
       id: p.id,
       number: p.number,
-      name: text(p.name),
-      city: text(p.city),
-      description: text(p.description),
-      country: { id: p.countryId, name: text(countryById.get(p.countryId).name) },
+      name: withTranslations(p.name),
+      city: withTranslations(p.city),
+      description: withTranslations(p.description),
+      country: { id: p.countryId, name: withTranslations(countryById.get(p.countryId).name) },
       thumbnail: p.thumbnail || '',
       images: (p.images || []).map((i) => ({ src: i.src, alt: i.alt || '' })),
       materials: (p.materials || [])
@@ -173,6 +176,8 @@ ProjectsService.update = async (id, body, by) => {
   await getCountry(body.countryId);
   await checkMaterials(body.materials);
   const data = { ...clean(body), updatedAt: Date.now(), updatedBy: by || null };
+  // Translations into the other 10 languages stay while their English text is unchanged.
+  for (const field of ['name', 'city', 'description']) data[field] = keepTranslations(data[field], before[field]);
   // Material names from the old website that matched no product: they can only be removed.
   if (Array.isArray(body.legacyMaterials)) {
     data.legacyMaterials = (before.legacyMaterials || []).filter((n) => body.legacyMaterials.includes(n));
@@ -251,11 +256,10 @@ ProjectsService.updateCountry = async (id, body, by) => {
   if (countries.some((c) => c.id !== country.id && sameName(c.name?.en || '', body.name.en))) {
     throw httpError(409, 'This country is already in the list.');
   }
-  await countriesCol()
-    .doc(country.id)
-    .update({ name: text(body.name) });
+  const name = keepTranslations(text(body.name), country.name);
+  await countriesCol().doc(country.id).update({ name });
   await SiteMeta.markChanged(by);
-  return { id: country.id, name: text(body.name) };
+  return { id: country.id, name };
 };
 
 ProjectsService.moveCountry = async (id, direction, by) => {
