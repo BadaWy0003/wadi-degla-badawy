@@ -7,6 +7,7 @@
 
 import { photoUrl } from './product-types';
 import { getProducts } from './product-slugs';
+import { SUPPORTED_LANGS } from './supported-langs';
 
 const API_BASE =
   process.env.NEXT_PUBLIC_BASE_API_URL || 'https://server-withered-wildflower-1595.fly.dev';
@@ -32,8 +33,11 @@ async function fetchProjects() {
   return cache;
 }
 
-// Arabic site: Arabic text when it was written, otherwise English. Other languages: English.
-const pick = (field, lang) => (lang === 'ar' && field?.ar?.trim() ? field.ar : field?.en || '');
+// The page's language when that text is written (Arabic by the client; the other 10 languages
+// are translations of the English, dropped by the server when the English changes),
+// otherwise English.
+const pick = (field, lang) => (field?.[lang]?.trim() ? field[lang] : field?.en || '');
+const written = (field, lang) => Boolean(field?.[lang]?.trim());
 
 // A name typed all in lower case in the admin panel ("viva tangerine by wyndham") is shown
 // with capitals; any other name is shown as written.
@@ -72,7 +76,7 @@ export async function getProjects(lang = 'en') {
       // Google's description: the first paragraph (written to fit), only in a language the
       // text is written in; the other languages keep their translated automatic one.
       metaDescription:
-        lang === 'en' || (lang === 'ar' && p.description?.ar?.trim())
+        lang === 'en' || written(p.description, lang)
           ? shorten(String(description).split(/\n\s*\n/)[0])
           : '',
       thumbnail: photoUrl(p.thumbnail),
@@ -85,9 +89,6 @@ export async function getProjects(lang = 'en') {
   });
 }
 
-// The languages a project page is really written in: English, plus Arabic when its Arabic
-// description exists. Other language pages only translate the labels around English names,
-// so they are noindex and not in the sitemap; they stay visible to visitors.
 // What a project card shows (projects list, "more projects" on a project page): photo,
 // name, place, number of photos and up to 4 stone swatches.
 export function projectCard(p) {
@@ -108,10 +109,13 @@ export function projectCard(p) {
   };
 }
 
+// The languages a project page is really written in: English, plus every language its
+// description is written in. The others only translate the labels around the English text,
+// so they are noindex and not in the sitemap; they stay visible to visitors.
 export async function getProjectIndexedLangs(id) {
   const p = (await fetchProjects()).find((x) => String(x.id) === String(id));
   if (!p) return [];
-  return p.description?.ar?.trim() ? ['en', 'ar'] : ['en'];
+  return SUPPORTED_LANGS.filter((l) => l === 'en' || written(p.description, l));
 }
 
 export async function getProjectIds() {
