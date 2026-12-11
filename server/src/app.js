@@ -63,7 +63,9 @@ const server = app.listen(port, async () => {
     .apply()
     .catch((error) => console.error('[audit-fixes] failed:', error.message))
     .then(() => require('./services/audit-fixes.service').applySecond())
-    .catch((error) => console.error('[audit-fixes-2] failed:', error.message));
+    .catch((error) => console.error('[audit-fixes-2] failed:', error.message))
+    .then(() => require('./services/audit-fixes.service').gandollaText())
+    .catch((error) => console.error('[gandolla-text] failed:', error.message));
   // One-time: the client's new photos of project 1 (projects.service.js).
   require('./services/projects.service')
     .addVivaMichesPhotos()
