@@ -140,4 +140,39 @@ AuditFixes.gandollaText = async () => {
   console.log('[gandolla-text]', changed ? 'applied' : 'skipped (text edited since)');
 };
 
+// Stone descriptions whose first sentence was too long for the Google description (owner,
+// 2026-12-11): 90 pages of 24 stones showed the generic "… is a natural stone quarried in …"
+// instead. The long first sentence is split in two (same meaning), per language, only while that
+// language's text still starts with the old sentence (flag site_meta/news.firstSentencesAt).
+// Data: server/src/data/stone-first-sentences-2026-12-11.json.
+AuditFixes.firstSentences = async () => {
+  const meta = await SiteMeta.get();
+  if (meta.firstSentencesAt) return;
+  const { fixes } = require('../data/stone-first-sentences-2026-12-11.json');
+  const byId = {};
+  for (const f of fixes) (byId[f.id] = byId[f.id] || []).push(f);
+  const now = Date.now();
+  let done = 0;
+  const batch = db.batch();
+  for (const [id, list] of Object.entries(byId)) {
+    const ref = db.collection(col('product_details')).doc(id);
+    const doc = await ref.get();
+    if (!doc.exists) continue;
+    const description = { ...(doc.data().description || {}) };
+    let changed = false;
+    for (const f of list) {
+      const text = String(description[f.lang] || '').trim();
+      if (!text.startsWith(f.old)) continue;
+      description[f.lang] = f.new + text.slice(f.old.length);
+      changed = true;
+      done += 1;
+    }
+    if (changed) batch.set(ref, { description, updatedAt: now, updatedBy: 'first sentences' }, { merge: true });
+  }
+  await batch.commit();
+  await SiteMeta.set({ firstSentencesAt: now });
+  if (done) await SiteMeta.markChanged('first sentences');
+  console.log('[first-sentences]', done, 'of', fixes.length, 'applied');
+};
+
 module.exports = AuditFixes;

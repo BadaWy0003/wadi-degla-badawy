@@ -1,0 +1,634 @@
+{
+ "fixes": [
+  {
+   "id": "8oi6ID7r11HFajmdb5Hi",
+   "name": "Arabescato",
+   "lang": "fr",
+   "old": "L'Arabescato est un marbre blanc italien de la région de Carrare, réputé pour ses veines grises marquées sur un fond blanc lumineux.",
+   "new": "L'Arabescato est un marbre blanc italien de la région de Carrare. Il est réputé pour ses veines grises marquées sur un fond blanc lumineux."
+  },
+  {
+   "id": "8oi6ID7r11HFajmdb5Hi",
+   "name": "Arabescato",
+   "lang": "es",
+   "old": "El Arabescato es un mármol blanco italiano de la zona de Carrara, conocido por sus marcadas vetas grises sobre un fondo blanco luminoso.",
+   "new": "El Arabescato es un mármol blanco italiano de la zona de Carrara. Es conocido por sus marcadas vetas grises sobre un fondo blanco luminoso."
+  },
+  {
+   "id": "8oi6ID7r11HFajmdb5Hi",
+   "name": "Arabescato",
+   "lang": "de",
+   "old": "Arabescato ist ein weißer italienischer Marmor aus der Gegend von Carrara, bekannt für seine kräftigen grauen Adern auf strahlend weißem Grund.",
+   "new": "Arabescato ist ein weißer italienischer Marmor aus der Gegend von Carrara. Er ist bekannt für seine kräftigen grauen Adern auf strahlend weißem Grund."
+  },
+  {
+   "id": "8oi6ID7r11HFajmdb5Hi",
+   "name": "Arabescato",
+   "lang": "it",
+   "old": "L'Arabescato è un marmo bianco italiano della zona di Carrara, noto per le decise venature grigie su un fondo bianco luminoso.",
+   "new": "L'Arabescato è un marmo bianco italiano della zona di Carrara. È noto per le decise venature grigie su un fondo bianco luminoso."
+  },
+  {
+   "id": "8oi6ID7r11HFajmdb5Hi",
+   "name": "Arabescato",
+   "lang": "ro",
+   "old": "Arabescato este o marmură albă italiană din zona Carrara, cunoscută pentru venele gri puternice pe un fond alb strălucitor.",
+   "new": "Arabescato este o marmură albă italiană din zona Carrara. Este cunoscută pentru venele gri puternice pe un fond alb strălucitor."
+  },
+  {
+   "id": "8oi6ID7r11HFajmdb5Hi",
+   "name": "Arabescato",
+   "lang": "sq",
+   "old": "Arabescato është një mermer i bardhë italian nga zona e Carrarës, i njohur për damarët e theksuar gri mbi një sfond të bardhë të ndritshëm.",
+   "new": "Arabescato është një mermer i bardhë italian nga zona e Carrarës. Është i njohur për damarët e theksuar gri mbi një sfond të bardhë të ndritshëm."
+  },
+  {
+   "id": "YiqBbYBedzVEB0MCjvIf",
+   "name": "Baltic Brown",
+   "lang": "en",
+   "old": "Baltic Brown is a granite from Finland with round brown orbs surrounded by black and green crystals, a texture known as rapakivi.",
+   "new": "Baltic Brown is a granite from Finland with round brown orbs set in black and green crystals. This texture is known as rapakivi."
+  },
+  {
+   "id": "YiqBbYBedzVEB0MCjvIf",
+   "name": "Baltic Brown",
+   "lang": "fr",
+   "old": "Le Baltic Brown est un granit de Finlande aux orbes bruns ronds entourés de cristaux noirs et verts, une texture appelée rapakivi.",
+   "new": "Le Baltic Brown est un granit de Finlande aux orbes bruns ronds entourés de cristaux noirs et verts. Cette texture est appelée rapakivi."
+  },
+  {
+   "id": "YiqBbYBedzVEB0MCjvIf",
+   "name": "Baltic Brown",
+   "lang": "es",
+   "old": "El Baltic Brown es un granito de Finlandia con esferas marrones redondas rodeadas de cristales negros y verdes, una textura conocida como rapakivi.",
+   "new": "El Baltic Brown es un granito de Finlandia con esferas marrones redondas rodeadas de cristales negros y verdes. Esta textura se conoce como rapakivi."
+  },
+  {
+   "id": "YiqBbYBedzVEB0MCjvIf",
+   "name": "Baltic Brown",
+   "lang": "de",
+   "old": "Baltic Brown ist ein Granit aus Finnland mit runden braunen Kugeln, umgeben von schwarzen und grünen Kristallen, eine Struktur, die als Rapakivi bekannt ist.",
+   "new": "Baltic Brown ist ein Granit aus Finnland mit runden braunen Kugeln zwischen schwarzen und grünen Kristallen. Diese Struktur ist als Rapakivi bekannt."
+  },
+  {
+   "id": "YiqBbYBedzVEB0MCjvIf",
+   "name": "Baltic Brown",
+   "lang": "it",
+   "old": "Il Baltic Brown è un granito finlandese con sfere marroni rotonde circondate da cristalli neri e verdi, una tessitura detta rapakivi.",
+   "new": "Il Baltic Brown è un granito finlandese con sfere marroni rotonde circondate da cristalli neri e verdi. Questa tessitura è detta rapakivi."
+  },
+  {
+   "id": "YiqBbYBedzVEB0MCjvIf",
+   "name": "Baltic Brown",
+   "lang": "ro",
+   "old": "Baltic Brown este un granit din Finlanda cu sfere maro rotunde înconjurate de cristale negre și verzi, o textură numită rapakivi.",
+   "new": "Baltic Brown este un granit din Finlanda cu sfere maro rotunde înconjurate de cristale negre și verzi. Această textură se numește rapakivi."
+  },
+  {
+   "id": "YiqBbYBedzVEB0MCjvIf",
+   "name": "Baltic Brown",
+   "lang": "sq",
+   "old": "Baltic Brown është një granit nga Finlanda me rrathë të rrumbullakët kafe të rrethuar nga kristale të zeza dhe të gjelbra, një teksturë e njohur si rapakivi.",
+   "new": "Baltic Brown është një granit nga Finlanda me rrathë kafe të rrethuar nga kristale të zeza dhe të gjelbra. Kjo teksturë njihet si rapakivi."
+  },
+  {
+   "id": "cxKsObktUvIYuzAJtwOu",
+   "name": "Beige Sinai Pearl",
+   "lang": "sq",
+   "old": "Beige Sinai Pearl është një gur gëlqeror egjiptian në tone të çelëta bezhë, me sipërfaqe natyrore me motiv të lehtë.",
+   "new": "Beige Sinai Pearl është një gur gëlqeror egjiptian në tone të çelëta bezhë. Ka një sipërfaqe natyrore me motiv të lehtë."
+  },
+  {
+   "id": "QCNDYT5QF1GvIup3b6f1",
+   "name": "Black Aswan",
+   "lang": "fr",
+   "old": "Le Black Aswan est un granit égyptien de la région d'Assouan, la région qui fournissait le granit aux anciens Égyptiens.",
+   "new": "Le Black Aswan est un granit égyptien de la région d'Assouan. C'est la région qui fournissait le granit aux anciens Égyptiens."
+  },
+  {
+   "id": "QCNDYT5QF1GvIup3b6f1",
+   "name": "Black Aswan",
+   "lang": "sq",
+   "old": "Black Aswan është një granit egjiptian nga rajoni i Asuanit, zona që furnizonte me granit egjiptianët e lashtë.",
+   "new": "Black Aswan është një granit egjiptian nga rajoni i Asuanit. Kjo zonë furnizonte me granit egjiptianët e lashtë."
+  },
+  {
+   "id": "pDS5Do4WGtF2U8u8i3MI",
+   "name": "Breccia Daino",
+   "lang": "en",
+   "old": "Breccia Daino is an imported breccia marble, made of angular stone fragments naturally cemented together, which gives it a lively mosaic-like pattern.",
+   "new": "Breccia Daino is an imported breccia marble with a lively, mosaic-like pattern. It is made of angular stone fragments naturally cemented together."
+  },
+  {
+   "id": "pDS5Do4WGtF2U8u8i3MI",
+   "name": "Breccia Daino",
+   "lang": "fr",
+   "old": "Le Breccia Daino est un marbre brèche importé, formé de fragments de pierre anguleux naturellement cimentés, ce qui lui donne un dessin vivant semblable à une mosaïque.",
+   "new": "Le Breccia Daino est un marbre brèche importé au dessin vivant, semblable à une mosaïque. Il est formé de fragments de pierre anguleux naturellement cimentés."
+  },
+  {
+   "id": "pDS5Do4WGtF2U8u8i3MI",
+   "name": "Breccia Daino",
+   "lang": "es",
+   "old": "El Breccia Daino es un mármol brecha importado, formado por fragmentos angulosos de piedra cementados de forma natural, lo que le da un dibujo vivo similar a un mosaico.",
+   "new": "El Breccia Daino es un mármol brecha importado con un dibujo vivo, similar a un mosaico. Está formado por fragmentos angulosos de piedra cementados de forma natural."
+  },
+  {
+   "id": "pDS5Do4WGtF2U8u8i3MI",
+   "name": "Breccia Daino",
+   "lang": "de",
+   "old": "Breccia Daino ist ein importierter Brekzienmarmor aus kantigen Steinfragmenten, die auf natürliche Weise verkittet sind, was ihm eine lebhafte, mosaikartige Zeichnung verleiht.",
+   "new": "Breccia Daino ist ein importierter Brekzienmarmor mit lebhafter, mosaikartiger Zeichnung. Er besteht aus kantigen Steinfragmenten, die auf natürliche Weise verkittet sind."
+  },
+  {
+   "id": "pDS5Do4WGtF2U8u8i3MI",
+   "name": "Breccia Daino",
+   "lang": "it",
+   "old": "Il Breccia Daino è un marmo breccia importato, formato da frammenti di pietra spigolosi cementati naturalmente, che gli danno un disegno vivace simile a un mosaico.",
+   "new": "Il Breccia Daino è un marmo breccia importato dal disegno vivace, simile a un mosaico. È formato da frammenti di pietra spigolosi cementati naturalmente."
+  },
+  {
+   "id": "pDS5Do4WGtF2U8u8i3MI",
+   "name": "Breccia Daino",
+   "lang": "ro",
+   "old": "Breccia Daino este o marmură brecie importată, formată din fragmente unghiulare de piatră cimentate natural, ceea ce îi dă un model viu, asemănător unui mozaic.",
+   "new": "Breccia Daino este o marmură brecie importată cu un model viu, asemănător unui mozaic. Este formată din fragmente unghiulare de piatră cimentate natural."
+  },
+  {
+   "id": "pDS5Do4WGtF2U8u8i3MI",
+   "name": "Breccia Daino",
+   "lang": "sq",
+   "old": "Breccia Daino është një mermer brekçie i importuar, i përbërë nga copa guri këndore të çimentuara natyrshëm së bashku, gjë që i jep një motiv të gjallë si mozaik.",
+   "new": "Breccia Daino është një mermer brekçie i importuar me një motiv të gjallë si mozaik. Përbëhet nga copa guri këndore të çimentuara natyrshëm së bashku."
+  },
+  {
+   "id": "pDS5Do4WGtF2U8u8i3MI",
+   "name": "Breccia Daino",
+   "lang": "ru",
+   "old": "Брекчия Дайно — импортный мрамор-брекчия из угловатых обломков камня, естественно сцементированных между собой, что даёт живой мозаичный рисунок.",
+   "new": "Брекчия Дайно — импортный мрамор-брекчия с живым мозаичным рисунком. Он состоит из угловатых обломков камня, естественно сцементированных между собой."
+  },
+  {
+   "id": "79G2dgzYPka7UXR940jl",
+   "name": "Brown Qusair",
+   "lang": "fr",
+   "old": "Le Brown Qusair est un granit égyptien aux tons bruns, qui doit son nom à la région de Quseir sur la côte de la mer Rouge.",
+   "new": "Le Brown Qusair est un granit égyptien aux tons bruns. Il doit son nom à la région de Quseir, sur la côte de la mer Rouge."
+  },
+  {
+   "id": "79G2dgzYPka7UXR940jl",
+   "name": "Brown Qusair",
+   "lang": "es",
+   "old": "El Brown Qusair es un granito egipcio en tonos marrones, que debe su nombre a la zona de Quseir, en la costa del mar Rojo.",
+   "new": "El Brown Qusair es un granito egipcio en tonos marrones. Debe su nombre a la zona de Quseir, en la costa del mar Rojo."
+  },
+  {
+   "id": "79G2dgzYPka7UXR940jl",
+   "name": "Brown Qusair",
+   "lang": "it",
+   "old": "Il Brown Qusair è un granito egiziano dai toni marroni, che prende il nome dalla zona di Quseir sulla costa del Mar Rosso.",
+   "new": "Il Brown Qusair è un granito egiziano dai toni marroni. Prende il nome dalla zona di Quseir, sulla costa del Mar Rosso."
+  },
+  {
+   "id": "xQktFbHkD3Yc4l4qGomN",
+   "name": "Egyptian Alabaster",
+   "lang": "de",
+   "old": "Ägyptischer Alabaster ist ein durchscheinender, gebänderter Kalzitstein, der in Ägypten schon zur Zeit der Pharaonen bearbeitet wurde.",
+   "new": "Ägyptischer Alabaster ist ein durchscheinender, gebänderter Kalzitstein. In Ägypten wurde er schon zur Zeit der Pharaonen bearbeitet."
+  },
+  {
+   "id": "xQktFbHkD3Yc4l4qGomN",
+   "name": "Egyptian Alabaster",
+   "lang": "sq",
+   "old": "Egyptian Alabaster është një gur kalciti i tejdukshëm me shirita, që gdhendet në Egjipt që nga koha e faraonëve.",
+   "new": "Egyptian Alabaster është një gur kalciti i tejdukshëm me shirita. Në Egjipt gdhendet që nga koha e faraonëve."
+  },
+  {
+   "id": "lU0eYPb8uZ47ddNG31rv",
+   "name": "Egyptian Alabaster Lightened",
+   "lang": "de",
+   "old": "Ägyptischer Alabaster aufgehellt ist eine hellere Auswahl des ägyptischen Alabasters, eines durchscheinenden, gebänderten Kalzitsteins.",
+   "new": "Ägyptischer Alabaster aufgehellt ist eine hellere Auswahl des ägyptischen Alabasters. Er ist ein durchscheinender, gebänderter Kalzitstein."
+  },
+  {
+   "id": "lU0eYPb8uZ47ddNG31rv",
+   "name": "Egyptian Alabaster Lightened",
+   "lang": "sq",
+   "old": "Egyptian Alabaster Lightened është një përzgjedhje më e çelët e Alabastrit Egjiptian, një gur kalciti i tejdukshëm me shirita.",
+   "new": "Egyptian Alabaster Lightened është një përzgjedhje më e çelët e Alabastrit Egjiptian. Është një gur kalciti i tejdukshëm me shirita."
+  },
+  {
+   "id": "wKC8GEvZUATUJtgHwPKK",
+   "name": "Emperador",
+   "lang": "sq",
+   "old": "Emperador është një mermer kafe egjiptian me një rrjet damarësh më të çelët që përshkojnë një sfond të pasur në ngjyrë çokollate.",
+   "new": "Emperador është një mermer kafe egjiptian me damarë më të çelët. Damarët përshkojnë një sfond të pasur në ngjyrë çokollate."
+  },
+  {
+   "id": "5SyNawkPIC7JSJbo6nSs",
+   "name": "Emperador Medium",
+   "lang": "fr",
+   "old": "L'Emperador Medium est un marbre brun moyen aux fines veines plus claires, entre l'Emperador Light et l'Emperador Dark.",
+   "new": "L'Emperador Medium est un marbre brun moyen aux fines veines plus claires. Son ton se situe entre l'Emperador Light et l'Emperador Dark."
+  },
+  {
+   "id": "5SyNawkPIC7JSJbo6nSs",
+   "name": "Emperador Medium",
+   "lang": "es",
+   "old": "El Emperador Medium es un mármol marrón medio con finas vetas más claras, de tono intermedio entre el Emperador Light y el Emperador Dark.",
+   "new": "El Emperador Medium es un mármol marrón medio con finas vetas más claras. Su tono es intermedio entre el Emperador Light y el Emperador Dark."
+  },
+  {
+   "id": "5SyNawkPIC7JSJbo6nSs",
+   "name": "Emperador Medium",
+   "lang": "de",
+   "old": "Emperador Medium ist ein mittelbrauner Marmor mit feinen helleren Adern, im Farbton zwischen Emperador Light und Emperador Dark.",
+   "new": "Emperador Medium ist ein mittelbrauner Marmor mit feinen helleren Adern. Sein Farbton liegt zwischen Emperador Light und Emperador Dark."
+  },
+  {
+   "id": "5SyNawkPIC7JSJbo6nSs",
+   "name": "Emperador Medium",
+   "lang": "it",
+   "old": "L'Emperador Medium è un marmo marrone medio con sottili venature più chiare, di tono intermedio tra l'Emperador Light e l'Emperador Dark.",
+   "new": "L'Emperador Medium è un marmo marrone medio con sottili venature più chiare. Il suo tono è intermedio tra l'Emperador Light e l'Emperador Dark."
+  },
+  {
+   "id": "5SyNawkPIC7JSJbo6nSs",
+   "name": "Emperador Medium",
+   "lang": "ro",
+   "old": "Emperador Medium este o marmură maro mediu cu vene fine mai deschise, cu un ton între Emperador Light și Emperador Dark.",
+   "new": "Emperador Medium este o marmură maro mediu cu vene fine mai deschise. Tonul său este între Emperador Light și Emperador Dark."
+  },
+  {
+   "id": "5SyNawkPIC7JSJbo6nSs",
+   "name": "Emperador Medium",
+   "lang": "sq",
+   "old": "Emperador Medium është një mermer kafe i mesëm me damarë të imët më të çelët, me ton midis Emperador Light dhe Emperador Dark.",
+   "new": "Emperador Medium është një mermer kafe i mesëm me damarë të imët më të çelët. Toni i tij është midis Emperador Light dhe Emperador Dark."
+  },
+  {
+   "id": "5SyNawkPIC7JSJbo6nSs",
+   "name": "Emperador Medium",
+   "lang": "ru",
+   "old": "Эмперадор Медиум — средне-коричневый мрамор с тонкими более светлыми прожилками, по тону между Эмперадор Лайт и Эмперадор Дарк.",
+   "new": "Эмперадор Медиум — средне-коричневый мрамор с тонкими более светлыми прожилками. По тону он находится между Эмперадор Лайт и Эмперадор Дарк."
+  },
+  {
+   "id": "Dc5KJZ21fyjFXzKbP7XN",
+   "name": "Fantazia Sunny",
+   "lang": "de",
+   "old": "Fantazia Sunny ist ein ägyptischer Kalkstein aus der Sunny-Familie mit warmem Beigegrund und lebhafter, abwechslungsreicher Zeichnung.",
+   "new": "Fantazia Sunny ist ein ägyptischer Kalkstein aus der Sunny-Familie. Er hat einen warmen Beigegrund und eine lebhafte, abwechslungsreiche Zeichnung."
+  },
+  {
+   "id": "Dc5KJZ21fyjFXzKbP7XN",
+   "name": "Fantazia Sunny",
+   "lang": "sq",
+   "old": "Fantazia Sunny është një gur gëlqeror egjiptian nga familja Sunny, me sfond të ngrohtë bezhë dhe motiv të gjallë e të larmishëm.",
+   "new": "Fantazia Sunny është një gur gëlqeror egjiptian nga familja Sunny. Ka sfond të ngrohtë bezhë dhe motiv të gjallë e të larmishëm."
+  },
+  {
+   "id": "w465XVawSjgTvlmoH9LG",
+   "name": "Fantazia Sylvia",
+   "lang": "de",
+   "old": "Fantazia Sylvia ist ein ägyptischer Kalkstein aus der Silvia-Familie mit beigem Grund und abwechslungsreicher, natürlicher Zeichnung.",
+   "new": "Fantazia Sylvia ist ein ägyptischer Kalkstein aus der Silvia-Familie. Er hat einen beigen Grund und eine abwechslungsreiche, natürliche Zeichnung."
+  },
+  {
+   "id": "w465XVawSjgTvlmoH9LG",
+   "name": "Fantazia Sylvia",
+   "lang": "sq",
+   "old": "Fantazia Sylvia është një gur gëlqeror egjiptian nga familja Silvia, me sfond bezhë dhe motiv natyror të larmishëm.",
+   "new": "Fantazia Sylvia është një gur gëlqeror egjiptian nga familja Silvia. Ka sfond bezhë dhe motiv natyror të larmishëm."
+  },
+  {
+   "id": "SYpeLb5o5EOaO0Gd86gN",
+   "name": "Galala Extra",
+   "lang": "en",
+   "old": "Galala Extra is the top selection of Galala limestone, chosen for the most uniform cream-beige colour and the cleanest surface with very few veins or spots.",
+   "new": "Galala Extra is the top selection of Galala limestone. It is chosen for the most uniform cream-beige colour and the cleanest surface, with very few veins or spots."
+  },
+  {
+   "id": "SYpeLb5o5EOaO0Gd86gN",
+   "name": "Galala Extra",
+   "lang": "ar",
+   "old": "جلالة إكسترا هو أعلى فرز من حجر الجلالة الجيري، يُختار لأكثر الألوان البيج الكريمية تجانسًا ولأنظف سطح بأقل عروق أو بقع.",
+   "new": "جلالة إكسترا هو أعلى فرز من حجر الجلالة الجيري. ويُختار لأكثر الألوان البيج الكريمية تجانسًا ولأنظف سطح بأقل عروق أو بقع."
+  },
+  {
+   "id": "SYpeLb5o5EOaO0Gd86gN",
+   "name": "Galala Extra",
+   "lang": "fr",
+   "old": "Le Galala Extra est le premier choix du calcaire Galala, sélectionné pour la couleur beige crème la plus uniforme et la surface la plus nette, avec très peu de veines ou de taches.",
+   "new": "Le Galala Extra est le premier choix du calcaire Galala. Il est sélectionné pour la couleur beige crème la plus uniforme et la surface la plus nette, avec très peu de veines ou de taches."
+  },
+  {
+   "id": "SYpeLb5o5EOaO0Gd86gN",
+   "name": "Galala Extra",
+   "lang": "es",
+   "old": "El Galala Extra es la selección superior de la caliza Galala, elegida por su color beige crema más uniforme y la superficie más limpia, con muy pocas vetas o manchas.",
+   "new": "El Galala Extra es la selección superior de la caliza Galala. Se elige por su color beige crema más uniforme y la superficie más limpia, con muy pocas vetas o manchas."
+  },
+  {
+   "id": "SYpeLb5o5EOaO0Gd86gN",
+   "name": "Galala Extra",
+   "lang": "de",
+   "old": "Galala Extra ist die beste Auswahl des Galala-Kalksteins, ausgewählt nach der gleichmäßigsten creme-beigen Farbe und der saubersten Oberfläche mit sehr wenigen Adern oder Flecken.",
+   "new": "Galala Extra ist die beste Auswahl des Galala-Kalksteins. Sie wird nach der gleichmäßigsten creme-beigen Farbe und der saubersten Oberfläche mit sehr wenigen Adern oder Flecken ausgewählt."
+  },
+  {
+   "id": "SYpeLb5o5EOaO0Gd86gN",
+   "name": "Galala Extra",
+   "lang": "it",
+   "old": "Il Galala Extra è la scelta migliore del calcare Galala, selezionato per il colore beige crema più uniforme e la superficie più pulita, con pochissime venature o macchie.",
+   "new": "Il Galala Extra è la scelta migliore del calcare Galala. È selezionato per il colore beige crema più uniforme e la superficie più pulita, con pochissime venature o macchie."
+  },
+  {
+   "id": "SYpeLb5o5EOaO0Gd86gN",
+   "name": "Galala Extra",
+   "lang": "ro",
+   "old": "Galala Extra este cea mai bună selecție a calcarului Galala, aleasă pentru culoarea bej-crem cea mai uniformă și suprafața cea mai curată, cu foarte puține vene sau pete.",
+   "new": "Galala Extra este cea mai bună selecție a calcarului Galala. Este aleasă pentru culoarea bej-crem cea mai uniformă și suprafața cea mai curată, cu foarte puține vene sau pete."
+  },
+  {
+   "id": "SYpeLb5o5EOaO0Gd86gN",
+   "name": "Galala Extra",
+   "lang": "sq",
+   "old": "Galala Extra është përzgjedhja më e lartë e gurit gëlqeror Galala, e zgjedhur për ngjyrën krem-bezhë më të njëtrajtshme dhe sipërfaqen më të pastër me shumë pak damarë ose njolla.",
+   "new": "Galala Extra është përzgjedhja më e lartë e gurit gëlqeror Galala. Zgjidhet për ngjyrën krem-bezhë më të njëtrajtshme dhe sipërfaqen më të pastër, me shumë pak damarë ose njolla."
+  },
+  {
+   "id": "SYpeLb5o5EOaO0Gd86gN",
+   "name": "Galala Extra",
+   "lang": "ru",
+   "old": "Галала Экстра — высший сорт известняка Галала, отобранный по самому равномерному кремово-бежевому цвету и самой чистой поверхности почти без прожилок и пятен.",
+   "new": "Галала Экстра — высший сорт известняка Галала. Его отбирают по самому равномерному кремово-бежевому цвету и самой чистой поверхности почти без прожилок и пятен."
+  },
+  {
+   "id": "Q24OUqIBQofL3ThFvQXE",
+   "name": "Kashmir Gold",
+   "lang": "it",
+   "old": "Il Kashmir Gold è un granito dell'India meridionale con fondo beige dorato e piccole puntinature granata color bordeaux.",
+   "new": "Il Kashmir Gold è un granito dell'India meridionale con fondo beige dorato. Ha piccole puntinature granata color bordeaux."
+  },
+  {
+   "id": "Q24OUqIBQofL3ThFvQXE",
+   "name": "Kashmir Gold",
+   "lang": "sq",
+   "old": "Kashmir Gold është një granit nga India Jugore me sfond të artë-bezhë dhe pika të vogla granati në ngjyrë bordo.",
+   "new": "Kashmir Gold është një granit nga India Jugore me sfond të artë-bezhë. Ka pika të vogla granati në ngjyrë bordo."
+  },
+  {
+   "id": "paDpFtp5SYhnKocq5nuR",
+   "name": "Kashmir White",
+   "lang": "fr",
+   "old": "Le Kashmir White est un granit du sud de l'Inde au fond blanc-gris avec de petits grenats bordeaux et des marques grises.",
+   "new": "Le Kashmir White est un granit du sud de l'Inde au fond blanc-gris. Il présente de petits grenats bordeaux et des marques grises."
+  },
+  {
+   "id": "paDpFtp5SYhnKocq5nuR",
+   "name": "Kashmir White",
+   "lang": "es",
+   "old": "El Kashmir White es un granito del sur de la India con fondo blanco grisáceo, pequeñas motas granate de color burdeos y marcas grises.",
+   "new": "El Kashmir White es un granito del sur de la India con fondo blanco grisáceo. Tiene pequeñas motas granate de color burdeos y marcas grises."
+  },
+  {
+   "id": "paDpFtp5SYhnKocq5nuR",
+   "name": "Kashmir White",
+   "lang": "de",
+   "old": "Kashmir White ist ein Granit aus Südindien mit weißgrauem Grund, kleinen burgunderroten Granatsprenkeln und grauen Zeichnungen.",
+   "new": "Kashmir White ist ein Granit aus Südindien mit weißgrauem Grund. Er zeigt kleine burgunderrote Granatsprenkel und graue Zeichnungen."
+  },
+  {
+   "id": "paDpFtp5SYhnKocq5nuR",
+   "name": "Kashmir White",
+   "lang": "it",
+   "old": "Il Kashmir White è un granito dell'India meridionale con fondo bianco-grigio, piccole puntinature granata color bordeaux e segni grigi.",
+   "new": "Il Kashmir White è un granito dell'India meridionale con fondo bianco-grigio. Presenta piccole puntinature granata color bordeaux e segni grigi."
+  },
+  {
+   "id": "paDpFtp5SYhnKocq5nuR",
+   "name": "Kashmir White",
+   "lang": "sq",
+   "old": "Kashmir White është një granit nga India Jugore me sfond të bardhë-gri, pika të vogla granati në ngjyrë bordo dhe shenja gri.",
+   "new": "Kashmir White është një granit nga India Jugore me sfond të bardhë-gri. Ka pika të vogla granati në ngjyrë bordo dhe shenja gri."
+  },
+  {
+   "id": "NMI3QptLxwxSxdcUwDbX",
+   "name": "Katrina",
+   "lang": "sq",
+   "old": "Katrina është një gur gëlqeror egjiptian në tone të ngrohta bezhë-të verdha, me sipërfaqe natyrore me motiv të lehtë.",
+   "new": "Katrina është një gur gëlqeror egjiptian në tone të ngrohta bezhë-të verdha. Ka një sipërfaqe natyrore me motiv të lehtë."
+  },
+  {
+   "id": "QP1aUkOd8muPbTWfkEY8",
+   "name": "Labrador Blue Pearl",
+   "lang": "fr",
+   "old": "Le Labrador Blue Pearl est une pierre du sud de la Norvège, connue pour ses cristaux bleu argenté qui scintillent à la lumière.",
+   "new": "Le Labrador Blue Pearl est une pierre du sud de la Norvège. Il est connu pour ses cristaux bleu argenté qui scintillent à la lumière."
+  },
+  {
+   "id": "QP1aUkOd8muPbTWfkEY8",
+   "name": "Labrador Blue Pearl",
+   "lang": "es",
+   "old": "El Labrador Blue Pearl es una piedra del sur de Noruega, conocida por sus cristales azul plateado que brillan con la luz.",
+   "new": "El Labrador Blue Pearl es una piedra del sur de Noruega. Es conocido por sus cristales azul plateado que brillan con la luz."
+  },
+  {
+   "id": "QP1aUkOd8muPbTWfkEY8",
+   "name": "Labrador Blue Pearl",
+   "lang": "it",
+   "old": "Il Labrador Blue Pearl è una pietra della Norvegia meridionale, nota per i suoi cristalli blu argento che scintillano alla luce.",
+   "new": "Il Labrador Blue Pearl è una pietra della Norvegia meridionale. È noto per i suoi cristalli blu argento che scintillano alla luce."
+  },
+  {
+   "id": "QP1aUkOd8muPbTWfkEY8",
+   "name": "Labrador Blue Pearl",
+   "lang": "ro",
+   "old": "Labrador Blue Pearl este o piatră din sudul Norvegiei, cunoscută pentru cristalele sale albastru-argintii care sclipesc în lumină.",
+   "new": "Labrador Blue Pearl este o piatră din sudul Norvegiei. Este cunoscută pentru cristalele sale albastru-argintii care sclipesc în lumină."
+  },
+  {
+   "id": "QP1aUkOd8muPbTWfkEY8",
+   "name": "Labrador Blue Pearl",
+   "lang": "sq",
+   "old": "Labrador Blue Pearl është një gur nga Norvegjia jugore, i njohur për kristalet e tij blu-argjendi që vezullojnë në dritë.",
+   "new": "Labrador Blue Pearl është një gur nga Norvegjia jugore. Njihet për kristalet e tij blu-argjendi që vezullojnë në dritë."
+  },
+  {
+   "id": "g0416JqQmKxgkqESno8I",
+   "name": "Melly Grey",
+   "lang": "fr",
+   "old": "Le Melly Grey est l'un des rares calcaires gris extraits en Égypte, au ton gris froid avec des marques naturelles.",
+   "new": "Le Melly Grey est l'un des rares calcaires gris extraits en Égypte. Il a un ton gris froid avec des marques naturelles."
+  },
+  {
+   "id": "g0416JqQmKxgkqESno8I",
+   "name": "Melly Grey",
+   "lang": "de",
+   "old": "Melly Grey ist einer der wenigen grauen Kalksteine, die in Ägypten abgebaut werden, mit kühlem Grauton und natürlichen Zeichnungen.",
+   "new": "Melly Grey ist einer der wenigen grauen Kalksteine, die in Ägypten abgebaut werden. Er hat einen kühlen Grauton und natürliche Zeichnungen."
+  },
+  {
+   "id": "g0416JqQmKxgkqESno8I",
+   "name": "Melly Grey",
+   "lang": "sq",
+   "old": "Melly Grey është një nga gurët e pakët gëlqerorë gri që nxirren në Egjipt, me ton të ftohtë gri dhe shenja natyrore.",
+   "new": "Melly Grey është një nga gurët e pakët gëlqerorë gri që nxirren në Egjipt. Ka ton të ftohtë gri dhe shenja natyrore."
+  },
+  {
+   "id": "Mhwk69rWjV5UxVZlINIe",
+   "name": "Panda White",
+   "lang": "fr",
+   "old": "Le Panda White est un marbre de Chine au fond blanc et aux veines noires marquées, qui lui donnent un aspect graphique et spectaculaire.",
+   "new": "Le Panda White est un marbre de Chine au fond blanc et aux veines noires marquées. Elles lui donnent un aspect graphique et spectaculaire."
+  },
+  {
+   "id": "Mhwk69rWjV5UxVZlINIe",
+   "name": "Panda White",
+   "lang": "es",
+   "old": "El Panda White es un mármol de China con fondo blanco y marcadas vetas negras que le dan un aspecto gráfico y espectacular.",
+   "new": "El Panda White es un mármol de China con fondo blanco y marcadas vetas negras. Estas le dan un aspecto gráfico y espectacular."
+  },
+  {
+   "id": "Mhwk69rWjV5UxVZlINIe",
+   "name": "Panda White",
+   "lang": "de",
+   "old": "Panda White ist ein Marmor aus China mit weißem Grund und kräftigen schwarzen Adern, die ihm einen dramatischen, grafischen Look verleihen.",
+   "new": "Panda White ist ein Marmor aus China mit weißem Grund und kräftigen schwarzen Adern. Sie verleihen ihm einen dramatischen, grafischen Look."
+  },
+  {
+   "id": "Mhwk69rWjV5UxVZlINIe",
+   "name": "Panda White",
+   "lang": "it",
+   "old": "Il Panda White è un marmo cinese con fondo bianco e decise venature nere, che gli danno un aspetto grafico e spettacolare.",
+   "new": "Il Panda White è un marmo cinese con fondo bianco e decise venature nere. Gli danno un aspetto grafico e spettacolare."
+  },
+  {
+   "id": "Mhwk69rWjV5UxVZlINIe",
+   "name": "Panda White",
+   "lang": "sq",
+   "old": "Panda White është një mermer nga Kina me sfond të bardhë dhe damarë të theksuar të zinj, që i japin një pamje dramatike e grafike.",
+   "new": "Panda White është një mermer nga Kina me sfond të bardhë dhe damarë të theksuar të zinj. Ata i japin një pamje dramatike e grafike."
+  },
+  {
+   "id": "Mfpf5MmfEcXjtftgxTn6",
+   "name": "Red Aswan",
+   "lang": "ar",
+   "old": "أحمر أسوان هو الجرانيت الوردي المائل للأحمر الشهير من أسوان، وهو الحجر نفسه الذي استخدمه المصريون القدماء في المسلات والتماثيل.",
+   "new": "أحمر أسوان هو الجرانيت الوردي المائل للأحمر الشهير من أسوان. وهو الحجر نفسه الذي استخدمه المصريون القدماء في المسلات والتماثيل."
+  },
+  {
+   "id": "Mfpf5MmfEcXjtftgxTn6",
+   "name": "Red Aswan",
+   "lang": "fr",
+   "old": "Le Red Aswan est le célèbre granit rose-rouge d'Assouan, la pierre même que les anciens Égyptiens utilisaient pour les obélisques et les statues.",
+   "new": "Le Red Aswan est le célèbre granit rose-rouge d'Assouan. C'est la pierre même que les anciens Égyptiens utilisaient pour les obélisques et les statues."
+  },
+  {
+   "id": "Mfpf5MmfEcXjtftgxTn6",
+   "name": "Red Aswan",
+   "lang": "es",
+   "old": "El Red Aswan es el famoso granito rosa rojizo de Asuán, la misma piedra que los antiguos egipcios usaron para obeliscos y estatuas.",
+   "new": "El Red Aswan es el famoso granito rosa rojizo de Asuán. Es la misma piedra que los antiguos egipcios usaron para obeliscos y estatuas."
+  },
+  {
+   "id": "Mfpf5MmfEcXjtftgxTn6",
+   "name": "Red Aswan",
+   "lang": "de",
+   "old": "Red Aswan ist der berühmte rosarote Granit aus Assuan, derselbe Stein, den die alten Ägypter für Obelisken und Statuen verwendeten.",
+   "new": "Red Aswan ist der berühmte rosarote Granit aus Assuan. Es ist derselbe Stein, den die alten Ägypter für Obelisken und Statuen verwendeten."
+  },
+  {
+   "id": "Mfpf5MmfEcXjtftgxTn6",
+   "name": "Red Aswan",
+   "lang": "it",
+   "old": "Il Red Aswan è il famoso granito rosa-rosso di Assuan, la stessa pietra usata dagli antichi Egizi per obelischi e statue.",
+   "new": "Il Red Aswan è il famoso granito rosa-rosso di Assuan. È la stessa pietra usata dagli antichi Egizi per obelischi e statue."
+  },
+  {
+   "id": "Mfpf5MmfEcXjtftgxTn6",
+   "name": "Red Aswan",
+   "lang": "ro",
+   "old": "Red Aswan este celebrul granit roz-roșu din Aswan, aceeași piatră pe care vechii egipteni au folosit-o pentru obeliscuri și statui.",
+   "new": "Red Aswan este celebrul granit roz-roșu din Aswan. Este aceeași piatră pe care vechii egipteni au folosit-o pentru obeliscuri și statui."
+  },
+  {
+   "id": "Mfpf5MmfEcXjtftgxTn6",
+   "name": "Red Aswan",
+   "lang": "sq",
+   "old": "Red Aswan është graniti i famshëm rozë-i kuq i Asuanit, i njëjti gur që egjiptianët e lashtë përdornin për obeliskë dhe statuja.",
+   "new": "Red Aswan është graniti i famshëm rozë-i kuq i Asuanit. Është i njëjti gur që egjiptianët e lashtë përdornin për obeliskë dhe statuja."
+  },
+  {
+   "id": "Mfpf5MmfEcXjtftgxTn6",
+   "name": "Red Aswan",
+   "lang": "ru",
+   "old": "Ред Асуан — знаменитый розово-красный гранит Асуана, тот самый камень, из которого древние египтяне делали обелиски и статуи.",
+   "new": "Ред Асуан — знаменитый розово-красный гранит Асуана. Это тот самый камень, из которого древние египтяне делали обелиски и статуи."
+  },
+  {
+   "id": "H2k1pG0iXqRgm9SRE5Cs",
+   "name": "Sunny Dark",
+   "lang": "sq",
+   "old": "Sunny Dark është përzgjedhja më e errët e gurit gëlqeror Sunny, një nga gurët gëlqerorë egjiptianë më të përdorur.",
+   "new": "Sunny Dark është përzgjedhja më e errët e gurit gëlqeror Sunny. Sunny është një nga gurët gëlqerorë egjiptianë më të përdorur."
+  },
+  {
+   "id": "t9yOcRidgp4tnqMTmmdQ",
+   "name": "Sunny Light",
+   "lang": "sq",
+   "old": "Sunny Light është përzgjedhja më e çelët e gurit gëlqeror Sunny, një nga gurët gëlqerorë egjiptianë më të përdorur.",
+   "new": "Sunny Light është përzgjedhja më e çelët e gurit gëlqeror Sunny. Sunny është një nga gurët gëlqerorë egjiptianë më të përdorur."
+  },
+  {
+   "id": "PY8j6Viv9HJndoMWxkYI",
+   "name": "Travertine Beige",
+   "lang": "fr",
+   "old": "Le Travertin Beige est un travertin naturel aux tons beige chaud, avec les petits trous naturels typiques de cette pierre.",
+   "new": "Le Travertin Beige est un travertin naturel aux tons beige chaud. Il présente les petits trous naturels typiques de cette pierre."
+  },
+  {
+   "id": "PY8j6Viv9HJndoMWxkYI",
+   "name": "Travertine Beige",
+   "lang": "es",
+   "old": "El Travertino Beige es un travertino natural en cálidos tonos beige, con los pequeños poros naturales típicos de esta piedra.",
+   "new": "El Travertino Beige es un travertino natural en cálidos tonos beige. Tiene los pequeños poros naturales típicos de esta piedra."
+  },
+  {
+   "id": "PY8j6Viv9HJndoMWxkYI",
+   "name": "Travertine Beige",
+   "lang": "de",
+   "old": "Travertin Beige ist ein natürlicher Travertin in warmen Beigetönen mit den kleinen natürlichen Poren, die für diesen Stein typisch sind.",
+   "new": "Travertin Beige ist ein natürlicher Travertin in warmen Beigetönen. Er hat die kleinen natürlichen Poren, die für diesen Stein typisch sind."
+  },
+  {
+   "id": "PY8j6Viv9HJndoMWxkYI",
+   "name": "Travertine Beige",
+   "lang": "it",
+   "old": "Il Travertino Beige è un travertino naturale dai caldi toni beige, con i piccoli fori naturali tipici di questa pietra.",
+   "new": "Il Travertino Beige è un travertino naturale dai caldi toni beige. Ha i piccoli fori naturali tipici di questa pietra."
+  },
+  {
+   "id": "PY8j6Viv9HJndoMWxkYI",
+   "name": "Travertine Beige",
+   "lang": "sq",
+   "old": "Travertine Beige është një travertin natyror në tone të ngrohta bezhë, me vrimat e vogla natyrore tipike për këtë gur.",
+   "new": "Travertine Beige është një travertin natyror në tone të ngrohta bezhë. Ka vrimat e vogla natyrore tipike për këtë gur."
+  },
+  {
+   "id": "akYko77YQC6paf9moHy7",
+   "name": "Turkish Carrara",
+   "lang": "it",
+   "old": "Il Carrara turco è un marmo bianco della Turchia con morbide venature grigie, simile nell'aspetto al Carrara italiano.",
+   "new": "Il Carrara turco è un marmo bianco della Turchia con morbide venature grigie. Nell'aspetto è simile al Carrara italiano."
+  },
+  {
+   "id": "akYko77YQC6paf9moHy7",
+   "name": "Turkish Carrara",
+   "lang": "sq",
+   "old": "Turkish Carrara është një mermer i bardhë nga Turqia me damarë të butë gri, i ngjashëm në pamje me Carrarën italiane.",
+   "new": "Turkish Carrara është një mermer i bardhë nga Turqia me damarë të butë gri. Në pamje është i ngjashëm me Carrarën italiane."
+  }
+ ]
+}
