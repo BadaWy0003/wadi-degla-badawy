@@ -74,9 +74,12 @@ const extra = (model) => (model.startsWith('openai/gpt-oss') ? { reasoning_effor
 
 // One answer. body: { messages, tools?, temperature?, max_tokens? }.
 // Returns { message, model } (message = the OpenAI-style assistant message).
-async function chat(body) {
+// opts.models: only these models (best first; translate.service.js uses the strongest only);
+// opts.timeoutMs: a longer wait for long answers.
+async function chat(body, opts = {}) {
   if (!configured()) throw new GroqUnavailable('not configured');
-  const list = await models();
+  const all = await models();
+  const list = opts.models ? all.filter((m) => opts.models.includes(m)) : all;
   let lastError = 'no model available';
   // the models are tried one after the other, on purpose (the first that answers wins)
   /* eslint-disable no-await-in-loop, no-continue, no-restricted-syntax */
@@ -88,7 +91,7 @@ async function chat(body) {
         method: 'POST',
         headers: headers(),
         body: JSON.stringify({ model, ...body, ...extra(model) }),
-        signal: AbortSignal.timeout(25000),
+        signal: AbortSignal.timeout(opts.timeoutMs || 25000),
       });
     } catch (e) {
       lastError = `${model}: ${e.name === 'TimeoutError' ? 'timeout' : 'network error'}`;

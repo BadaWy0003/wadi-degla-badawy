@@ -28,4 +28,5 @@ module.exports = (app) => {
   app.use('/api/overview', OverviewRouter);
   app.use('/api/send-email', require('../routes/sendEmail'));
   app.use('/api/chat', require('../routes/chat.route'));
+  app.use('/api/guides', require('../routes/guides.route'));
 };
