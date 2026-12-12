@@ -28,6 +28,7 @@ import {
   MarkEmailUnreadOutlined,
   WebOutlined,
   NewspaperOutlined,
+  MenuBookOutlined,
   ApartmentOutlined,
   AdminPanelSettingsOutlined,
   StorefrontOutlined,
@@ -73,7 +74,7 @@ export default function Layout() {
     return () => window.removeEventListener('wd:enquiries-changed', load);
   }, [isAdmin, location.pathname]);
 
-  // Enquiries, Website, News and Projects: Admins and Owners only (the server enforces the same rule)
+  // Enquiries, Website, Stone guides, News and Projects: Admins and Owners only (the server enforces the same rule)
   const groups = [
     { items: [{ text: 'Dashboard', icon: <SpaceDashboardOutlined />, path: '/' }] },
     {
@@ -87,6 +88,7 @@ export default function Layout() {
       title: 'Website',
       items: [
         { text: 'Pages & texts', icon: <WebOutlined />, path: '/website' },
+        { text: 'Stone guides', icon: <MenuBookOutlined />, path: '/guides' },
         { text: 'News', icon: <NewspaperOutlined />, path: '/news' },
         { text: 'Projects', icon: <ApartmentOutlined />, path: '/projects' },
       ],

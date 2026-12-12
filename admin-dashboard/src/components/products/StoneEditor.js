@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useState } from 'react';
+import StoneGuideTab, { stoneGuideFromServer } from '../guides/StoneGuideTab';
 import {
   Alert,
   Autocomplete,
@@ -69,6 +70,10 @@ export default function StoneEditor({ open, stone, onClose, onSaved, allStones }
   const [details, setDetails] = useState(EMPTY_DETAILS);
   const [savedDetails, setSavedDetails] = useState(EMPTY_DETAILS);
   const [translated, setTranslated] = useState(0);
+  // the long "Stone guide" on the stone page (server /api/guides/admin/stones/:id)
+  const [guide, setGuide] = useState(stoneGuideFromServer(null));
+  const [savedGuide, setSavedGuide] = useState(stoneGuideFromServer(null));
+  const [guideVersion, setGuideVersion] = useState(0);
   const [stoneId, setStoneId] = useState(stone?.id || null);
   const [loading, setLoading] = useState(false);
   const countryOptions = useMemo(
@@ -101,16 +106,21 @@ export default function StoneEditor({ open, stone, onClose, onSaved, allStones }
     setDetails(EMPTY_DETAILS);
     setSavedDetails(EMPTY_DETAILS);
     setTranslated(0);
+    setGuide(stoneGuideFromServer(null));
+    setSavedGuide(stoneGuideFromServer(null));
     setStoneId(stone?.id || null);
     if (!stone) return;
     setLoading(true);
-    apiClient
-      .get(`/api/storage/admin/details/${stone.id}`)
-      .then(({ data: res }) => {
+    Promise.all([apiClient.get(`/api/storage/admin/details/${stone.id}`), apiClient.get(`/api/guides/admin/stones/${stone.id}`)])
+      .then(([{ data: res }, { data: g }]) => {
         const d = detailsFromServer(res.data, stone.type);
         setDetails(d);
         setSavedDetails(d);
         setTranslated(OTHER_LANGS.filter(l => res.data?.description?.[l]).length);
+        const sg = stoneGuideFromServer(g.data);
+        setGuide(sg);
+        setSavedGuide(sg);
+        setGuideVersion(v => v + 1);
       })
       .catch(() => setError('The description and specifications could not be loaded. Close and open the stone again.'))
       .finally(() => setLoading(false));
@@ -118,7 +128,8 @@ export default function StoneEditor({ open, stone, onClose, onSaved, allStones }
 
   const basicsChanged = !same(basics, savedBasics);
   const detailsChanged = !same(details, savedDetails);
-  const changed = basicsChanged || detailsChanged;
+  const guideChanged = !same(guide, savedGuide);
+  const changed = basicsChanged || detailsChanged || guideChanged;
   const englishChanged = translated > 0 && details.description.en.trim() !== savedDetails.description.en.trim();
 
   const nameTaken = useMemo(() => {
@@ -192,6 +203,13 @@ export default function StoneEditor({ open, stone, onClose, onSaved, allStones }
         setSavedDetails(d);
         setTranslated(OTHER_LANGS.filter(l => res.data?.description?.[l]).length);
       }
+      if (guideChanged && id) {
+        const { data: g } = await apiClient.put(`/api/guides/admin/stones/${id}`, { texts: guide });
+        const sg = stoneGuideFromServer(g.data);
+        setGuide(sg);
+        setSavedGuide(sg);
+        setGuideVersion(v => v + 1);
+      }
       // the saved photos now have links: reload the stone so a second Save doesn't upload again
       const { data: all } = await apiClient.get('/api/storage/admin/all');
       const fresh = (all.data || []).find(s => s.id === id);
@@ -253,6 +271,7 @@ export default function StoneEditor({ open, stone, onClose, onSaved, allStones }
         <Tab label="Photos" value="photos" />
         <Tab label="Description" value="text" />
         <Tab label={phone ? 'Specs & uses' : 'Specifications & uses'} value="specs" />
+        <Tab label="Stone guide" value="guide" />
       </Tabs>
 
       <DialogContent sx={{ px: { xs: 2, sm: 3 }, py: 3 }}>
@@ -364,6 +383,19 @@ export default function StoneEditor({ open, stone, onClose, onSaved, allStones }
               ))}
             </Grid>
           </Box>
+        )}
+
+        {tab === 'guide' && !loading && (
+          <StoneGuideTab
+            stoneId={stoneId}
+            stoneName={basics.name}
+            finishNames={[...new Set(basics.finishes.map(f => f.finish).filter(f => f && !/mockup/i.test(f)))]}
+            guide={guide}
+            savedEn={savedGuide.en}
+            onChange={setGuide}
+            saved={!guideChanged}
+            version={guideVersion}
+          />
         )}
 
         {tab === 'specs' && !loading && (
