@@ -348,5 +348,12 @@
         "a": "Kontaktieren Sie unser Vertriebsteam mit Stein, Mengen und Bestimmungsort, oder fordern Sie auf der Seite eines Steins ein Muster an."
       }
     ]
+  },
+  "stoneGuide": {
+    "onThisPage": "Auf dieser Seite",
+    "deepEyebrow": "Steinratgeber",
+    "finishesTitle": "Oberflächen von {{name}} und wo man sie einsetzt",
+    "finishesIntro": "{{name}} wird in unseren eigenen Werken geschnitten und bearbeitet. Das sind die Oberflächen, in denen wir ihn liefern, jede am echten Stein gezeigt.",
+    "faqTitle": "Fragen zu {{name}}"
   }
 }

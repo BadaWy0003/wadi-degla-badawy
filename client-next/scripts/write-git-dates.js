@@ -72,7 +72,7 @@ const sectionDates = (file) => {
   return dates;
 };
 const sections = {};
-for (const dir of ['translations', 'content/topics', 'content/stones']) {
+for (const dir of ['translations', 'content/topics']) {
   for (const f of fs.readdirSync(path.join(ROOT, dir)).filter((n) => n.endsWith('.json'))) {
     sections[`${dir}/${f}`] = sectionDates(`${dir}/${f}`);
   }

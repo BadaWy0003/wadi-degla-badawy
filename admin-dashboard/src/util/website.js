@@ -194,7 +194,7 @@ export const nameNewItems = (fields, values) => {
     const items = out[fieldId(f)] || [];
     const named = [];
     for (const it of items) {
-      if (it.id.startsWith('new-')) named.push({ ...it, id: newItemId(it[f.titleField], [...items.map(x => x.id), ...named.map(x => x.id)]) });
+      if (it.id.startsWith('new-')) named.push({ ...it, id: newItemId(typeof it[f.titleField] === 'object' ? it[f.titleField]?.en : it[f.titleField], [...items.map(x => x.id), ...named.map(x => x.id)]) });
       else named.push(it);
     }
     out[fieldId(f)] = named;

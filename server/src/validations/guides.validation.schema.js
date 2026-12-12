@@ -30,6 +30,10 @@ const guideBody = Joi.object({
   swatchStoneId: Joi.string().allow('', null).max(60),
   projectIds: Joi.array().items(Joi.string().max(20)).max(30),
   related: Joi.array().items(Joi.string().max(80)).max(12),
+  // stone pages that link to this guide (after their introduction)
+  linkStones: Joi.array().items(Joi.string().max(60)).max(200),
+  linkCategories: Joi.array().items(Joi.string().max(60)).max(5),
+  linkDefault: Joi.boolean(),
   published: Joi.string().pattern(/^\d{4}-\d{2}-\d{2}$/),
   hidden: Joi.boolean(),
   texts: Joi.object({ en: guideTexts.required(), ar: guideTexts }).required(),

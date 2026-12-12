@@ -47,6 +47,9 @@ const EMPTY = {
   swatchStoneId: '',
   projectIds: [],
   related: [],
+  linkStones: [],
+  linkCategories: [],
+  linkDefault: false,
   texts: { en: emptyTexts(), ar: emptyTexts() },
 };
 
@@ -59,6 +62,9 @@ const fromGuide = g => ({
   swatchStoneId: g.swatchStoneId || '',
   projectIds: g.projectIds || [],
   related: g.related || [],
+  linkStones: g.linkStones || [],
+  linkCategories: g.linkCategories || [],
+  linkDefault: !!g.linkDefault,
   texts: { en: { ...emptyTexts(), ...g.texts?.en }, ar: { ...emptyTexts(), ...g.texts?.ar } },
 });
 
@@ -448,6 +454,35 @@ export default function GuideForm({ open, guide, guides, onClose, onSaved, onTra
               onChange={(e, related) => set({ related: related.slice(0, 12) })}
               renderInput={params => <TextField {...params} label="Related pages at the end (in this order)" />}
             />
+            <Box sx={{ borderTop: '1px solid #e8e2d6', pt: 2 }}>
+              <Typography variant="subtitle2">Stone pages that link to this guide</Typography>
+              <Typography variant="body2" color="text.secondary" sx={{ mb: 1.5 }}>
+                The link shows after the stone page's introduction. A stone page links to one guide: a guide that names the stone first, then one that names its
+                category, then the guide for every other stone.
+              </Typography>
+              <Autocomplete
+                multiple
+                options={lists.products.map(p => p.id)}
+                groupBy={id => productById.get(id)?.type || ''}
+                getOptionLabel={id => productById.get(id)?.name || id}
+                value={data.linkStones}
+                onChange={(e, linkStones) => set({ linkStones })}
+                renderInput={params => <TextField {...params} label="These stones" />}
+                sx={{ mb: 2 }}
+              />
+              <Autocomplete
+                multiple
+                options={CATEGORIES}
+                value={data.linkCategories}
+                onChange={(e, linkCategories) => set({ linkCategories })}
+                renderInput={params => <TextField {...params} label="All stones of these categories" />}
+                sx={{ mb: 1 }}
+              />
+              <FormControlLabel
+                control={<Checkbox checked={data.linkDefault} onChange={e => set({ linkDefault: e.target.checked })} />}
+                label="Every other stone page (only one guide can have this)"
+              />
+            </Box>
           </Box>
         )}
 

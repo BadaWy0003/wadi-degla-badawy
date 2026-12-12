@@ -3074,6 +3074,67 @@ const BLOCKS = [
   },
 ];
 
+// More texts made editable on 2026-12-12 (owner: "everything editable"): the quote page, the
+// sample window, form messages, cookie bar, chat window, WhatsApp messages, finish names,
+// stone guide labels… Generated from the texts each page really shows (more-texts.json):
+// `add` = sections added at the end of existing blocks, `blocks` = new blocks.
+const MORE = require('./more-texts.json');
+for (const [id, sections] of Object.entries(MORE.add)) {
+  const block = BLOCKS.find((b) => b.id === id);
+  if (block) block.sections.push(...sections);
+}
+BLOCKS.push(...MORE.blocks);
+
+// The stone guide pages' sections and questions, and the home page's questions, are lists the
+// client can add to, remove from and reorder (2026-12-12; before, one text field per item).
+// Saved as data (`sections`, `faq`); the website's own items have the ids i0, i1… (topics) and
+// q1, q2… (home), which keep their 12-language translations while the English is unchanged.
+const sectionsList = {
+  type: 'list',
+  name: 'sections',
+  label: 'Sections',
+  itemLabel: 'section',
+  titleField: 'title',
+  min: 0,
+  max: 20,
+  fields: [
+    { type: 'i18n', name: 'title', label: 'Section title', max: 120 },
+    { type: 'i18n', name: 'text', label: 'Text', multiline: true, max: 4000, help: 'A blank line starts a new paragraph; lines starting with "- " become a list.' },
+  ],
+};
+const faqList = (max) => ({
+  type: 'list',
+  name: 'faq',
+  label: 'Questions',
+  itemLabel: 'question',
+  titleField: 'q',
+  min: 0,
+  max,
+  fields: [
+    { type: 'i18n', name: 'q', label: 'Question', max: 200 },
+    { type: 'i18n', name: 'a', label: 'Answer', multiline: true, max: 2000 },
+  ],
+});
+const isItemText = (f, re) => f.type === 'text' && re.test(f.key || '');
+for (const block of BLOCKS) {
+  const topic = block.id.startsWith('topic_') ? block.id.slice(6) : null;
+  if (!topic && block.id !== 'home') continue;
+  const re = topic
+    ? new RegExp(`^topics\\.${topic}\\.(sections|faq)\\.\\d+\\.`)
+    : /^home\.faq[QA]\d+$/;
+  for (const section of block.sections) {
+    const had = section.fields.some((f) => isItemText(f, re));
+    if (!had) continue;
+    const kinds = new Set(section.fields.filter((f) => isItemText(f, re)).map((f) => (/faq/.test(f.key) ? 'faq' : 'sections')));
+    section.fields = section.fields.filter((f) => !isItemText(f, re));
+    if (kinds.has('sections')) section.fields.push(sectionsList);
+    if (kinds.has('faq')) section.fields.push(faqList(topic ? 20 : 12));
+    section.help = topic
+      ? 'Add, remove or reorder them with the buttons. New ones show in English in the other 10 languages.'
+      : 'Shown on the home page and given to Google as questions and answers. Add, remove or reorder them with the buttons.';
+  }
+}
+
 const getBlock = (id) => BLOCKS.find((b) => b.id === id) || null;
 const fieldsOf = (block) => block.sections.flatMap((s) => s.fields);
 

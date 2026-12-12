@@ -27,6 +27,9 @@ import apiClient from '../../util/client';
 import { photoUrl } from '../../util/news';
 import { COUNTRY_CODES, checkAny, newItemId, uploadWebsitePhotos } from '../../util/website';
 
+// a list item's title: plain text, or the English of an {en, ar} text
+const titleText = v => (v && typeof v === 'object' ? v.en : v);
+
 // Inputs for the field types used in lists and photos (Field.js handles the simple ones).
 
 export const countryName = (() => {
@@ -488,7 +491,7 @@ export function ListInput({ value, onChange, field, renderInput, showErrors }) {
     setOpen(new Set([...open, blank.id]));
   };
   const remove = i => {
-    const name = items[i][field.titleField] || `this ${field.itemLabel || 'item'}`;
+    const name = titleText(items[i][field.titleField]) || `this ${field.itemLabel || 'item'}`;
     if (window.confirm(`Remove "${name}" from the list? (You can undo it with "Discard" before saving, or from History later.)`)) {
       onChange(items.filter((_, k) => k !== i));
     }
@@ -530,7 +533,7 @@ export function ListInput({ value, onChange, field, renderInput, showErrors }) {
               )}
               <Box sx={{ flexGrow: 1, minWidth: 0 }}>
                 <Typography sx={{ fontWeight: 600 }} noWrap>
-                  {i + 1}. {item[field.titleField] || `New ${field.itemLabel || 'item'}`}
+                  {i + 1}. {titleText(item[field.titleField]) || `New ${field.itemLabel || 'item'}`}
                 </Typography>
                 {showErrors && problem && (
                   <Typography variant="body2" color="error" noWrap>

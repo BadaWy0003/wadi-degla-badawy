@@ -1,4 +1,6 @@
-import { t, buildAlternates, buildSocial } from '../../src/util/meta';
+import { t, buildAlternates, buildSocial, listText } from '../../src/util/meta';
+import { siteData } from '../../src/util/site-content';
+import { fillFacts } from '../../src/util/site-text';
 import {
   FEATURED_DEFAULT_NAMES,
   FEATURED_IDS,
@@ -33,15 +35,38 @@ async function featuredStones() {
     .filter(Boolean);
 }
 
+// The home page's questions in the page's language: the client's list (admin panel → Website →
+// Home page → Questions) or the website's own 5. The website's own items (ids q1…q5) keep their
+// 12-language translations while their English is unchanged; new ones show their English in the
+// other 10 languages, Arabic when written.
+const homeFaqs = (lang) => {
+  const own = [1, 2, 3, 4, 5].map((n) => ({ id: `q${n}`, n }));
+  const saved = siteData('home').faq;
+  const items = Array.isArray(saved) ? saved : own;
+  const pick = (v, key) => {
+    if (key) return fillFacts(listText(v, lang, key), lang);
+    return fillFacts(lang === 'ar' && v?.ar ? v.ar : v?.en || '', lang);
+  };
+  return items.map((item) => {
+    const n = /^q(\d)$/.exec(item.id || '')?.[1];
+    const qKey = n ? `home.faqQ${n}` : null;
+    const aKey = n ? `home.faqA${n}` : null;
+    return {
+      q: pick(item.q, qKey),
+      a: pick(item.a, aKey),
+    };
+  });
+};
+
 // FAQPage data = the questions and answers shown on the page, in the page's language (Google
-// wants them to match; the client edits them in the admin panel).
-const faqSchema = (lang) => ({
+// wants them to match).
+const faqSchema = (faqs) => ({
   '@context': 'https://schema.org',
   '@type': 'FAQPage',
-  mainEntity: [1, 2, 3, 4, 5].map((n) => ({
+  mainEntity: faqs.map((f) => ({
     '@type': 'Question',
-    name: t(lang, `home.faqQ${n}`),
-    acceptedAnswer: { '@type': 'Answer', text: t(lang, `home.faqA${n}`) },
+    name: f.q,
+    acceptedAnswer: { '@type': 'Answer', text: f.a },
   })),
 });
 
@@ -62,6 +87,7 @@ async function HomePage(props) {
   const params = await props.params;
   const { lang } = params;
   const featured = await featuredStones();
+  const faqs = homeFaqs(lang);
   return (
     <>
       {HERO_CHANGED ? (
@@ -73,9 +99,9 @@ async function HomePage(props) {
       <script
         id="faq-schema"
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(lang)) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(faqs)) }}
       />
-      <Home featured={featured} />
+      <Home featured={featured} faqs={faqs} />
     </>
   );
 }

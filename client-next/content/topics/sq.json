@@ -348,5 +348,12 @@
         "a": "Kontaktoni ekipin e shitjeve me gurin, sasitë dhe destinacionin, ose kërkoni një mostër nga faqja e çdo guri."
       }
     ]
+  },
+  "stoneGuide": {
+    "onThisPage": "Në këtë faqe",
+    "deepEyebrow": "Udhëzues guri",
+    "finishesTitle": "Përfundimet e {{name}} dhe ku të përdoren",
+    "finishesIntro": "{{name}} pritet dhe përpunohet në fabrikat tona. Këto janë përfundimet në të cilat e furnizojmë, secili i treguar mbi gurin e vërtetë.",
+    "faqTitle": "Pyetje për {{name}}"
   }
 }

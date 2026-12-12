@@ -128,10 +128,16 @@ function build({ stones, site, projects }) {
   const t = site.text;
   const c = site.data('company');
   const days = Array.isArray(c.openDays) ? c.openDays.join(', ') : 'Sat–Thu';
-  const faq = []
-    .concat(Array.isArray(t('topics.buyGuide.faq')) ? t('topics.buyGuide.faq') : [])
-    .map((_, i) => ({ q: t(`topics.buyGuide.faq.${i}.q`), a: t(`topics.buyGuide.faq.${i}.a`) }))
-    .filter((x) => x.q && x.a);
+  // the buying guide's questions: the list in the admin panel (Website → Buying guide), else the
+  // website's own
+  const faqList = site.data('topic_buyGuide').faq;
+  const faq = (
+    Array.isArray(faqList)
+      ? faqList.map((x) => ({ q: x.q?.en, a: x.a?.en }))
+      : []
+          .concat(Array.isArray(t('topics.buyGuide.faq')) ? t('topics.buyGuide.faq') : [])
+          .map((_, i) => ({ q: t(`topics.buyGuide.faq.${i}.q`), a: t(`topics.buyGuide.faq.${i}.a`) }))
+  ).filter((x) => x.q && x.a);
   const projectLines = projects.slice(0, 20).map((p) => {
     const stonesUsed = (p.materials || [])
       .map((m) => m.name)

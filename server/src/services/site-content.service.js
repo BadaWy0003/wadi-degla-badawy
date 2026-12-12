@@ -211,7 +211,8 @@ const cleanData = (value, field) => {
         ids.add(id);
         const out = { id };
         for (const sub of field.fields) {
-          const label = `${field.label} ${i + 1} (${item[field.titleField] || field.itemLabel || 'item'}) › ${sub.label}`;
+          const title = item[field.titleField];
+          const label = `${field.label} ${i + 1} (${(title && typeof title === 'object' ? title.en : title) || field.itemLabel || 'item'}) › ${sub.label}`;
           out[sub.name] = cleanData(item[sub.name], { ...sub, label });
         }
         return out;
