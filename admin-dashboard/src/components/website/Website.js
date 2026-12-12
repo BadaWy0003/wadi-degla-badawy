@@ -16,7 +16,7 @@ import ChatSwitch from './ChatSwitch';
 
 const GROUPS = [
   { title: 'Whole website', ids: ['company', 'site', 'google'] },
-  { title: 'Main pages', ids: ['home', 'about', 'contactPage'] },
+  { title: 'Main pages', ids: ['home', 'about', 'contactPage', 'quotePage'] },
   {
     title: 'Stones & products',
     ids: ['productsList', 'stoneColours', 'stonePage', 'visualizerPage', 'inspiration', 'gallery', 'stoneCreations', 'cobbles', 'kerbstone', 'patterns'],
