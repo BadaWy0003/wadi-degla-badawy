@@ -131,10 +131,8 @@ export function pageLastModified(page, lang) {
   return newest([codeDate, ...texts, adminEditDate(page, lang)]);
 }
 
-// A stone page: its last change in the admin panel (`apiDate`, a Date or null) or in its
-// written guide (content/stones/<lang>.json, src/util/stone-content.js), whichever is newer.
-export function stoneLastModified(lang, slug, apiDate) {
-  const guide = dates() ? sectionDates(`content/stones/${lang}.json`)[slug] : null;
-  const at = newest([apiDate ? apiDate.toISOString() : null, guide]);
+// A stone page: the newer of its last change and its stone guide's last change (admin panel).
+export function stoneLastModified(apiDate, guideDate) {
+  const at = newest([apiDate ? apiDate.toISOString() : null, guideDate ? guideDate.toISOString() : null]);
   return at ? new Date(at) : null;
 }

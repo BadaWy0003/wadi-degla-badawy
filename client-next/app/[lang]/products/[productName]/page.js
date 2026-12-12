@@ -126,8 +126,9 @@ async function ProductDetailsPage(props) {
             }
           : null,
       related: relatedProducts(product, all),
-      // the stone's long guide (content/stones/<lang>.json), when written in this language
-      deep: stoneContent(lang, productName),
+      // the stone's long guide (admin panel: Stones → the stone → Stone guide), when written
+      // in this language
+      deep: stoneContent(lang, product.id),
       projects: projects
         .filter((p) => p.materials.some((m) => m.id === product.id))
         .map(({ id, name, city, country, thumbnail }) => ({ id, name, city, country, thumbnail })),

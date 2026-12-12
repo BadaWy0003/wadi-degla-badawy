@@ -2,7 +2,7 @@ import { finishLabel } from '../../util/finishes';
 import { smallestStonePhoto } from '../../util/responsive-img';
 import NearImg from '../NearImg';
 
-// The long guide of a stone that has one (content/stones/<lang>.json, src/util/stone-content.js):
+// The long guide of a stone that has one (admin panel: Stones → the stone → Stone guide; src/util/stone-content.js):
 // an "On this page" row, the written sections ("- " lines become lists), the stone's own
 // finishes with a photo and where to use each, and an FAQ (answers always in the HTML).
 const paragraphs = (text = '') =>
