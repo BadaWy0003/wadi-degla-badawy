@@ -1,0 +1,34 @@
+{
+  "limestoneCompare": {
+    "linkStones": [
+      "Dc5KJZ21fyjFXzKbP7XN",
+      "H2k1pG0iXqRgm9SRE5Cs",
+      "SYpeLb5o5EOaO0Gd86gN",
+      "UIHNycflBskdOWyCT5rX",
+      "cxKsObktUvIYuzAJtwOu",
+      "t9yOcRidgp4tnqMTmmdQ",
+      "udebzfORbldW9VdMn0BH"
+    ]
+  },
+  "marbleCompare": {
+    "linkStones": [
+      "61zrrLr8QL1z1RVTceR9",
+      "8kr0C3aDuewSDzv5RKaT",
+      "8oi6ID7r11HFajmdb5Hi",
+      "Ba9irsMMMahUyvmwCv32"
+    ]
+  },
+  "graniteTypes": {
+    "linkCategories": [
+      "Egyptian Granite"
+    ]
+  },
+  "countertopGuide": {
+    "linkCategories": [
+      "Imported Granite"
+    ]
+  },
+  "finishGuide": {
+    "linkDefault": true
+  }
+}

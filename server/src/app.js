@@ -73,7 +73,9 @@ const server = app.listen(port, async () => {
     .then(() => require('./services/guides.service').importExisting())
     .catch((error) => console.error('[guides] import failed:', error.message))
     .then(() => require('./services/stone-guides.service').importExisting())
-    .catch((error) => console.error('[stone-guides] import failed:', error.message));
+    .catch((error) => console.error('[stone-guides] import failed:', error.message))
+    .then(() => require('./services/guides.service').importLinks())
+    .catch((error) => console.error('[guides] links failed:', error.message));
   // One-time: the client's new photos of project 1 (projects.service.js).
   require('./services/projects.service')
     .addVivaMichesPhotos()

@@ -1,0 +1,1490 @@
+{
+ "add": {
+  "stonePage": [
+   {
+    "id": "sample",
+    "title": "Free sample window",
+    "fields": [
+     {
+      "type": "text",
+      "key": "sampleRequestForm.close",
+      "label": "Close",
+      "max": 20
+     },
+     {
+      "type": "text",
+      "key": "sampleRequestForm.submit",
+      "label": "Submit",
+      "max": 30
+     },
+     {
+      "type": "text",
+      "key": "sampleRequestForm.errorGeneric",
+      "label": "Error generic",
+      "max": 70
+     },
+     {
+      "type": "text",
+      "key": "sampleRequestForm.eyebrow",
+      "label": "Eyebrow",
+      "max": 20
+     },
+     {
+      "type": "text",
+      "key": "sampleRequestForm.intro",
+      "label": "Intro",
+      "max": 130
+     },
+     {
+      "type": "text",
+      "key": "sampleRequestForm.address",
+      "label": "Address",
+      "max": 50
+     },
+     {
+      "type": "text",
+      "key": "sampleRequestForm.notes",
+      "label": "Notes",
+      "max": 20
+     },
+     {
+      "type": "text",
+      "key": "sampleRequestForm.notesPlaceholder",
+      "label": "Notes placeholder",
+      "max": 70
+     },
+     {
+      "type": "text",
+      "key": "sampleRequestForm.successTitle",
+      "label": "Success title",
+      "max": 30
+     },
+     {
+      "type": "text",
+      "key": "sampleRequestForm.successText",
+      "label": "Success text",
+      "max": 100
+     },
+     {
+      "type": "text",
+      "key": "sampleRequestForm.pieces",
+      "label": "Pieces",
+      "max": 20
+     },
+     {
+      "type": "text",
+      "key": "sampleRequestForm.piecesMax",
+      "label": "Pieces max",
+      "max": 20
+     }
+    ]
+   },
+   {
+    "id": "buttons2",
+    "title": "More buttons",
+    "fields": [
+     {
+      "type": "text",
+      "key": "productDetails.requestSample",
+      "label": "Request sample",
+      "max": 30
+     },
+     {
+      "type": "text",
+      "key": "productDetails.specSheet",
+      "label": "Spec sheet",
+      "max": 50
+     },
+     {
+      "type": "text",
+      "key": "productDetails.specSheetWait",
+      "label": "Spec sheet wait",
+      "max": 90
+     }
+    ]
+   },
+   {
+    "id": "guideLabels",
+    "title": "Stone guide labels",
+    "help": "The titles around a stone's long guide (Stones → the stone → Stone guide).",
+    "fields": [
+     {
+      "type": "text",
+      "key": "topics.stoneGuide.onThisPage",
+      "label": "On this page",
+      "max": 30
+     },
+     {
+      "type": "text",
+      "key": "topics.stoneGuide.deepEyebrow",
+      "label": "Deep eyebrow",
+      "max": 20
+     },
+     {
+      "type": "text",
+      "key": "topics.stoneGuide.finishesTitle",
+      "label": "Finishes title",
+      "max": 70,
+      "placeholders": [
+       "name"
+      ],
+      "help": "Keep {{name}}: the website fills it in."
+     },
+     {
+      "type": "text",
+      "key": "topics.stoneGuide.finishesIntro",
+      "label": "Finishes intro",
+      "max": 200,
+      "placeholders": [
+       "name"
+      ],
+      "help": "Keep {{name}}: the website fills it in."
+     },
+     {
+      "type": "text",
+      "key": "topics.stoneGuide.faqTitle",
+      "label": "Faq title",
+      "max": 40,
+      "placeholders": [
+       "name"
+      ],
+      "help": "Keep {{name}}: the website fills it in."
+     }
+    ]
+   },
+   {
+    "id": "finishes",
+    "title": "Finish names",
+    "help": "The names of the finishes on every stone page, the Visualizer and the guides.",
+    "fields": [
+     {
+      "type": "text",
+      "key": "finishes.polished",
+      "label": "Polished",
+      "max": 20
+     },
+     {
+      "type": "text",
+      "key": "finishes.honed",
+      "label": "Honed",
+      "max": 20
+     },
+     {
+      "type": "text",
+      "key": "finishes.antique",
+      "label": "Antique",
+      "max": 20
+     },
+     {
+      "type": "text",
+      "key": "finishes.brushed",
+      "label": "Brushed",
+      "max": 20
+     },
+     {
+      "type": "text",
+      "key": "finishes.flamed",
+      "label": "Flamed",
+      "max": 20
+     },
+     {
+      "type": "text",
+      "key": "finishes.bushHammered",
+      "label": "Bush hammered",
+      "max": 30
+     },
+     {
+      "type": "text",
+      "key": "finishes.leather",
+      "label": "Leather",
+      "max": 20
+     },
+     {
+      "type": "text",
+      "key": "finishes.rough",
+      "label": "Rough",
+      "max": 20
+     },
+     {
+      "type": "text",
+      "key": "finishes.sandblasted",
+      "label": "Sandblasted",
+      "max": 20
+     },
+     {
+      "type": "text",
+      "key": "finishes.splitFace",
+      "label": "Split face",
+      "max": 20
+     }
+    ]
+   }
+  ],
+  "contactPage": [
+   {
+    "id": "formMessages",
+    "title": "Form messages",
+    "help": "Shown after sending, and when something is missing or wrong in the form (also on the quote page).",
+    "fields": [
+     {
+      "type": "text",
+      "key": "contactForm.successMessage",
+      "label": "Success message",
+      "max": 50
+     },
+     {
+      "type": "text",
+      "key": "contactForm.errorEmail",
+      "label": "Error email",
+      "max": 60
+     },
+     {
+      "type": "text",
+      "key": "contactForm.errorCountry",
+      "label": "Error country",
+      "max": 50
+     },
+     {
+      "type": "text",
+      "key": "contactForm.errorPhone",
+      "label": "Error phone",
+      "max": 100
+     },
+     {
+      "type": "text",
+      "key": "contactForm.errorWhatsapp",
+      "label": "Error whatsapp",
+      "max": 100
+     },
+     {
+      "type": "text",
+      "key": "contactForm.errorGeneric",
+      "label": "Error generic",
+      "max": 90
+     },
+     {
+      "type": "text",
+      "key": "contactForm.errorConnection",
+      "label": "Error connection",
+      "max": 110
+     },
+     {
+      "type": "text",
+      "key": "contactForm.errorRequired",
+      "label": "Error required",
+      "max": 50
+     },
+     {
+      "type": "text",
+      "key": "contactForm.errorFileSize",
+      "label": "Error file size",
+      "max": 50
+     },
+     {
+      "type": "text",
+      "key": "contactForm.messagePlaceholder",
+      "label": "Message placeholder",
+      "max": 90
+     },
+     {
+      "type": "text",
+      "key": "contactForm.removeFile",
+      "label": "Remove file",
+      "max": 20
+     },
+     {
+      "type": "text",
+      "key": "contactForm.sending",
+      "label": "Sending",
+      "max": 30
+     },
+     {
+      "type": "text",
+      "key": "contactForm.fasterReply",
+      "label": "Faster reply",
+      "max": 30
+     },
+     {
+      "type": "text",
+      "key": "contactForm.sendAnother",
+      "label": "Send another",
+      "max": 40
+     },
+     {
+      "type": "text",
+      "key": "contactForm.phoneCountry",
+      "label": "Phone country",
+      "max": 40
+     },
+     {
+      "type": "text",
+      "key": "contact.quickLabel",
+      "label": "Quick label",
+      "max": 30
+     },
+     {
+      "type": "text",
+      "key": "contact.openNow",
+      "label": "Open now",
+      "max": 20
+     },
+     {
+      "type": "text",
+      "key": "contact.closedNow",
+      "label": "Closed now",
+      "max": 20
+     }
+    ]
+   }
+  ],
+  "site": [
+   {
+    "id": "cookies",
+    "title": "Cookie bar",
+    "fields": [
+     {
+      "type": "text",
+      "key": "cookies.title",
+      "label": "Title",
+      "max": 60
+     },
+     {
+      "type": "text",
+      "key": "cookies.text",
+      "label": "Text",
+      "max": 250,
+      "multiline": true
+     },
+     {
+      "type": "text",
+      "key": "cookies.textWorld",
+      "label": "Text world",
+      "max": 250,
+      "multiline": true
+     },
+     {
+      "type": "text",
+      "key": "cookies.shortEurope",
+      "label": "Short europe",
+      "max": 120
+     },
+     {
+      "type": "text",
+      "key": "cookies.shortWorld",
+      "label": "Short world",
+      "max": 120
+     },
+     {
+      "type": "text",
+      "key": "cookies.privacy",
+      "label": "Privacy",
+      "max": 50
+     },
+     {
+      "type": "text",
+      "key": "cookies.decline",
+      "label": "Decline",
+      "max": 20
+     },
+     {
+      "type": "text",
+      "key": "cookies.accept",
+      "label": "Accept",
+      "max": 20
+     },
+     {
+      "type": "text",
+      "key": "cookies.ok",
+      "label": "Ok",
+      "max": 20
+     }
+    ]
+   },
+   {
+    "id": "chat",
+    "title": "Chat assistant window",
+    "help": "The chat window (gold button, bottom right). The assistant's answers are written by the AI, not here.",
+    "fields": [
+     {
+      "type": "text",
+      "key": "chat.open",
+      "label": "Open",
+      "max": 20
+     },
+     {
+      "type": "text",
+      "key": "chat.tip",
+      "label": "Tip",
+      "max": 50
+     },
+     {
+      "type": "text",
+      "key": "chat.greeting",
+      "label": "Greeting",
+      "max": 70
+     },
+     {
+      "type": "text",
+      "key": "chat.title",
+      "label": "Title",
+      "max": 40
+     },
+     {
+      "type": "text",
+      "key": "chat.subtitle",
+      "label": "Subtitle",
+      "max": 80
+     },
+     {
+      "type": "text",
+      "key": "chat.close",
+      "label": "Close",
+      "max": 30
+     },
+     {
+      "type": "text",
+      "key": "chat.restart",
+      "label": "Restart",
+      "max": 30
+     },
+     {
+      "type": "text",
+      "key": "chat.welcome",
+      "label": "Welcome",
+      "max": 190
+     },
+     {
+      "type": "text",
+      "key": "chat.qQuote",
+      "label": "Q quote",
+      "max": 30
+     },
+     {
+      "type": "text",
+      "key": "chat.qChoose",
+      "label": "Q choose",
+      "max": 40
+     },
+     {
+      "type": "text",
+      "key": "chat.qSamples",
+      "label": "Q samples",
+      "max": 20
+     },
+     {
+      "type": "text",
+      "key": "chat.qShipping",
+      "label": "Q shipping",
+      "max": 40
+     },
+     {
+      "type": "text",
+      "key": "chat.qStone",
+      "label": "Q stone",
+      "max": 40,
+      "placeholders": [
+       "name"
+      ],
+      "help": "Keep {{name}}: the website fills it in."
+     },
+     {
+      "type": "text",
+      "key": "chat.placeholder",
+      "label": "Placeholder",
+      "max": 30
+     },
+     {
+      "type": "text",
+      "key": "chat.send",
+      "label": "Send",
+      "max": 20
+     },
+     {
+      "type": "text",
+      "key": "chat.thinking",
+      "label": "Thinking",
+      "max": 20
+     },
+     {
+      "type": "text",
+      "key": "chat.whatsapp",
+      "label": "Whatsapp",
+      "max": 50
+     },
+     {
+      "type": "text",
+      "key": "chat.privacy",
+      "label": "Privacy",
+      "max": 170
+     },
+     {
+      "type": "text",
+      "key": "chat.privacyLink",
+      "label": "Privacy link",
+      "max": 20
+     },
+     {
+      "type": "text",
+      "key": "chat.unavailable",
+      "label": "Unavailable",
+      "max": 120
+     },
+     {
+      "type": "text",
+      "key": "chat.busy",
+      "label": "Busy",
+      "max": 120
+     },
+     {
+      "type": "text",
+      "key": "chat.summaryQuote",
+      "label": "Summary quote",
+      "max": 30
+     },
+     {
+      "type": "text",
+      "key": "chat.summarySample",
+      "label": "Summary sample",
+      "max": 40
+     },
+     {
+      "type": "text",
+      "key": "chat.checkPrompt",
+      "label": "Check prompt",
+      "max": 70
+     },
+     {
+      "type": "text",
+      "key": "chat.confirm",
+      "label": "Confirm",
+      "max": 30
+     },
+     {
+      "type": "text",
+      "key": "chat.edit",
+      "label": "Edit",
+      "max": 30
+     },
+     {
+      "type": "text",
+      "key": "chat.sending",
+      "label": "Sending",
+      "max": 30
+     },
+     {
+      "type": "text",
+      "key": "chat.sent",
+      "label": "Sent",
+      "max": 140
+     },
+     {
+      "type": "text",
+      "key": "chat.sendFailed",
+      "label": "Send failed",
+      "max": 120
+     },
+     {
+      "type": "text",
+      "key": "chat.editAsk",
+      "label": "Edit ask",
+      "max": 70
+     },
+     {
+      "type": "text",
+      "key": "chat.viewStone",
+      "label": "View stone",
+      "max": 20
+     },
+     {
+      "type": "text",
+      "key": "chat.fName",
+      "label": "F name",
+      "max": 20
+     },
+     {
+      "type": "text",
+      "key": "chat.fCompany",
+      "label": "F company",
+      "max": 20
+     },
+     {
+      "type": "text",
+      "key": "chat.fEmail",
+      "label": "F email",
+      "max": 30
+     },
+     {
+      "type": "text",
+      "key": "chat.fWhatsapp",
+      "label": "F whatsapp",
+      "max": 20
+     },
+     {
+      "type": "text",
+      "key": "chat.fDestination",
+      "label": "F destination",
+      "max": 20
+     },
+     {
+      "type": "text",
+      "key": "chat.fAddress",
+      "label": "F address",
+      "max": 30
+     },
+     {
+      "type": "text",
+      "key": "chat.fProject",
+      "label": "F project",
+      "max": 20
+     }
+    ]
+   },
+   {
+    "id": "whatsapp",
+    "title": "WhatsApp ready messages",
+    "help": "The message a WhatsApp button writes for the visitor.",
+    "fields": [
+     {
+      "type": "text",
+      "key": "whatsapp.msgQuote",
+      "label": "Msg quote",
+      "max": 80,
+      "placeholders": [
+       "what"
+      ],
+      "help": "Keep {{what}}: the website fills it in."
+     },
+     {
+      "type": "text",
+      "key": "whatsapp.msgPage",
+      "label": "Msg page",
+      "max": 90,
+      "placeholders": [
+       "page"
+      ],
+      "help": "Keep {{page}}: the website fills it in."
+     }
+    ]
+   },
+   {
+    "id": "notFound",
+    "title": "Page not found",
+    "fields": [
+     {
+      "type": "text",
+      "key": "notFound.heading",
+      "label": "Heading",
+      "max": 30
+     },
+     {
+      "type": "text",
+      "key": "notFound.message",
+      "label": "Message",
+      "max": 120
+     },
+     {
+      "type": "text",
+      "key": "notFound.buttonText",
+      "label": "Button text",
+      "max": 50
+     }
+    ]
+   },
+   {
+    "id": "extras",
+    "title": "More menu and footer texts",
+    "fields": [
+     {
+      "type": "text",
+      "key": "navigation.stoneGuides",
+      "label": "Stone guides",
+      "max": 20
+     },
+     {
+      "type": "text",
+      "key": "footer.follow",
+      "label": "Follow",
+      "max": 30
+     },
+     {
+      "type": "text",
+      "key": "footer.privacy",
+      "label": "Privacy",
+      "max": 20
+     },
+     {
+      "type": "text",
+      "key": "footer.cookieSettings",
+      "label": "Cookie settings",
+      "max": 30
+     },
+     {
+      "type": "text",
+      "key": "common.search",
+      "label": "Search",
+      "max": 20
+     },
+     {
+      "type": "text",
+      "key": "common.imageHint",
+      "label": "Image hint",
+      "max": 110
+     }
+    ]
+   }
+  ],
+  "productsList": [
+   {
+    "id": "finder",
+    "title": "Find your stone box",
+    "fields": [
+     {
+      "type": "text",
+      "key": "products.finderTitle",
+      "label": "Finder title",
+      "max": 30
+     },
+     {
+      "type": "text",
+      "key": "products.finderCount",
+      "label": "Finder count",
+      "max": 40,
+      "placeholders": [
+       "count"
+      ],
+      "help": "Keep {{count}}: the website fills it in."
+     },
+     {
+      "type": "text",
+      "key": "products.finderClear",
+      "label": "Finder clear",
+      "max": 30
+     },
+     {
+      "type": "text",
+      "key": "products.finderNone",
+      "label": "Finder none",
+      "max": 50
+     },
+     {
+      "type": "text",
+      "key": "products.catalogue",
+      "label": "Catalogue",
+      "max": 60
+     },
+     {
+      "type": "text",
+      "key": "products.profile",
+      "label": "Profile",
+      "max": 60
+     }
+    ]
+   }
+  ],
+  "newsPage": [
+   {
+    "id": "more",
+    "title": "More texts on the page",
+    "fields": [
+     {
+      "type": "text",
+      "key": "news.searchPlaceholder",
+      "label": "Search placeholder",
+      "max": 30
+     },
+     {
+      "type": "text",
+      "key": "news.backToNews",
+      "label": "Back to news",
+      "max": 30
+     },
+     {
+      "type": "text",
+      "key": "news.noResults",
+      "label": "No results",
+      "max": 50
+     },
+     {
+      "type": "text",
+      "key": "news.factBy",
+      "label": "Fact by",
+      "max": 20
+     },
+     {
+      "type": "text",
+      "key": "news.copyLink",
+      "label": "Copy link",
+      "max": 20
+     },
+     {
+      "type": "text",
+      "key": "news.copied",
+      "label": "Copied",
+      "max": 30
+     }
+    ]
+   }
+  ],
+  "quarries": [
+   {
+    "id": "more2",
+    "title": "More texts on the page",
+    "fields": [
+     {
+      "type": "text",
+      "key": "quarries.ourQuarries",
+      "label": "Our quarries",
+      "max": 20
+     },
+     {
+      "type": "text",
+      "key": "quarries.ourFactories",
+      "label": "Our factories",
+      "max": 30
+     },
+     {
+      "type": "text",
+      "key": "quarries.factoriesDescription",
+      "label": "Factories description",
+      "max": 230,
+      "multiline": true
+     }
+    ]
+   }
+  ],
+  "inspiration": [
+   {
+    "id": "more",
+    "title": "More texts on the page",
+    "fields": [
+     {
+      "type": "text",
+      "key": "inspiration.interiorApplicationsTitle",
+      "label": "Interior applications title",
+      "max": 50
+     },
+     {
+      "type": "text",
+      "key": "inspiration.exteriorApplicationsTitle",
+      "label": "Exterior applications title",
+      "max": 50
+     },
+     {
+      "type": "text",
+      "key": "inspiration.whyChooseSubtitle",
+      "label": "Why choose subtitle",
+      "max": 90
+     },
+     {
+      "type": "text",
+      "key": "inspiration.prev",
+      "label": "Prev",
+      "max": 30
+     },
+     {
+      "type": "text",
+      "key": "inspiration.next",
+      "label": "Next",
+      "max": 30
+     },
+     {
+      "type": "text",
+      "key": "inspiration.stonesTitleNoCount",
+      "label": "Stones title no count",
+      "max": 30
+     }
+    ]
+   }
+  ],
+  "visualizerPage": [
+   {
+    "id": "more",
+    "title": "More texts on the page",
+    "fields": [
+     {
+      "type": "text",
+      "key": "visualizer.indoor",
+      "label": "Indoor",
+      "max": 20
+     },
+     {
+      "type": "text",
+      "key": "visualizer.outdoor",
+      "label": "Outdoor",
+      "max": 20
+     },
+     {
+      "type": "text",
+      "key": "visualizer.categories",
+      "label": "Categories",
+      "max": 30
+     },
+     {
+      "type": "text",
+      "key": "visualizer.search",
+      "label": "Search",
+      "max": 40,
+      "placeholders": [
+       "total"
+      ],
+      "help": "Keep {{total}}: the website fills it in."
+     },
+     {
+      "type": "text",
+      "key": "visualizer.clearSearch",
+      "label": "Clear search",
+      "max": 20
+     },
+     {
+      "type": "text",
+      "key": "visualizer.noMatch",
+      "label": "No match",
+      "max": 50,
+      "placeholders": [
+       "query"
+      ],
+      "help": "Keep {{query}}: the website fills it in."
+     },
+     {
+      "type": "text",
+      "key": "visualizer.rooms",
+      "label": "Rooms",
+      "max": 20
+     },
+     {
+      "type": "text",
+      "key": "visualizer.roomPanel",
+      "label": "Room panel",
+      "max": 30
+     },
+     {
+      "type": "text",
+      "key": "visualizer.roomKitchen",
+      "label": "Room kitchen",
+      "max": 30
+     },
+     {
+      "type": "text",
+      "key": "visualizer.compareHint",
+      "label": "Compare hint",
+      "max": 50
+     },
+     {
+      "type": "text",
+      "key": "visualizer.linkCopied",
+      "label": "Link copied",
+      "max": 30
+     },
+     {
+      "type": "text",
+      "key": "visualizer.prev",
+      "label": "Prev",
+      "max": 30
+     },
+     {
+      "type": "text",
+      "key": "visualizer.next",
+      "label": "Next",
+      "max": 20
+     },
+     {
+      "type": "text",
+      "key": "visualizer.loadError",
+      "label": "Load error",
+      "max": 90
+     }
+    ]
+   }
+  ],
+  "gallery": [
+   {
+    "id": "more2",
+    "title": "More texts on the page",
+    "fields": [
+     {
+      "type": "text",
+      "key": "gallery.moreTitle",
+      "label": "More title",
+      "max": 20
+     }
+    ]
+   }
+  ],
+  "projectsPage": [
+   {
+    "id": "more2",
+    "title": "More texts on the page",
+    "fields": [
+     {
+      "type": "text",
+      "key": "projects.moreIn",
+      "label": "More in",
+      "max": 50,
+      "placeholders": [
+       "country"
+      ],
+      "help": "Keep {{country}}: the website fills it in."
+     }
+    ]
+   }
+  ],
+  "google": [
+   {
+    "id": "projectsAuto",
+    "title": "Projects without a description",
+    "help": "The Google description of a project page whose description is empty.",
+    "fields": [
+     {
+      "type": "text",
+      "key": "projects.metaAuto",
+      "label": "Meta auto",
+      "max": 190,
+      "placeholders": [
+       "name",
+       "place",
+       "stones"
+      ],
+      "help": "Keep {{name}}, {{place}}, {{stones}}: the website fills them in."
+     },
+     {
+      "type": "text",
+      "key": "projects.metaAutoNoStones",
+      "label": "Meta auto no stones",
+      "max": 200,
+      "multiline": true,
+      "placeholders": [
+       "name",
+       "place"
+      ],
+      "help": "Keep {{name}}, {{place}}: the website fills them in."
+     }
+    ]
+   }
+  ],
+  "kerbstone": [
+   {
+    "id": "more",
+    "title": "More texts on the page",
+    "fields": [
+     {
+      "type": "text",
+      "key": "kerbstone.showPhoto",
+      "label": "Show photo",
+      "max": 20
+     }
+    ]
+   }
+  ],
+  "cobbles": [
+   {
+    "id": "more",
+    "title": "More texts on the page",
+    "fields": [
+     {
+      "type": "text",
+      "key": "cobbles.applicationsList",
+      "label": "Applications list",
+      "max": 410,
+      "multiline": true
+     },
+     {
+      "type": "text",
+      "key": "cobbles.flamedProcessList",
+      "label": "Flamed process list",
+      "max": 270,
+      "multiline": true
+     },
+     {
+      "type": "text",
+      "key": "cobbles.flamedBenefitsList",
+      "label": "Flamed benefits list",
+      "max": 400,
+      "multiline": true
+     },
+     {
+      "type": "text",
+      "key": "cobbles.bestApplicationsList",
+      "label": "Best applications list",
+      "max": 290,
+      "multiline": true
+     },
+     {
+      "type": "text",
+      "key": "cobbles.technicalOptions",
+      "label": "Technical options",
+      "max": 150,
+      "multiline": true
+     }
+    ]
+   }
+  ],
+  "certificates": [
+   {
+    "id": "more2",
+    "title": "Certificate names",
+    "fields": [
+     {
+      "type": "text",
+      "key": "certificates.heroTitle",
+      "label": "Hero title",
+      "max": 30
+     },
+     {
+      "type": "text",
+      "key": "certificates.iafTitle",
+      "label": "Iaf title",
+      "max": 80
+     },
+     {
+      "type": "text",
+      "key": "certificates.uafTitle",
+      "label": "Uaf title",
+      "max": 60
+     },
+     {
+      "type": "text",
+      "key": "certificates.eosTitle",
+      "label": "Eos title",
+      "max": 100
+     },
+     {
+      "type": "text",
+      "key": "certificates.cbmiTitle",
+      "label": "Cbmi title",
+      "max": 80
+     },
+     {
+      "type": "text",
+      "key": "certificates.logosLabel",
+      "label": "Logos label",
+      "max": 60
+     }
+    ]
+   }
+  ],
+  "about": [
+   {
+    "id": "more",
+    "title": "More texts on the page",
+    "fields": [
+     {
+      "type": "text",
+      "key": "about.heroTitle",
+      "label": "Hero title",
+      "max": 40
+     },
+     {
+      "type": "text",
+      "key": "about.resourcesTitle",
+      "label": "Resources title",
+      "max": 40
+     },
+     {
+      "type": "text",
+      "key": "about.thanksTitle",
+      "label": "Thanks title",
+      "max": 60
+     }
+    ]
+   }
+  ],
+  "exports": [
+   {
+    "id": "more",
+    "title": "More texts on the page",
+    "fields": [
+     {
+      "type": "text",
+      "key": "exports.departmentText",
+      "label": "Department text",
+      "max": 1600,
+      "multiline": true
+     },
+     {
+      "type": "text",
+      "key": "exports.exportEnsures",
+      "label": "Export ensures",
+      "max": 50
+     },
+     {
+      "type": "text",
+      "key": "exports.missionText",
+      "label": "Mission text",
+      "max": 20
+     },
+     {
+      "type": "text",
+      "key": "exports.missionGoal",
+      "label": "Mission goal",
+      "max": 280,
+      "multiline": true
+     }
+    ]
+   }
+  ],
+  "home": [
+   {
+    "id": "more",
+    "title": "More texts on the page",
+    "fields": [
+     {
+      "type": "text",
+      "key": "home.learnMore",
+      "label": "Learn more",
+      "max": 20
+     },
+     {
+      "type": "text",
+      "key": "home.moreDetails",
+      "label": "More details",
+      "max": 30
+     },
+     {
+      "type": "text",
+      "key": "home.certificatesHintMobile",
+      "label": "Certificates hint mobile",
+      "max": 50
+     }
+    ]
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "id": "quotePage",
+   "title": "Quote list page",
+   "description": "The \"Your quote list\" page (/quote): the stones a visitor added with \"Add to quote list\" and the request form.",
+   "usedOn": [
+    "Quote list page",
+    "Every stone page (Add to quote list)"
+   ],
+   "sections": [
+    {
+     "id": "page",
+     "title": "Page and quote list",
+     "fields": [
+      {
+       "type": "text",
+       "key": "quote.eyebrow",
+       "label": "Eyebrow",
+       "max": 30
+      },
+      {
+       "type": "text",
+       "key": "quote.heading",
+       "label": "Heading",
+       "max": 30
+      },
+      {
+       "type": "text",
+       "key": "quote.intro",
+       "label": "Intro",
+       "max": 200,
+       "multiline": true
+      },
+      {
+       "type": "text",
+       "key": "quote.emptyTitle",
+       "label": "Empty title",
+       "max": 40
+      },
+      {
+       "type": "text",
+       "key": "quote.emptyText",
+       "label": "Empty text",
+       "max": 170
+      },
+      {
+       "type": "text",
+       "key": "quote.browse",
+       "label": "Browse",
+       "max": 30
+      },
+      {
+       "type": "text",
+       "key": "quote.finish",
+       "label": "Finish",
+       "max": 20
+      },
+      {
+       "type": "text",
+       "key": "quote.finishOther",
+       "label": "Finish other",
+       "max": 20
+      },
+      {
+       "type": "text",
+       "key": "quote.finishPlaceholder",
+       "label": "Finish placeholder",
+       "max": 30
+      },
+      {
+       "type": "text",
+       "key": "quote.size",
+       "label": "Size",
+       "max": 20
+      },
+      {
+       "type": "text",
+       "key": "quote.sizeChoose",
+       "label": "Size choose",
+       "max": 30
+      },
+      {
+       "type": "text",
+       "key": "quote.sizeOther",
+       "label": "Size other",
+       "max": 20
+      },
+      {
+       "type": "text",
+       "key": "quote.sizePlaceholder",
+       "label": "Size placeholder",
+       "max": 30
+      },
+      {
+       "type": "text",
+       "key": "quote.thickness",
+       "label": "Thickness",
+       "max": 20
+      },
+      {
+       "type": "text",
+       "key": "quote.thicknessPlaceholder",
+       "label": "Thickness placeholder",
+       "max": 20
+      },
+      {
+       "type": "text",
+       "key": "quote.unit",
+       "label": "Unit",
+       "max": 20
+      },
+      {
+       "type": "text",
+       "key": "quote.unitM2",
+       "label": "Unit m2",
+       "max": 20
+      },
+      {
+       "type": "text",
+       "key": "quote.unitSqft",
+       "label": "Unit sqft",
+       "max": 20
+      },
+      {
+       "type": "text",
+       "key": "quote.unitContainers",
+       "label": "Unit containers",
+       "max": 20
+      },
+      {
+       "type": "text",
+       "key": "quote.incoterm",
+       "label": "Incoterm",
+       "max": 40
+      },
+      {
+       "type": "text",
+       "key": "quote.incotermNotSure",
+       "label": "Incoterm not sure",
+       "max": 30
+      },
+      {
+       "type": "text",
+       "key": "quote.incotermHint",
+       "label": "Incoterm hint",
+       "max": 220,
+       "multiline": true
+      },
+      {
+       "type": "text",
+       "key": "quote.quantity",
+       "label": "Quantity",
+       "max": 20
+      },
+      {
+       "type": "text",
+       "key": "quote.quantityPlaceholder",
+       "label": "Quantity placeholder",
+       "max": 20
+      },
+      {
+       "type": "text",
+       "key": "quote.remove",
+       "label": "Remove",
+       "max": 20
+      },
+      {
+       "type": "text",
+       "key": "quote.addMore",
+       "label": "Add more",
+       "max": 30
+      },
+      {
+       "type": "text",
+       "key": "quote.formTitle",
+       "label": "Form title",
+       "max": 40
+      },
+      {
+       "type": "text",
+       "key": "quote.formSubtitle",
+       "label": "Form subtitle",
+       "max": 110
+      },
+      {
+       "type": "text",
+       "key": "quote.send",
+       "label": "Send",
+       "max": 40
+      },
+      {
+       "type": "text",
+       "key": "quote.add",
+       "label": "Add",
+       "max": 40
+      },
+      {
+       "type": "text",
+       "key": "quote.added",
+       "label": "Added",
+       "max": 30
+      },
+      {
+       "type": "text",
+       "key": "quote.viewList",
+       "label": "View list",
+       "max": 30
+      },
+      {
+       "type": "text",
+       "key": "quote.full",
+       "label": "Full",
+       "max": 60
+      }
+     ]
+    },
+    {
+     "id": "google",
+     "title": "Google",
+     "help": "The quote page is hidden from Google; these show in the browser tab.",
+     "fields": [
+      {
+       "type": "text",
+       "key": "quote.pageTitle",
+       "label": "Page title",
+       "max": 50
+      },
+      {
+       "type": "text",
+       "key": "quote.metaDescription",
+       "label": "Meta description",
+       "max": 130
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

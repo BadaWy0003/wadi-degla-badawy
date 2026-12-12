@@ -12,6 +12,9 @@
 //   swatchStoneId  one stone shown in every finish (finish grid), or null
 //   projectIds  these projects first in the projects strip
 //   related     keys of other guides / pages linked at the end
+//   linkStones, linkCategories, linkDefault   the stone pages that link to this guide: these
+//               stones, the stones of these categories, or every stone no other guide claims
+//               (a stone page links to one guide: stone match first, then category, then default)
 //   texts       { en: { pageTitle, metaDescription, heading, intro, sections: [{title, text}],
 //                 faq: [{q, a}], tableTitle, tableNote, swatchesTitle, swatchesText, swatchesLink },
 //                 ar: {...}, fr: {...} … }
@@ -90,8 +93,17 @@ const cleanSettings = (body) => {
     swatchStoneId: body.swatchStoneId || null,
     projectIds: [...new Set((body.projectIds || []).map(String))],
     related: [...new Set(body.related || [])],
+    linkStones: [...new Set(body.linkStones || [])],
+    linkCategories: [...new Set((body.linkCategories || []).filter((c) => CATEGORIES.includes(c)))],
+    linkDefault: Boolean(body.linkDefault),
     published: body.published || new Date().toISOString().slice(0, 10),
   };
+};
+
+// Only one guide is linked from "every other stone page".
+const clearOtherDefaults = async (id) => {
+  const snap = await guidesCol().where('linkDefault', '==', true).get();
+  await Promise.all(snap.docs.filter((d) => d.id !== id).map((d) => d.ref.update({ linkDefault: false })));
 };
 
 const GuidesService = {};
@@ -101,7 +113,7 @@ GuidesService.listPublic = async () =>
   docs(await guidesCol().get())
     .filter((g) => g.hidden !== true)
     .sort(byOrder)
-    .map(({ id, slug, order, published, hero, stones, table, swatchStoneId, projectIds, related, texts, updatedAt }) => ({
+    .map(({ id, slug, order, published, hero, stones, table, swatchStoneId, projectIds, related, linkStones, linkCategories, linkDefault, texts, updatedAt }) => ({
       key: id,
       slug,
       order,
@@ -112,6 +124,9 @@ GuidesService.listPublic = async () =>
       swatchStoneId: swatchStoneId || null,
       projectIds: projectIds || [],
       related: related || [],
+      linkStones: linkStones || [],
+      linkCategories: linkCategories || [],
+      linkDefault: Boolean(linkDefault),
       texts,
       updatedAt: updatedAt || null,
     }));
@@ -152,6 +167,7 @@ GuidesService.create = async (body, by) => {
     updatedBy: by || null,
   };
   if ((await guidesCol().doc(id).get()).exists) throw httpError(409, 'Another guide already uses this web address.');
+  if (data.linkDefault) await clearOtherDefaults(id);
   await guidesCol().doc(id).set(data);
   await SiteMeta.markChanged(by);
   return { id, ...data };
@@ -166,6 +182,7 @@ GuidesService.update = async (id, body, by) => {
   const from = before.translatedFrom ? cleanTexts(before.translatedFrom) : null;
   const { texts, translatedFrom } = keepArticleTranslations(nextTexts, { ...before, translatedFrom: from });
   const data = { ...cleanSettings(body), texts, translatedFrom, updatedAt: Date.now(), updatedBy: by || null };
+  if (data.linkDefault) await clearOtherDefaults(before.id);
   // update() replaces each field as a whole (a merge would keep dropped languages and stone ids)
   await guidesCol().doc(before.id).update(data);
   // the header photo that was replaced: delete it from Storage (website photos are never deleted)
@@ -245,6 +262,27 @@ GuidesService.importExisting = async () => {
   }
   await SiteMeta.set({ guidesImportAt: Date.now() });
   console.log('[guides] imported', added, 'guides');
+};
+
+// One-time (2026-12-12): which stone pages link to which guide, until now a rule in the
+// website's code (the 7 Galala/Sunny/Sinai Pearl stones -> limestoneCompare, the 4 Italian
+// marbles -> marbleCompare, Egyptian granites -> graniteTypes, imported granites ->
+// countertopGuide, every other stone -> finishGuide). Flag site_meta/news.guideLinksAt.
+GuidesService.importLinks = async () => {
+  const meta = await SiteMeta.get();
+  if (meta.guideLinksAt) return;
+  const links = require('../data/guide-links-2026-12-12.json');
+  let n = 0;
+  for (const [id, set] of Object.entries(links)) {
+    const ref = guidesCol().doc(id);
+    // eslint-disable-next-line no-await-in-loop
+    if (!(await ref.get()).exists) continue;
+    // eslint-disable-next-line no-await-in-loop
+    await ref.update({ linkStones: [], linkCategories: [], linkDefault: false, ...set });
+    n += 1;
+  }
+  await SiteMeta.set({ guideLinksAt: Date.now() });
+  console.log('[guides] stone page links set on', n, 'guides');
 };
 
 module.exports = GuidesService;
