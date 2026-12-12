@@ -13,11 +13,6 @@ import { photoUrl } from './product-types';
 import { SUPPORTED_LANGS } from './supported-langs';
 import GUIDES from '@site-content/guides.json';
 
-// Which guide a stone page links to (stoneGuide below): the Italian marbles and the stones
-// compared in "Galala vs Sunny vs Sinai Pearl".
-const ITALIAN_MARBLES = /^(calacatta italy|calacatta viola|arabescato|botticino classico)$/i;
-const COMPARE_STONES = /^(galala|sunny|fantazia sunny|(beige|dark) sinai pearl)\b/i;
-
 export const TOPIC_PAGES = {
   egyptianMarble: {
     slug: 'egyptian-marble',
@@ -120,6 +115,10 @@ for (const g of GUIDES || []) {
     published: g.published,
     updatedAt: g.updatedAt || null,
     related: g.related || [],
+    // the stone pages that link to this guide (admin panel: the guide's Page settings)
+    linkStones: new Set(g.linkStones || []),
+    linkCategories: new Set(g.linkCategories || []),
+    linkDefault: Boolean(g.linkDefault),
     ...(written.length < SUPPORTED_LANGS.length ? { langs: written } : {}),
   };
   GUIDE_KEYS.push(g.key);
@@ -180,17 +179,12 @@ export const GUIDE_ORDER = [
 export const guideInLang = (key, lang) =>
   Boolean(TOPIC_PAGES[key]) && (!TOPIC_PAGES[key].langs || TOPIC_PAGES[key].langs.includes(lang));
 
-// The stone guide linked from a stone's page: the comparison it is part of, else its
-// category's own article (Italian marbles: Egyptian vs Italian; imported granites: the
-// countertops guide), else the finishes guide; a guide the client hid or deleted is skipped
-// (null: no link).
-const CATEGORY_GUIDE = { 'Egyptian Granite': 'graniteTypes', 'Imported Granite': 'countertopGuide' };
+// The stone guide linked from a stone's page, chosen in the admin panel (each guide's Page
+// settings → "Link from these stone pages"): a guide that names the stone, else one that names
+// its category, else the guide linked from "every other stone page"; null: no link.
+const guidePages = () => GUIDE_KEYS.map((key) => [key, TOPIC_PAGES[key]]);
 export const stoneGuide = (product) =>
-  [
-    product.type === 'Egyptian Limestone' && COMPARE_STONES.test(String(product.name).trim())
-      ? 'limestoneCompare'
-      : null,
-    ITALIAN_MARBLES.test(String(product.name).trim()) ? 'marbleCompare' : null,
-    CATEGORY_GUIDE[product.type],
-    'finishGuide',
-  ].find((key) => key && TOPIC_PAGES[key]) || null;
+  (guidePages().find(([, g]) => g.linkStones.has(product.id)) ||
+    guidePages().find(([, g]) => g.linkCategories.has(product.type)) ||
+    guidePages().find(([, g]) => g.linkDefault) ||
+    [null])[0];

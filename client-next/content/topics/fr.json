@@ -348,5 +348,12 @@
         "a": "Contactez notre équipe commerciale avec votre pierre, vos quantités et votre destination, ou demandez un échantillon depuis la page de n'importe quelle pierre."
       }
     ]
+  },
+  "stoneGuide": {
+    "onThisPage": "Sur cette page",
+    "deepEyebrow": "Guide de la pierre",
+    "finishesTitle": "Finitions de {{name}} et où les utiliser",
+    "finishesIntro": "{{name}} est découpé et fini dans nos propres usines. Voici les finitions dans lesquelles nous le fournissons, chacune montrée sur la vraie pierre.",
+    "faqTitle": "Questions sur {{name}}"
   }
 }

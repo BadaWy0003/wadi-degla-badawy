@@ -348,5 +348,12 @@
         "a": "Contactați echipa de vânzări cu piatra, cantitățile și destinația, sau solicitați o mostră de pe pagina oricărei pietre."
       }
     ]
+  },
+  "stoneGuide": {
+    "onThisPage": "Pe această pagină",
+    "deepEyebrow": "Ghidul pietrei",
+    "finishesTitle": "Finisajele {{name}} și unde se folosesc",
+    "finishesIntro": "{{name}} este tăiat și finisat în fabricile noastre. Acestea sunt finisajele în care îl livrăm, fiecare arătat pe piatra reală.",
+    "faqTitle": "Întrebări despre {{name}}"
   }
 }

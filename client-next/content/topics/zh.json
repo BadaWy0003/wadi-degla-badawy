@@ -348,5 +348,12 @@
         "a": "请将石材、数量和目的地告知我们的销售团队，或在任意石材页面索取样品。"
       }
     ]
+  },
+  "stoneGuide": {
+    "onThisPage": "本页内容",
+    "deepEyebrow": "石材指南",
+    "finishesTitle": "{{name}}的表面处理及适用场合",
+    "finishesIntro": "{{name}}在我们自己的工厂切割和加工。以下是我们供应的表面处理，每种都以真实石材展示。",
+    "faqTitle": "关于{{name}}的常见问题"
   }
 }

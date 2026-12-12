@@ -90,6 +90,21 @@ const topicHeroes = Object.fromEntries(
         ...Object.fromEntries(
           (page.defaultStepPhotos || []).map((src, i) => [`stepPhoto${i + 1}`, photoWithSize(src)]),
         ),
+        // the sections and questions as lists (ids i0, i1…), English + Arabic
+        ...Object.fromEntries(
+          ['sections', 'faq'].map((name) => [
+            name,
+            (topicsEn[key]?.[name] || []).map((item, i) => ({
+              id: `i${i}`,
+              ...Object.fromEntries(
+                Object.keys(item).map((f) => [
+                  f,
+                  { en: item[f], ar: topicsAr[key]?.[name]?.[i]?.[f] || '' },
+                ]),
+              ),
+            })),
+          ]),
+        ),
       },
     ]),
 );
@@ -134,7 +149,16 @@ export async function GET(request, props) {
         Object.entries(MACHINERY_PHOTOS_DEFAULTS).map(([k, list]) => [k, list.map(photoWithSize)]),
       ),
     },
-    home: { ...HOME_PHOTOS_DEFAULTS, featured: featured.map(String) },
+    home: {
+      ...HOME_PHOTOS_DEFAULTS,
+      featured: featured.map(String),
+      // the questions as a list (ids q1…q5)
+      faq: [1, 2, 3, 4, 5].map((n) => ({
+        id: `q${n}`,
+        q: textOf(`home.faqQ${n}`),
+        a: textOf(`home.faqA${n}`),
+      })),
+    },
     certificates: CERTIFICATES_DEFAULTS,
     fairs: { fairs: fairsForAdmin((id) => textOf(`fairs.items.${id}`)) },
     // the website's own colour buttons (the client's saved list is not used here)

@@ -155,10 +155,11 @@ function Showroom({ stones, t }) {
   );
 }
 
-export default function Home({ featured = [] }) {
+export default function Home({ featured = [], faqs: pageFaqs }) {
   const { t } = useTranslation();
   const counters = (key) => t(`about.counters.${key}`);
-  const faqs = [1, 2, 3, 4, 5].map((n) => ({ q: t(`home.faqQ${n}`), a: t(`home.faqA${n}`) }));
+  // from the page (the client's list, in the page's language)
+  const faqs = pageFaqs || [1, 2, 3, 4, 5].map((n) => ({ q: t(`home.faqQ${n}`), a: t(`home.faqA${n}`) }));
   // Sections fade up once when scrolled to (classes hp-reveal / hp-hidden, HomePage.css);
   // --hp-i staggers the items of a row. Nothing is hidden in the HTML.
   const page = useRef(null);

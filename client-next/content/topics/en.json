@@ -348,5 +348,12 @@
         "a": "Contact our sales team with your stone, quantities and destination, or request a sample from any stone's page."
       }
     ]
+  },
+  "stoneGuide": {
+    "onThisPage": "On this page",
+    "deepEyebrow": "Stone guide",
+    "finishesTitle": "{{name}} finishes and where to use them",
+    "finishesIntro": "{{name}} is cut and finished in our own factories. These are the finishes we supply it in, each shown on the real stone.",
+    "faqTitle": "Questions about {{name}}"
   }
 }

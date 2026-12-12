@@ -348,5 +348,12 @@
         "a": "Contacte con nuestro equipo comercial indicando la piedra, las cantidades y el destino, o solicite una muestra desde la página de cualquier piedra."
       }
     ]
+  },
+  "stoneGuide": {
+    "onThisPage": "En esta página",
+    "deepEyebrow": "Guía de la piedra",
+    "finishesTitle": "Acabados de {{name}} y dónde usarlos",
+    "finishesIntro": "{{name}} se corta y se termina en nuestras propias fábricas. Estos son los acabados en los que lo suministramos, cada uno mostrado sobre la piedra real.",
+    "faqTitle": "Preguntas sobre {{name}}"
   }
 }

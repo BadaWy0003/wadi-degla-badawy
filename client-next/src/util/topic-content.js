@@ -20,6 +20,7 @@ import ru from '../../content/topics/ru.json';
 import ja from '../../content/topics/ja.json';
 import zh from '../../content/topics/zh.json';
 import GUIDES from '@site-content/guides.json';
+import { siteData } from './site-content';
 
 const FILES = { en, ar, fr, es, de, it, ro, ko, sq, ru, ja, zh };
 // The stone guides' texts come from the admin panel (Guides menu, scripts/fetch-guides.js), by
@@ -43,9 +44,37 @@ const CONTENT = Object.fromEntries(
 
 const get = (obj, path) => path.split('.').reduce((v, k) => (v == null ? v : v[k]), obj);
 
+// A page's sections or questions as the client arranged them in the admin panel (Website →
+// the stone guide page → Sections / Questions), or null when not changed there. Items with the
+// website's own ids (i0, i1…) keep their 12-language translation while the English is unchanged;
+// new items show their English in the other 10 languages; Arabic shows the Arabic when written.
+const LIST_PATH = /^(\w+)\.(sections|faq)$/;
+function clientList(lang, path) {
+  const m = LIST_PATH.exec(path);
+  if (!m) return null;
+  const items = siteData(`topic_${m[1]}`)?.[m[2]];
+  if (!Array.isArray(items)) return null;
+  const own = get(CONTENT.en, path) || [];
+  return items.map((item) => {
+    const n = /^i(\d+)$/.exec(item.id || '')?.[1];
+    const original = n != null ? own[Number(n)] : null;
+    const out = {};
+    for (const [k, v] of Object.entries(item)) {
+      if (k === 'id' || !v || typeof v !== 'object') continue;
+      if (lang === 'en') out[k] = v.en;
+      else if (lang === 'ar' && v.ar) out[k] = v.ar;
+      else if (original && v.en === original[k]) out[k] = get(CONTENT[lang], `${path}.${n}.${k}`) || v.en;
+      else out[k] = v.en;
+    }
+    return out;
+  });
+}
+
 // topicText('ar', 'egyptianMarble.intro') -> Arabic value, or English if missing.
 export function topicText(lang, path) {
   const lang2 = SUPPORTED_LANGS.includes(lang) ? lang : 'en';
+  const list = clientList(lang2, path);
+  if (list) return fillFactsDeep(list, lang2);
   const value = get(CONTENT[lang2], path);
   // {{facts.*}} placeholders: the company numbers from the admin panel (src/util/company.js)
   return fillFactsDeep(value === undefined || value === '' ? get(CONTENT.en, path) : value, lang2);
