@@ -1,5 +1,5 @@
 // Texts of the topic pages (src/util/topic-pages.js), one JSON file per language in
-// client-next/content/topics/. Read only at build time, by the topic pages' server
+// client-next/content/topics/, plus the stone guides' texts from the admin panel. Read only at build time, by the topic pages' server
 // components: they are NOT part of translations/*.json, which are sent to the browser on
 // every page (thousands of words of topic text would make every page heavier).
 // A text missing in a language falls back to English.
@@ -19,12 +19,26 @@ import sq from '../../content/topics/sq.json';
 import ru from '../../content/topics/ru.json';
 import ja from '../../content/topics/ja.json';
 import zh from '../../content/topics/zh.json';
+import GUIDES from '@site-content/guides.json';
 
-const RAW = { en, ar, fr, es, de, it, ro, ko, sq, ru, ja, zh };
+const FILES = { en, ar, fr, es, de, it, ro, ko, sq, ru, ja, zh };
+// The stone guides' texts come from the admin panel (Guides menu, scripts/fetch-guides.js), by
+// guide key, in the languages they are written in (a missing language falls back to English).
+const RAW = Object.fromEntries(
+  Object.entries(FILES).map(([lang, dict]) => [
+    lang,
+    {
+      ...dict,
+      ...Object.fromEntries(
+        (GUIDES || []).filter((g) => g?.key && g.texts?.[lang]).map((g) => [g.key, g.texts[lang]]),
+      ),
+    },
+  ]),
+);
 // With the client's changes from the admin panel (Website → the topic pages, keys
 // "topics.<path>"): same 12-language rule as the other texts (src/util/site-text.js).
 const CONTENT = Object.fromEntries(
-  Object.entries(RAW).map(([lang, dict]) => [lang, applySiteTexts(dict, lang, en, TOPIC_PREFIX)]),
+  Object.entries(RAW).map(([lang, dict]) => [lang, applySiteTexts(dict, lang, RAW.en, TOPIC_PREFIX)]),
 );
 
 const get = (obj, path) => path.split('.').reduce((v, k) => (v == null ? v : v[k]), obj);

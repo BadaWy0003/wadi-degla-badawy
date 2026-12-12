@@ -3,23 +3,19 @@
 // (from the admin panel, at build time), projects that used those stones, questions and
 // answers, and links to related pages. Rendered by src/components/Topic/TopicPage.js.
 //
-// To add a page: add an entry here, its texts under topics.<key> in all 12 translation
-// files, a wrapper app/[lang]/<slug>/page.js (copy an existing one), and the path to
-// STATIC_PAGES in app/sitemap.js.
+// Stone guides (articles) are added in the admin panel (Guides), not here. To add another
+// topic page: an entry here, its texts under <key> in content/topics/<lang>.json, a wrapper
+// app/[lang]/<slug>/page.js (copy an existing one), and the path to STATIC_PAGES in
+// app/sitemap.js.
 
 import { sitePhoto } from './site-content';
+import { photoUrl } from './product-types';
+import { SUPPORTED_LANGS } from './supported-langs';
+import GUIDES from '@site-content/guides.json';
 
-// the stones compared in "Galala vs Sunny vs Sinai Pearl"
-// Egyptian vs Italian marble guide: our best-known Egyptian stones and the Italian marbles.
+// Which guide a stone page links to (stoneGuide below): the Italian marbles and the stones
+// compared in "Galala vs Sunny vs Sinai Pearl".
 const ITALIAN_MARBLES = /^(calacatta italy|calacatta viola|arabescato|botticino classico)$/i;
-const MARBLE_COMPARE =
-  /^(galala|galala extra|sunny light|beige sinai pearl|creamy white pearl|calacatta italy|calacatta viola|arabescato|botticino classico)$/i;
-// Hotels and pools guide: the stones of our hotel and resort projects (Viva by Wyndham...).
-const HOTEL_STONES =
-  /^(galala|sunny light|fantazia sunny|beige sinai pearl|creamy white pearl|melly grey|black aswan|new halayeb)$/i;
-// the stones our clients order most for kitchen worktops (countertops guide, 2026-12-08)
-const COUNTERTOP_STONES =
-  /^(black aswan|red aswan|halayeb|gandolla|karnak grey|brown qusair|star galaxy|kashmir white|labrador blue pearl|calacatta italy|arabescato|nero marquina)$/i;
 const COMPARE_STONES = /^(galala|sunny|fantazia sunny|(beige|dark) sinai pearl)\b/i;
 
 export const TOPIC_PAGES = {
@@ -72,70 +68,6 @@ export const TOPIC_PAGES = {
     products: (p) => /^galala/i.test(String(p.name).trim()),
     related: ['limestoneCompare', 'egyptianMarble', 'quarries', 'history', 'buyGuide'],
   },
-  // Stone guides (articles, 2026-12-08): their own address under /guides/, a "Stone guides"
-  // breadcrumb, and an optional comparison table built from the stones' live data (`table`).
-  graniteTypes: {
-    slug: 'guides/egyptian-granite-types',
-    hero: '/Assets/Media/Hero/egyptian-granite-hero.webp',
-    products: (p) => p.type === 'Egyptian Granite',
-    table: true,
-    guide: true,
-    published: '2026-12-08',
-    related: ['egyptianGranite', 'kerbstone', 'cobbles', 'buyGuide'],
-  },
-  limestoneCompare: {
-    slug: 'guides/galala-vs-sunny-vs-sinai-pearl',
-    hero: '/Assets/Media/Hero/egyptian-limestone-hero.webp',
-    products: (p) => p.type === 'Egyptian Limestone' && COMPARE_STONES.test(String(p.name).trim()),
-    table: true,
-    guide: true,
-    published: '2026-12-08',
-    related: ['egyptianLimestone', 'galalaMarble', 'quarries', 'buyGuide'],
-  },
-  finishGuide: {
-    slug: 'guides/honed-vs-polished',
-    hero: '/Assets/Media/Hero/finishes-hero.webp', // Galala in 5 finishes (make-topic-heroes.js)
-    products: null,
-    // one stone shown in every finish it has, live from the admin panel
-    swatches: 'Galala',
-    guide: true,
-    published: '2026-12-08',
-    related: ['limestoneCompare', 'graniteTypes', 'egyptianMarble', 'buyGuide'],
-  },
-  marbleCompare: {
-    slug: 'guides/egyptian-vs-italian-marble',
-    // Galala, Calacatta Italy, Sunny Light, Arabescato, Botticino (make-topic-heroes.js)
-    hero: '/Assets/Media/Hero/marble-compare-hero.webp',
-    products: (p) => MARBLE_COMPARE.test(String(p.name).trim()),
-    // projects that used Egyptian and Italian stone together first
-    projectIds: ['12', '11', '10', '16'],
-    table: true,
-    guide: true,
-    published: '2026-12-08',
-    related: ['egyptianLimestone', 'importedMarble', 'limestoneCompare', 'buyGuide'],
-  },
-  hotelStone: {
-    slug: 'guides/natural-stone-for-hotels-and-pools',
-    hero: '/Assets/Media/Hero/hotels-hero.webp', // Viva Tangerine by Wyndham, our project
-    products: (p) => HOTEL_STONES.test(String(p.name).trim()),
-    // the hotel and resort projects first, in this order
-    projectIds: ['1', '2', '15', '14', '13'],
-    guide: true,
-    published: '2026-12-08',
-    related: ['finishGuide', 'limestoneCompare', 'graniteTypes', 'projects', 'buyGuide'],
-  },
-  countertopGuide: {
-    slug: 'guides/granite-vs-marble-countertops',
-    // Black Aswan, Kashmir White, Red Aswan, Star Galaxy, Calacatta Italy (make-topic-heroes.js)
-    hero: '/Assets/Media/Hero/countertops-hero.webp',
-    products: (p) => COUNTERTOP_STONES.test(String(p.name).trim()),
-    // projects whose stones include countertop granites and marbles first
-    projectIds: ['1', '12', '10'],
-    table: true,
-    guide: true,
-    published: '2026-12-08',
-    related: ['graniteTypes', 'marbleCompare', 'finishGuide', 'egyptianGranite', 'buyGuide'],
-  },
   buyGuide: {
     slug: 'buy-marble-from-egypt',
     hero: '/Assets/Media/Hero/buy-guide-hero.webp', // the client's loading-yard photo (2026-11-15)
@@ -160,6 +92,38 @@ export const TOPIC_PAGES = {
     ],
   },
 };
+
+// Stone guides (articles under /guides/, 2026-12-08), managed in the admin panel since
+// 2026-12-12 (Guides menu; server GET /api/guides, fetched before each build by
+// scripts/fetch-guides.js): their address, header photo, stones, comparison table, finish grid,
+// projects and related links come from there; their texts are merged in topic-content.js.
+// `langs`: the languages a guide is written in (the other copies show English and are noindex).
+export const GUIDE_KEYS = [];
+const DEFAULT_GUIDE_HERO = '/Assets/Media/Hero/guides-hero.webp';
+for (const g of GUIDES || []) {
+  if (!g?.key || !g.slug || !g.texts?.en) continue;
+  const written = SUPPORTED_LANGS.filter((l) => l === 'en' || g.texts[l]?.heading);
+  const ids = new Set(g.stones?.ids || []);
+  TOPIC_PAGES[g.key] = {
+    slug: `guides/${g.slug}`,
+    hero: photoUrl(g.hero) || DEFAULT_GUIDE_HERO,
+    products:
+      g.stones?.mode === 'category'
+        ? (p) => p.type === g.stones.category
+        : g.stones?.mode === 'list' && ids.size
+          ? (p) => ids.has(p.id)
+          : null,
+    table: Boolean(g.table),
+    swatches: g.swatchStoneId || null,
+    projectIds: g.projectIds?.length ? g.projectIds : undefined,
+    guide: true,
+    published: g.published,
+    updatedAt: g.updatedAt || null,
+    related: g.related || [],
+    ...(written.length < SUPPORTED_LANGS.length ? { langs: written } : {}),
+  };
+  GUIDE_KEYS.push(g.key);
+}
 
 // The header photo the client set in the admin panel (Website → each stone guide →
 // "Header photo"), else the website's own; `defaultHero` keeps the original.
@@ -204,12 +168,7 @@ export const CATEGORY_TOPIC = {
 // The Stone Guides page (/guides/, 2026-12-08): every guide, newest articles first. A guide with
 // `langs` is only listed (and indexed) in those languages.
 export const GUIDE_ORDER = [
-  'countertopGuide',
-  'hotelStone',
-  'marbleCompare',
-  'finishGuide',
-  'limestoneCompare',
-  'graniteTypes',
+  ...GUIDE_KEYS,
   'buyGuide',
   'egyptianMarble',
   'egyptianLimestone',
@@ -219,15 +178,19 @@ export const GUIDE_ORDER = [
   'importedGranite',
 ];
 export const guideInLang = (key, lang) =>
-  !TOPIC_PAGES[key].langs || TOPIC_PAGES[key].langs.includes(lang);
+  Boolean(TOPIC_PAGES[key]) && (!TOPIC_PAGES[key].langs || TOPIC_PAGES[key].langs.includes(lang));
 
 // The stone guide linked from a stone's page: the comparison it is part of, else its
 // category's own article (Italian marbles: Egyptian vs Italian; imported granites: the
-// countertops guide), else the finishes guide.
+// countertops guide), else the finishes guide; a guide the client hid or deleted is skipped
+// (null: no link).
 const CATEGORY_GUIDE = { 'Egyptian Granite': 'graniteTypes', 'Imported Granite': 'countertopGuide' };
 export const stoneGuide = (product) =>
-  product.type === 'Egyptian Limestone' && COMPARE_STONES.test(String(product.name).trim())
-    ? 'limestoneCompare'
-    : ITALIAN_MARBLES.test(String(product.name).trim())
-      ? 'marbleCompare'
-      : CATEGORY_GUIDE[product.type] || 'finishGuide';
+  [
+    product.type === 'Egyptian Limestone' && COMPARE_STONES.test(String(product.name).trim())
+      ? 'limestoneCompare'
+      : null,
+    ITALIAN_MARBLES.test(String(product.name).trim()) ? 'marbleCompare' : null,
+    CATEGORY_GUIDE[product.type],
+    'finishGuide',
+  ].find((key) => key && TOPIC_PAGES[key]) || null;

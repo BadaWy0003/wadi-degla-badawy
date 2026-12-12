@@ -69,7 +69,11 @@ const server = app.listen(port, async () => {
     .then(() => require('./services/audit-fixes.service').firstSentences())
     .catch((error) => console.error('[first-sentences] failed:', error.message))
     .then(() => require('./services/audit-fixes.service').translations())
-    .catch((error) => console.error('[translations] failed:', error.message));
+    .catch((error) => console.error('[translations] failed:', error.message))
+    .then(() => require('./services/guides.service').importExisting())
+    .catch((error) => console.error('[guides] import failed:', error.message))
+    .then(() => require('./services/stone-guides.service').importExisting())
+    .catch((error) => console.error('[stone-guides] import failed:', error.message));
   // One-time: the client's new photos of project 1 (projects.service.js).
   require('./services/projects.service')
     .addVivaMichesPhotos()

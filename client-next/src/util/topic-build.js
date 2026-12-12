@@ -42,11 +42,12 @@ const FINISH_ORDER = [
   'Split Face',
 ];
 
-// A guide's finish grid: one stone (`page.swatches`) in every finish it has a photo of.
+// A guide's finish grid: one stone (`page.swatches`: id or name) in every finish it has a photo of.
 async function swatchData(page) {
   if (!page.swatches) return null;
   const all = (await getProducts()) || [];
-  const p = all.find((x) => String(x.name).trim() === page.swatches);
+  // the stone's id (guides from the admin panel) or name
+  const p = all.find((x) => x.id === page.swatches || String(x.name).trim() === page.swatches);
   if (!p) return null;
   const rank = (f) => (FINISH_ORDER.includes(f) ? FINISH_ORDER.indexOf(f) : 99);
   const finishes = (p.finishes || [])
@@ -147,7 +148,7 @@ export function topicBreadcrumb(lang, key) {
               headline: topicText(lang, `${key}.heading`),
               description: topicText(lang, `${key}.metaDescription`),
               inLanguage: lang,
-              image: `${BASE}${page.hero}`,
+              image: page.hero.startsWith('http') ? page.hero : `${BASE}${page.hero}`,
               datePublished: page.published,
               author: { '@id': ORG_ID },
               publisher: { '@id': ORG_ID },

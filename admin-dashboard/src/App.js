@@ -9,6 +9,7 @@ import Users from './components/users/Users';
 import Customers from './components/customers/Customers';
 import Documents from './components/documents/Documents';
 import News from './components/news/News';
+import Guides from './components/guides/Guides';
 import Projects from './components/projects/Projects';
 import Website from './components/website/Website';
 import Enquiries from './components/enquiries/Enquiries';
@@ -50,6 +51,7 @@ function App() {
             <Route path="customers" element={<Customers />} />
             <Route path="documents" element={<Documents />} />
             <Route path="news" element={<News />} />
+            <Route path="guides" element={<Guides />} />
             <Route path="projects" element={<Projects />} />
             <Route path="enquiries" element={<Enquiries />} />
             <Route path="website" element={<Website />} />

@@ -82,6 +82,14 @@ const CHECKS = [
   ['GET', '/api/news', 'none', 200],
   ['GET', '/api/projects', 'none', 200],
   ['GET', '/api/content', 'none', 200],
+  ['GET', '/api/guides', 'none', 200], // stone guides (2026-12-12)
+  ['GET', '/api/guides/stones', 'none', 200],
+  ['GET', '/api/guides/admin/all', 'none', 401],
+  ['GET', '/api/guides/admin/all', 'MODERATOR', 403],
+  ['GET', '/api/guides/admin/all', 'ADMIN', 200],
+  ['GET', '/api/guides/admin/stones/abc', 'MODERATOR', 200],
+  ['PUT', '/api/guides/admin/stones/abc', 'none', 401],
+  ['GET', '/api/guides/admin/nope', 'ADMIN', 404],
   ['GET', '/api/order/my-invoices', 'none', 404], // removed 2026-11-20
   ['GET', '/api/storage/spec-sheet/unknown-stone?lang=ar', 'none', 404], // spec sheet PDF (2026-11-20)
   ['GET', '/api/storage/spec-sheet/bad!id', 'none', 400],

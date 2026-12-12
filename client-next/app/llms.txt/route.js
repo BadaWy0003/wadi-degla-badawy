@@ -8,7 +8,7 @@
 import { getProducts, getProductDetailsMap, productSlug } from '../../src/util/product-slugs';
 import { getProjects } from '../../src/util/projects-data';
 import { PRODUCT_CATEGORIES } from '../../src/util/product-types';
-import { CATEGORY_TOPIC } from '../../src/util/topic-pages';
+import { CATEGORY_TOPIC, GUIDE_KEYS, TOPIC_PAGES } from '../../src/util/topic-pages';
 import { topicText } from '../../src/util/topic-content';
 import { t } from '../../src/util/meta';
 import { COMPANY, YEARS } from '../../src/util/company';
@@ -18,6 +18,29 @@ export const dynamic = 'force-static';
 
 const SITE = 'https://www.wadidegla-eg.com';
 const page = (path) => `${SITE}/en${path}/`;
+
+// Extra words for the guides written before they moved to the admin panel (2026-12-12);
+// a guide added in the admin panel gets its first intro sentence only.
+const GUIDE_EXTRA = {
+  countertopGuide:
+    'Compares granite and marble for worktops (heat, stains, acids, finish, thickness) with lab results for Black Aswan, Red Aswan, Star Galaxy, Calacatta and more.',
+  hotelStone:
+    'Which stones and finishes suit lobbies, rooms, bathrooms, restaurants and pool decks, with the stones of our Viva by Wyndham hotel projects.',
+  marbleCompare:
+    'Compares Galala, Sunny and Sinai Pearl with Calacatta, Arabescato and Botticino: look, lab results, uses and supply.',
+  finishGuide:
+    'Explains polished, honed, brushed, leather, antique, sandblasted, bush-hammered, flamed and split-face finishes and which to use where.',
+  limestoneCompare:
+    'Compares colour, lab results and best uses of the 7 selections (Galala, Galala Extra, Sunny Light, Sunny Dark, Fantazia Sunny, Beige and Dark Sinai Pearl).',
+  graniteTypes:
+    'Includes a table of lab results (density, water absorption, compressive and flexural strength) for each granite.',
+};
+const guideLines = () =>
+  GUIDE_KEYS.map((key) => {
+    const intro = firstSentence(topicText('en', `${key}.intro`));
+    const extra = GUIDE_EXTRA[key] ? ` ${GUIDE_EXTRA[key]}` : '';
+    return `- [${topicText('en', `${key}.heading`)}](${page(`/${TOPIC_PAGES[key].slug}`)}): ${intro}${extra}`;
+  });
 const clean = (s) =>
   String(s || '')
     .replace(/\s+/g, ' ')
@@ -127,12 +150,7 @@ export async function GET() {
     '## Stone guides (articles)',
     '',
     `- [All stone guides](${page('/guides')})`,
-    `- [Granite or marble for kitchen countertops](${page('/guides/granite-vs-marble-countertops')}): ${firstSentence(topicText('en', 'countertopGuide.intro'))} Compares granite and marble for worktops (heat, stains, acids, finish, thickness) with lab results for Black Aswan, Red Aswan, Star Galaxy, Calacatta and more.`,
-    `- [Natural stone for hotels and pools](${page('/guides/natural-stone-for-hotels-and-pools')}): ${firstSentence(topicText('en', 'hotelStone.intro'))} Which stones and finishes suit lobbies, rooms, bathrooms, restaurants and pool decks, with the stones of our Viva by Wyndham hotel projects.`,
-    `- [Egyptian vs Italian marble](${page('/guides/egyptian-vs-italian-marble')}): ${firstSentence(topicText('en', 'marbleCompare.intro'))} Compares Galala, Sunny and Sinai Pearl with Calacatta, Arabescato and Botticino: look, lab results, uses and supply.`,
-    `- [Honed vs polished stone](${page('/guides/honed-vs-polished')}): ${firstSentence(topicText('en', 'finishGuide.intro'))} Explains polished, honed, brushed, leather, antique, sandblasted, bush-hammered, flamed and split-face finishes and which to use where.`,
-    `- [Galala vs Sunny vs Sinai Pearl](${page('/guides/galala-vs-sunny-vs-sinai-pearl')}): ${firstSentence(topicText('en', 'limestoneCompare.intro'))} Compares colour, lab results and best uses of the 7 selections (Galala, Galala Extra, Sunny Light, Sunny Dark, Fantazia Sunny, Beige and Dark Sinai Pearl).`,
-    `- [Egyptian granite types](${page('/guides/egyptian-granite-types')}): ${firstSentence(topicText('en', 'graniteTypes.intro'))} Includes a table of lab results (density, water absorption, compressive and flexural strength) for each granite.`,
+    ...guideLines(),
     '',
     '## Company',
     '',

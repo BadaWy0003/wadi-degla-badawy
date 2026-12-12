@@ -6,6 +6,8 @@ import { getProducts, getProductSlugs, getProductDetailsMap, productSlug } from 
 import { getProjectIds, getProjectIndexedLangs } from '../src/util/projects-data';
 import { getNewsArticles, getNewsIndexedLangs } from '../src/util/news-data';
 import { pageLastModified, stoneLastModified } from '../src/util/page-dates';
+import { TOPIC_PAGES, GUIDE_KEYS } from '../src/util/topic-pages';
+import { stoneGuideUpdatedAt } from '../src/util/stone-content';
 
 export const dynamic = 'force-static';
 
@@ -90,55 +92,13 @@ const STATIC_PAGES = [
     topic: 'buyGuide',
     files: TOPIC_FILES,
   },
-  // Stone Guides (2026-12-08): the list page in every language; each article only in the
-  // languages it is written in (`langs` in topic-pages.js)
+  // Stone Guides (2026-12-08): the list page in every language; each article (admin panel,
+  // Guides menu) is added below, only in the languages it is written in
   {
     path: '/guides',
     priority: 0.7,
     changeFrequency: 'weekly',
     topic: 'common',
-    files: TOPIC_FILES,
-  },
-  {
-    path: '/guides/egyptian-granite-types',
-    priority: 0.8,
-    changeFrequency: 'monthly',
-    topic: 'graniteTypes',
-    files: TOPIC_FILES,
-  },
-  {
-    path: '/guides/galala-vs-sunny-vs-sinai-pearl',
-    priority: 0.8,
-    changeFrequency: 'monthly',
-    topic: 'limestoneCompare',
-    files: TOPIC_FILES,
-  },
-  {
-    path: '/guides/egyptian-vs-italian-marble',
-    priority: 0.8,
-    changeFrequency: 'monthly',
-    topic: 'marbleCompare',
-    files: TOPIC_FILES,
-  },
-  {
-    path: '/guides/granite-vs-marble-countertops',
-    priority: 0.8,
-    changeFrequency: 'monthly',
-    topic: 'countertopGuide',
-    files: TOPIC_FILES,
-  },
-  {
-    path: '/guides/natural-stone-for-hotels-and-pools',
-    priority: 0.8,
-    changeFrequency: 'monthly',
-    topic: 'hotelStone',
-    files: TOPIC_FILES,
-  },
-  {
-    path: '/guides/honed-vs-polished',
-    priority: 0.8,
-    changeFrequency: 'monthly',
-    topic: 'finishGuide',
     files: TOPIC_FILES,
   },
   {
@@ -290,9 +250,22 @@ async function stoneChangeDates() {
   return dates;
 }
 
+// slug -> Date of the stone guide's last change (admin panel, Stones -> Stone guide).
+async function stoneGuideChangeDates() {
+  const dates = new Map();
+  for (const p of (await getProducts()) || []) {
+    const slug = productSlug(p.name);
+    if (dates.has(slug)) continue;
+    const at = Number(stoneGuideUpdatedAt(p.id));
+    dates.set(slug, at > 0 ? new Date(at) : null);
+  }
+  return dates;
+}
+
 export default async function sitemap() {
   const productSlugs = [...new Set(await getProductSlugs())];
   const stoneDates = await stoneChangeDates();
+  const stoneGuideDates = await stoneGuideChangeDates();
   const news = await getNewsArticles('en'); // from the admin panel
   const projectIds = await getProjectIds(); // from the admin panel
 
@@ -300,6 +273,14 @@ export default async function sitemap() {
     ...STATIC_PAGES.map((page) => ({
       ...page,
       lastModified: (lang) => pageLastModified(page, lang),
+    })),
+    // Stone guides (admin panel, Guides menu): when the guide was last changed there.
+    ...GUIDE_KEYS.map((key) => ({
+      path: `/${TOPIC_PAGES[key].slug}`,
+      priority: 0.8,
+      changeFrequency: 'monthly',
+      langs: TOPIC_PAGES[key].langs || SUPPORTED_LANGS,
+      lastModified: () => (TOPIC_PAGES[key].updatedAt ? new Date(TOPIC_PAGES[key].updatedAt) : null),
     })),
     // Privacy page: written in English and Arabic only (the other copies are noindex).
     {
@@ -315,7 +296,8 @@ export default async function sitemap() {
       path: `/products/${slug}`,
       priority: 0.8,
       changeFrequency: 'monthly',
-      lastModified: (lang) => stoneLastModified(lang, slug, stoneDates.get(slug) || null),
+      lastModified: (lang) =>
+        stoneLastModified(stoneDates.get(slug) || null, stoneGuideDates.get(slug) || null),
     })),
     // Projects: the API has no "last changed" date for them, so no <lastmod>.
     // News and projects: only the languages they are written in (English, Arabic when
