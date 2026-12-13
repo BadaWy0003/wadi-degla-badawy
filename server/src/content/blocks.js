@@ -3135,6 +3135,52 @@ for (const block of BLOCKS) {
   }
 }
 
+// The automatic "We received your request" email sent to a visitor after a form (2026-12-13,
+// owner): its texts in English and Arabic; the days and hours come from Company facts.
+// Read by server/src/services/followup.service.js; originals in followup-texts.js.
+{
+  const { T } = require('../services/followup-texts');
+  const f = (name, label, extra = {}) => ({
+    type: 'i18n',
+    name,
+    label,
+    max: 400,
+    default: { en: T.en[name], ar: T.ar[name] },
+    ...extra,
+  });
+  BLOCKS.push({
+    id: 'autoReply',
+    title: 'Automatic reply email',
+    description:
+      'The email a visitor receives right after sending the contact form, a sample request or a quote request. Changes apply at once (no Publish needed).',
+    usedOn: ['Email to visitors'],
+    serverOnly: true,
+    sections: [
+      {
+        id: 'email',
+        title: 'Email texts',
+        help: 'English and Arabic are written here; the other 10 languages keep their own text until you change the English, then show the new English.',
+        fields: [
+          f('subject', 'Subject'),
+          f('hello', 'Greeting with the name', { help: 'Keep {name}: the visitor\'s first name goes there.' }),
+          f('helloAnon', 'Greeting without a name'),
+          f('got', 'Thank-you sentence', { multiline: true, help: 'Keep {what}: the request type below goes there.' }),
+          f('contact', 'Request type: contact form'),
+          f('sample', 'Request type: sample request'),
+          f('quote', 'Request type: quote request'),
+          f('hours', 'Office hours sentence', {
+            help: 'Keep {days}, {from} and {to}: the open days and hours from Company facts & contact go there.',
+          }),
+          f('wa', 'WhatsApp sentence'),
+          f('bye', 'Closing'),
+          f('team', 'Signature'),
+          f('auto', 'Small note at the bottom', { multiline: true }),
+        ],
+      },
+    ],
+  });
+}
+
 const getBlock = (id) => BLOCKS.find((b) => b.id === id) || null;
 const fieldsOf = (block) => block.sections.flatMap((s) => s.fields);
 
