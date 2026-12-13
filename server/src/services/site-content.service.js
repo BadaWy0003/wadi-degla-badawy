@@ -50,7 +50,8 @@ const defaultsFor = async (block) => {
     if (f.type === 'text') {
       texts[f.key] = { en: getPath(d.en.texts, f.key) ?? '', ar: getPath(d.ar.texts, f.key) ?? '' };
     } else {
-      data[f.name] = d.en.data?.[block.id]?.[f.name] ?? null;
+      // `default`: an original kept on the server (e.g. the automatic reply email's texts)
+      data[f.name] = d.en.data?.[block.id]?.[f.name] ?? f.default ?? null;
     }
   }
   return { texts, data };
@@ -343,7 +344,9 @@ SiteContentService.saveBlock = async (id, body, by) => {
   const now = Date.now();
   const changedAt = markChanges(before, next, now);
   await ref.set({ texts: next.texts, data: next.data, updatedAt: now, updatedBy: by || null, changedAt });
-  await SiteMeta.markChanged(by);
+  // the website shows the change after Publish; blocks the website doesn't use (the automatic
+  // reply email) take effect at once
+  if (!block.serverOnly) await SiteMeta.markChanged(by);
   return { texts: next.texts, data: next.data, updatedAt: now, updatedBy: by || null };
 };
 

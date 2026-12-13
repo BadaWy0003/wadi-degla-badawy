@@ -15,7 +15,7 @@ import ChatSwitch from './ChatSwitch';
 // (/website/<id>?field=<fieldId>, BlockEditor.js scrolls to it). ADMIN / SUPER_ADMIN only.
 
 const GROUPS = [
-  { title: 'Whole website', ids: ['company', 'site', 'google'] },
+  { title: 'Whole website', ids: ['company', 'site', 'google', 'autoReply'] },
   { title: 'Main pages', ids: ['home', 'about', 'contactPage', 'quotePage'] },
   {
     title: 'Stones & products',
