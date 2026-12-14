@@ -1484,5 +1484,9 @@
   "whatsapp": {
     "msgQuote": "Përshëndetje Wadi Degla, dëshiroj një çmim për {{what}}.",
     "msgPage": "Përshëndetje Wadi Degla, kam një pyetje për \"{{page}}\"."
+  },
+  "loading": {
+    "slow": "Lidhja juaj është e ngadaltë. Faqja po ngarkohet ende…",
+    "offline": "Jeni jashtë linje. Kontrolloni lidhjen me internetin."
   }
 }
