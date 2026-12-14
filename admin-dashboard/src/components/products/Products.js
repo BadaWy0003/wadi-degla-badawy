@@ -4,7 +4,6 @@ import {
   Box,
   Button,
   Chip,
-  CircularProgress,
   IconButton,
   InputAdornment,
   ListItemIcon,
@@ -35,6 +34,7 @@ import StoneEditor from './StoneEditor';
 import DeleteConfirmDialog from './DeleteConfirmDialog';
 import SmallPhotosButton from './SmallPhotosButton';
 import { CATEGORIES, mainPhoto, missingOf, stoneSlug } from './stone-fields';
+import ListSkeleton from '../layout/ListSkeleton';
 
 // Stones (redesign step 2, 2026-11-24): a list with photos, category filters, search and
 // "missing" marks; a click opens the stone's editor (StoneEditor.js). Hide/show, view on the
@@ -201,9 +201,7 @@ export default function Products() {
       </Paper>
 
       {loading ? (
-        <Box sx={{ display: 'flex', justifyContent: 'center', p: 6 }}>
-          <CircularProgress />
-        </Box>
+        <ListSkeleton rows={8} label="Loading stones…" />
       ) : (
         <Paper sx={{ overflow: 'hidden' }}>
           {pageRows.length === 0 && (

@@ -4,7 +4,6 @@ import {
   Box,
   Button,
   Chip,
-  CircularProgress,
   Dialog,
   DialogActions,
   DialogContent,
@@ -21,6 +20,7 @@ import { Add, Search, DeleteOutline, PictureAsPdfOutlined, OpenInNew, Descriptio
 import { toast } from 'react-toastify';
 import apiClient from '../../util/client';
 import { colors } from '../../theme';
+import ListSkeleton from '../layout/ListSkeleton';
 
 // Documents (redesign step 5, 2026-11-24): the invoices and packing lists made here as PDFs
 // (server/src/templates/*.hbs, kept privately in Storage). The list shows each document's
@@ -150,7 +150,7 @@ export default function Documents() {
       </Typography>
 
       {failed && <Alert severity="error">The documents couldn't be loaded. Please refresh the page.</Alert>}
-      {!list && !failed && <CircularProgress />}
+      {!list && !failed && <ListSkeleton rows={6} photo={false} label="Loading documents…" />}
 
       {list && (
         <>
