@@ -691,6 +691,24 @@
     ]
    },
    {
+    "id": "loading",
+    "title": "Slow connection notes",
+    "fields": [
+     {
+      "type": "text",
+      "key": "loading.slow",
+      "label": "Page still loading (shown after 6 seconds)",
+      "max": 90
+     },
+     {
+      "type": "text",
+      "key": "loading.offline",
+      "label": "No internet connection",
+      "max": 90
+     }
+    ]
+   },
+   {
     "id": "extras",
     "title": "More menu and footer texts",
     "fields": [

@@ -10,6 +10,7 @@ import { GlobalStateProvider } from './GlobalStateContext';
 import Navbar from './Navbar/Navbar';
 import Footer from './Footer/Footer';
 import ScrollToTop from './ScrollToTop';
+import NavProgress from './NavProgress/NavProgress';
 import { startEnquiryTracking } from '../util/analytics';
 import { startWhatsAppMessages } from '../util/whatsapp';
 import { captureSource } from '../util/visit-source';
@@ -83,6 +84,7 @@ export default function AppShell({ children, lang, messages }) {
       <I18nextProvider i18n={i18n}>
         <GlobalStateProvider>
           <ScrollToTop />
+          <NavProgress />
           <div className="main">
             <Navbar />
             {showToasts && <ToastHost />}

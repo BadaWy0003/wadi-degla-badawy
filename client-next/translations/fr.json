@@ -1484,5 +1484,9 @@
   "whatsapp": {
     "msgQuote": "Bonjour Wadi Degla, je souhaite un prix pour {{what}}.",
     "msgPage": "Bonjour Wadi Degla, j'ai une question au sujet de « {{page}} »."
+  },
+  "loading": {
+    "slow": "Votre connexion est lente. La page est encore en cours de chargement…",
+    "offline": "Vous êtes hors ligne. Vérifiez votre connexion internet."
   }
 }

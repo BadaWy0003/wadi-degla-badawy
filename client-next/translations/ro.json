@@ -1487,5 +1487,9 @@
   "whatsapp": {
     "msgQuote": "Bună ziua, Wadi Degla, aș dori un preț pentru {{what}}.",
     "msgPage": "Bună ziua, Wadi Degla, am o întrebare despre „{{page}}”."
+  },
+  "loading": {
+    "slow": "Conexiunea este lentă. Pagina încă se încarcă…",
+    "offline": "Nu sunteți conectat la internet. Verificați conexiunea."
   }
 }

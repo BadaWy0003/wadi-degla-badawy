@@ -1,0 +1,106 @@
+/* Gold loading bar + slow connection note (NavProgress.js). Above every other layer. */
+.wd-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  z-index: 10200;
+  pointer-events: none;
+  opacity: 0;
+}
+.wd-progress span {
+  display: block;
+  height: 100%;
+  width: 0;
+  background: linear-gradient(90deg, #c9a35b, #f0d595);
+  box-shadow: 0 0 10px rgba(201, 163, 91, 0.8);
+}
+html[dir='rtl'] .wd-progress span {
+  margin-inline-start: auto;
+  background: linear-gradient(270deg, #c9a35b, #f0d595);
+}
+.wd-progress.is-loading {
+  opacity: 1;
+}
+.wd-progress.is-loading span {
+  animation: wd-progress-grow 9s cubic-bezier(0.08, 0.7, 0.2, 1) forwards;
+}
+.wd-progress.is-done {
+  opacity: 0;
+  transition: opacity 0.35s ease 0.15s;
+}
+.wd-progress.is-done span {
+  width: 100%;
+  transition: width 0.15s ease-out;
+}
+@keyframes wd-progress-grow {
+  from {
+    width: 0;
+  }
+  to {
+    width: 90%;
+  }
+}
+
+.wd-netnote {
+  position: fixed;
+  top: 124px;
+  left: 50%;
+  z-index: 10200;
+  max-width: calc(100vw - 32px);
+  transform: translate(-50%, -8px);
+  opacity: 0;
+  pointer-events: none;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 18px;
+  border-radius: 999px;
+  background: rgba(26, 22, 18, 0.96);
+  border: 1px solid #c9a35b;
+  color: #f3ece2;
+  font-size: 14px;
+  line-height: 1.35;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+  transition:
+    opacity 0.3s,
+    transform 0.3s;
+}
+.wd-netnote.is-on {
+  opacity: 1;
+  transform: translate(-50%, 0);
+}
+.wd-netnote-dot {
+  flex: none;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #e6c88a;
+  animation: wd-netnote-pulse 1.2s ease-in-out infinite;
+}
+@keyframes wd-netnote-pulse {
+  50% {
+    opacity: 0.3;
+  }
+}
+@media (max-width: 1230px) {
+  .wd-netnote {
+    top: 72px;
+    font-size: 13px;
+    border-radius: 14px;
+    width: max-content;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .wd-progress.is-loading span {
+    animation: none;
+    width: 60%;
+  }
+  .wd-netnote-dot {
+    animation: none;
+  }
+  .wd-netnote {
+    transition: none;
+  }
+}

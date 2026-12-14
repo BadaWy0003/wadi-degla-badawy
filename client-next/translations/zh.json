@@ -1484,5 +1484,9 @@
   "whatsapp": {
     "msgQuote": "您好，Wadi Degla，我想了解{{what}}的价格。",
     "msgPage": "您好，Wadi Degla，我想咨询关于“{{page}}”的问题。"
+  },
+  "loading": {
+    "slow": "网络连接较慢，页面仍在加载中…",
+    "offline": "您已离线，请检查网络连接。"
   }
 }
