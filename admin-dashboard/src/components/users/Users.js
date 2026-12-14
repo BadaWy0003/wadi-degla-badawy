@@ -17,7 +17,7 @@ import {
   Tooltip,
   Typography,
 } from '@mui/material';
-import { Add, DeleteOutline, LockOutlined } from '@mui/icons-material';
+import { Add, DeleteOutline, LockOutlined, PhonelinkLockOutlined } from '@mui/icons-material';
 import { toast } from 'react-toastify';
 import apiClient from '../../util/client';
 import { useGlobalState } from '../GlobalStateContext';
@@ -70,6 +70,19 @@ export default function Users() {
       // error toast shown by apiClient; the form stays open to fix it
     } finally {
       setSaving(false);
+    }
+  };
+
+  const [toReset, setToReset] = useState(null);
+  const resetMfa = async () => {
+    const u = toReset;
+    setToReset(null);
+    try {
+      await apiClient.delete(`/api/admin/${u.id}/mfa`);
+      toast.success(`${u.username} will set up the second step again at the next login`);
+      load();
+    } catch {
+      // error toast shown by apiClient
     }
   };
 
@@ -135,6 +148,9 @@ export default function Users() {
                 <Typography variant="body2" color="text.secondary" noWrap>
                   {u.email}
                 </Typography>
+                <Typography variant="caption" sx={{ color: u.mfa ? 'success.main' : 'warning.dark' }}>
+                  {u.mfa ? 'Second login step: on' : 'Second login step: set up at next login'}
+                </Typography>
               </Box>
               <Chip
                 size="small"
@@ -142,6 +158,13 @@ export default function Users() {
                 variant="outlined"
                 sx={{ fontWeight: 600, color: ROLE_COLOR[u.role], borderColor: ROLE_COLOR[u.role] }}
               />
+              {u.mfa && (
+                <Tooltip title="Reset the second login step (lost phone): they set it up again at their next login">
+                  <IconButton aria-label={`Reset the second login step of ${u.username}`} onClick={() => setToReset(u)}>
+                    <PhonelinkLockOutlined />
+                  </IconButton>
+                </Tooltip>
+              )}
               <Tooltip title={me(u) ? "You can't remove yourself" : `Remove ${u.username}`}>
                 <span>
                   <IconButton
@@ -231,6 +254,22 @@ export default function Users() {
           </Button>
           <Button variant="contained" onClick={add} disabled={saving || !form.username || !form.email || !form.password}>
             {saving ? 'Adding…' : 'Add user'}
+          </Button>
+        </DialogActions>
+      </Dialog>
+
+      <Dialog open={!!toReset} onClose={() => setToReset(null)}>
+        <DialogTitle>Reset the second login step of {toReset?.username}?</DialogTitle>
+        <DialogContent>
+          <DialogContentText>
+            Use this when they lost their phone. At their next login, after the password, they scan a new QR code with Google Authenticator and get new
+            backup codes. Their old codes stop working.
+          </DialogContentText>
+        </DialogContent>
+        <DialogActions>
+          <Button onClick={() => setToReset(null)}>Cancel</Button>
+          <Button variant="contained" onClick={resetMfa}>
+            Reset
           </Button>
         </DialogActions>
       </Dialog>
