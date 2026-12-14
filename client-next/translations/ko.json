@@ -1479,7 +1479,8 @@
     "fWhatsapp": "WhatsApp",
     "fDestination": "목적지",
     "fAddress": "배송 주소",
-    "fProject": "프로젝트"
+    "fProject": "프로젝트",
+    "stillThinking": "아직 생각 중입니다… 몇 초 더 걸릴 수 있습니다."
   },
   "whatsapp": {
     "msgQuote": "안녕하세요 Wadi Degla, {{what}}의 가격을 알고 싶습니다.",

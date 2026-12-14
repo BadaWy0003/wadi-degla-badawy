@@ -1483,7 +1483,8 @@
     "fWhatsapp": "WhatsApp",
     "fDestination": "Назначение",
     "fAddress": "Адрес доставки",
-    "fProject": "Проект"
+    "fProject": "Проект",
+    "stillThinking": "Ещё думаю… это может занять ещё несколько секунд."
   },
   "whatsapp": {
     "msgQuote": "Здравствуйте, Wadi Degla! Хочу узнать цену на {{what}}.",

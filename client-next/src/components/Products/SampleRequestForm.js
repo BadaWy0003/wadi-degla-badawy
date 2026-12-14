@@ -446,7 +446,14 @@ export default function SampleRequestForm({
             )}
 
             <button type="submit" className="srf-btn" disabled={state === 'sending'}>
-              {state === 'sending' ? t('contactForm.sending') : t('sampleRequestForm.submit')}
+              {state === 'sending' ? (
+                <>
+                  <span className="srf-spinner" aria-hidden="true" />
+                  {t('contactForm.sending')}
+                </>
+              ) : (
+                t('sampleRequestForm.submit')
+              )}
             </button>
             <p className="srf-privacy">
               {t('contactForm.privacyNote')}{' '}

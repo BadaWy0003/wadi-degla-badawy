@@ -1485,7 +1485,8 @@
     "fWhatsapp": "واتساب",
     "fDestination": "الوجهة",
     "fAddress": "عنوان الشحن",
-    "fProject": "المشروع"
+    "fProject": "المشروع",
+    "stillThinking": "ما زلت أفكّر… قد يستغرق ذلك بضع ثوانٍ أخرى."
   },
   "whatsapp": {
     "msgQuote": "مرحبًا وادي دجلة، أرغب في معرفة سعر {{what}}.",

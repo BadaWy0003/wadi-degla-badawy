@@ -1479,7 +1479,8 @@
     "fWhatsapp": "WhatsApp",
     "fDestination": "Destinacioni",
     "fAddress": "Adresa e dërgesës",
-    "fProject": "Projekti"
+    "fProject": "Projekti",
+    "stillThinking": "Ende po mendoj… mund të zgjasë edhe disa sekonda."
   },
   "whatsapp": {
     "msgQuote": "Përshëndetje Wadi Degla, dëshiroj një çmim për {{what}}.",
