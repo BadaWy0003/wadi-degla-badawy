@@ -343,6 +343,14 @@
   color: #0b2a17;
 }
 
+/* "Still thinking…" under the dots after 8 s (2026-12-14) */
+.wc .wc-slow {
+  margin: -4px 0 0;
+  padding-inline-start: 4px;
+  color: var(--wc-muted);
+  font-size: 13px;
+}
+
 /* typing dots */
 .wc .wc-typing {
   display: inline-flex;

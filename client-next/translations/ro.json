@@ -1482,7 +1482,8 @@
     "fWhatsapp": "WhatsApp",
     "fDestination": "Destinație",
     "fAddress": "Adresa de livrare",
-    "fProject": "Proiect"
+    "fProject": "Proiect",
+    "stillThinking": "Încă mă gândesc… poate dura încă câteva secunde."
   },
   "whatsapp": {
     "msgQuote": "Bună ziua, Wadi Degla, aș dori un preț pentru {{what}}.",

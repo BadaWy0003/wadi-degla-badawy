@@ -184,6 +184,14 @@ export default function ChatPanel({ open, onClose, lang, stone, page }) {
   const [messages, setMessages] = useState([]);
   const [input, setInput] = useState('');
   const [busy, setBusy] = useState(false);
+  // a slow answer (busy free AI model, slow connection): after 8 s say it is still coming
+  const [slow, setSlow] = useState(false);
+  useEffect(() => {
+    setSlow(false);
+    if (!busy) return undefined;
+    const id = window.setTimeout(() => setSlow(true), 8000);
+    return () => window.clearTimeout(id);
+  }, [busy]);
   const listRef = useRef(null);
   const inputRef = useRef(null);
   const panelRef = useRef(null);
@@ -196,7 +204,7 @@ export default function ChatPanel({ open, onClose, lang, stone, page }) {
   useEffect(() => {
     const el = listRef.current;
     if (el) el.scrollTop = el.scrollHeight;
-  }, [messages, busy, open]);
+  }, [messages, busy, slow, open]);
 
   // open: focus the input, Esc closes; phones: the page behind doesn't scroll
   useEffect(() => {
@@ -385,6 +393,11 @@ export default function ChatPanel({ open, onClose, lang, stone, page }) {
             <span />
             <span />
           </div>
+        )}
+        {busy && slow && (
+          <p className="wc-slow" role="status">
+            {t('chat.stillThinking')}
+          </p>
         )}
       </div>
 

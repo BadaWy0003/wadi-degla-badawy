@@ -1479,7 +1479,8 @@
     "fWhatsapp": "WhatsApp",
     "fDestination": "仕向地",
     "fAddress": "配送先住所",
-    "fProject": "プロジェクト"
+    "fProject": "プロジェクト",
+    "stillThinking": "まだ考えています… あと数秒かかる場合があります。"
   },
   "whatsapp": {
     "msgQuote": "こんにちは、Wadi Degla様。{{what}}の価格を教えてください。",

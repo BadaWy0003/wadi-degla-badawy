@@ -507,6 +507,12 @@
      },
      {
       "type": "text",
+      "key": "chat.stillThinking",
+      "label": "Slow answer (shown after 8 seconds)",
+      "max": 90
+     },
+     {
+      "type": "text",
       "key": "chat.whatsapp",
       "label": "Whatsapp",
       "max": 50

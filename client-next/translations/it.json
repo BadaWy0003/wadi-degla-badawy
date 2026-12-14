@@ -1479,7 +1479,8 @@
     "fWhatsapp": "WhatsApp",
     "fDestination": "Destinazione",
     "fAddress": "Indirizzo di spedizione",
-    "fProject": "Progetto"
+    "fProject": "Progetto",
+    "stillThinking": "Sto ancora pensando… potrebbe volerci qualche secondo in più."
   },
   "whatsapp": {
     "msgQuote": "Buongiorno Wadi Degla, vorrei un prezzo per {{what}}.",
