@@ -1,4 +1,7 @@
 const AuthController = {};
+const MfaService = require('../services/mfa.service');
+const { db } = require('../start/firebase');
+const { col } = require('../start/data-area');
 const AuthService = require('../services/auth.service');
 
 AuthController.customerRegister = async (req, res) => {
@@ -122,23 +125,58 @@ AuthController.adminCheckAuth = async (req, res) => {
   }
 };
 
+// Admin login, step 1: email + password. The answer is not a login yet but a short ticket for
+// step 2 (mfa.service.js): `mfa: 'code'` (type the app's code) or `mfa: 'setup'` (scan this
+// QR code first: every admin must have the second step).
 AuthController.adminLogin = async (req, res) => {
   const { email, password } = req.body;
-
   try {
-    const data = await AuthService.loginAdminAndSignToken({
-      email,
-      password,
-    });
-
-    res.status(200).cookie('auth', data.token, { httpOnly: true }).json({
-      id: data.admin.id,
-      username: data.admin.username,
-      email: data.admin.email,
-      token: data.token,
-    });
+    const { admin } = await AuthService.loginAdminAndSignToken({ email, password });
+    const ticket = MfaService.ticketFor(admin.id);
+    if (await MfaService.isEnabled(admin.id)) return res.status(200).json({ mfa: 'code', ticket });
+    const setup = await MfaService.startSetup(admin);
+    return res.status(200).json({ mfa: 'setup', ticket, qr: setup.qr, key: setup.key });
   } catch (err) {
-    res.status(401).send({ message: err.message });
+    return res.status(401).send({ message: err.message });
+  }
+};
+
+const loggedIn = async (res, adminId, extra = {}) => {
+  const doc = await db.collection(col('admins')).doc(String(adminId)).get();
+  if (!doc.exists) throw Object.assign(new Error('User not found'), { statusCode: 401 });
+  const admin = { id: doc.id, ...doc.data() };
+  const token = await AuthService.signAdminToken(admin);
+  return res
+    .status(200)
+    .cookie('auth', token, { httpOnly: true })
+    .json({ id: admin.id, username: admin.username, email: admin.email, token, ...extra });
+};
+
+const mfaError = (res, err) => {
+  if (err.statusCode) return res.status(err.statusCode).json({ message: err.message });
+  console.error('Admin 2FA error:', err.message);
+  return res.status(500).json({ message: 'Something went wrong. Please try again.' });
+};
+
+// Step 2: the 6-digit code from the app (or a backup code).
+AuthController.adminLoginCode = async (req, res) => {
+  try {
+    const adminId = MfaService.adminIdOf(req.body.ticket);
+    const r = await MfaService.check(adminId, req.body.code);
+    return await loggedIn(res, adminId, r.usedBackup ? { backupLeft: r.backupLeft } : {});
+  } catch (err) {
+    return mfaError(res, err);
+  }
+};
+
+// Step 2 the first time: the code from the app just set up; answers with the backup codes.
+AuthController.adminLoginSetup = async (req, res) => {
+  try {
+    const adminId = MfaService.adminIdOf(req.body.ticket);
+    const backupCodes = await MfaService.finishSetup(adminId, req.body.code);
+    return await loggedIn(res, adminId, { backupCodes });
+  } catch (err) {
+    return mfaError(res, err);
   }
 };
 

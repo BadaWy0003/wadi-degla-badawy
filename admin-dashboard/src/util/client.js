@@ -29,7 +29,8 @@ apiClient.interceptors.response.use(
       window.location.assign('/login');
       return Promise.reject(error);
     }
-    if (error.response?.data) {
+    // `{ quiet: true }`: the page shows its own message (e.g. the login form)
+    if (error.response?.data && !error.config?.quiet) {
       if (error.response.data instanceof Blob && error.response.data.type === 'application/json') {
         toast.error(JSON.parse(await error.response.data.text()));
       } else {
