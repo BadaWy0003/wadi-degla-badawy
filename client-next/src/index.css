@@ -271,3 +271,21 @@ h2 {
   direction: ltr !important;
 }
 
+
+/* Photos fade in over their own colour (src/util/photo-fade.js, 2026-12-14) */
+img.wd-ph-wait {
+  opacity: 0;
+}
+img.wd-ph-in {
+  animation: wd-ph-in 0.55s ease-out;
+}
+@keyframes wd-ph-in {
+  from {
+    opacity: 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  img.wd-ph-in {
+    animation: none;
+  }
+}

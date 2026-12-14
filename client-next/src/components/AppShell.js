@@ -13,6 +13,7 @@ import ScrollToTop from './ScrollToTop';
 import NavProgress from './NavProgress/NavProgress';
 import { startEnquiryTracking } from '../util/analytics';
 import { startWhatsAppMessages } from '../util/whatsapp';
+import { startPhotoFade } from '../util/photo-fade';
 import { captureSource } from '../util/visit-source';
 import { SHOW_TOASTS_EVENT } from '../util/toast';
 
@@ -64,6 +65,9 @@ export default function AppShell({ children, lang, messages }) {
 
   // WhatsApp buttons open a chat with a ready message (the stone, or the page, + its address)
   useEffect(() => startWhatsAppMessages((key, vars) => i18n.t(key, vars)), []);
+
+  // Stone and Gallery photos fade in over their own colour while they load
+  useEffect(() => startPhotoFade(), []);
 
   // Where this visitor came from (Google, LinkedIn, a campaign link...), sent with enquiries
   useEffect(() => captureSource(), []);

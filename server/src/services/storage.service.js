@@ -72,6 +72,24 @@ const makeSmallCopies = async (buffer, type, baseName, only = SMALL_COPIES) => {
 };
 const smallLinks = (f) => [f.link, f.thumb, f.mini];
 
+// The photo's average colour as "#rrggbb" (owner, 2026-12-14): the website shows it as a soft
+// placeholder while the photo itself loads, then fades the photo in. Stored as `tint` next to
+// `link` in the finish. A failure never blocks the upload (no placeholder colour then).
+const photoTint = async (buffer) => {
+  try {
+    const { data } = await sharp(buffer)
+      .rotate()
+      .removeAlpha()
+      .resize(1, 1, { fit: 'fill' })
+      .raw()
+      .toBuffer({ resolveWithObject: true });
+    return `#${[...data.subarray(0, 3)].map((v) => v.toString(16).padStart(2, '0')).join('')}`;
+  } catch (error) {
+    console.error('Photo colour failed:', error.message);
+    return undefined;
+  }
+};
+
 const makeThumb = async (buffer, type, baseName, width = THUMB_WIDTH) => {
   try {
     const out = await sharp(buffer)
@@ -113,7 +131,8 @@ StorageService.handleMaterialUpload = async ({ id, name, type, finishes, files }
 
         const publicUrl = await uploadFileToStorage(file, type); // Upload the file and get its URL
         const copies = await makeSmallCopies(file.buffer, type, file.originalname);
-        return { finish: finish.finish, link: publicUrl, ...copies };
+        const tint = await photoTint(file.buffer);
+        return { finish: finish.finish, link: publicUrl, ...copies, ...(tint ? { tint } : {}) };
       }),
     );
 
@@ -147,6 +166,8 @@ StorageService.handleMaterialUpload = async ({ id, name, type, finishes, files }
           if (uploadedFinish[k]) nextFinishes[finishIndex][k] = uploadedFinish[k];
           else delete nextFinishes[finishIndex][k];
         }
+        if (uploadedFinish.tint) nextFinishes[finishIndex].tint = uploadedFinish.tint;
+        else delete nextFinishes[finishIndex].tint;
       } else {
         nextFinishes.push(uploadedFinish); // Add new finish
       }
@@ -339,6 +360,52 @@ StorageService.createMissingThumbs = async ({ limit = 15 } = {}) => {
     }
   }
   return { done, failed, remaining: Math.max(todo.length - done, 0) };
+};
+
+// One-time job (owner, 2026-12-14, flag site_meta/news.photoTintsAt): the placeholder colour
+// (`tint`) of every stone and Gallery photo uploaded before it existed. Reads the smallest copy
+// (mini, else thumb, else the photo), only from our own bucket; re-reads each stone before
+// writing so a change made meanwhile in the admin panel is kept; never touches `updatedAt`
+// (the colour is not a change of the stone page).
+StorageService.addMissingTints = async () => {
+  const SiteMeta = require('./site-meta.service');
+  const meta = await SiteMeta.get();
+  if (meta.photoTintsAt) return;
+  const snap = await firestore.collection(col('materials')).get();
+  let added = 0;
+  let failed = 0;
+  for (const doc of snap.docs) {
+    const tints = {};
+    for (const f of doc.data().finishes || []) {
+      if (!f?.link || f.tint) continue;
+      const source = [f.mini, f.thumb, f.link].find(
+        (u) => typeof u === 'string' && u.startsWith(bucketUrlPrefix()),
+      );
+      if (!source) continue;
+      try {
+        const [buffer] = await bucket.file(decodeURIComponent(source.slice(bucketUrlPrefix().length))).download();
+        const tint = await photoTint(buffer);
+        if (tint) tints[f.link] = tint;
+        else failed += 1;
+      } catch (error) {
+        console.error(`[photo colours] ${source} failed:`, error.message);
+        failed += 1;
+      }
+    }
+    if (!Object.keys(tints).length) continue;
+    await firestore.runTransaction(async (tx) => {
+      const fresh = await tx.get(doc.ref);
+      if (!fresh.exists) return;
+      const next = (fresh.data().finishes || []).map((x) =>
+        x?.link && !x.tint && tints[x.link] ? { ...x, tint: tints[x.link] } : x,
+      );
+      tx.update(doc.ref, { finishes: next });
+    });
+    added += Object.keys(tints).length;
+  }
+  await SiteMeta.set({ photoTintsAt: Date.now() });
+  if (added) await SiteMeta.markChanged('photo placeholder colours');
+  console.log(`[photo colours] ${added} photos given a colour, ${failed} failed`);
 };
 
 // Shared with the news service: store a photo under uploads/<folder>/ and return its public

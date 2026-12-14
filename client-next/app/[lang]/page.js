@@ -29,7 +29,7 @@ async function featuredStones() {
         p.finishes?.find(is('polished')) ||
         p.finishes?.find((x) => x?.link && !/mockup/i.test(x.finish || ''));
       return f?.link
-        ? { name: p.name.trim(), type: p.type, slug: productSlug(p.name), img: f.thumb || f.link }
+        ? { name: p.name.trim(), type: p.type, slug: productSlug(p.name), img: f.thumb || f.link, tint: f.tint || null }
         : null;
     })
     .filter(Boolean);

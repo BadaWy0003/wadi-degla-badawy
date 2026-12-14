@@ -6,6 +6,7 @@ import { FaWhatsapp } from 'react-icons/fa';
 import usePhotoZoom from '../usePhotoZoom';
 import apiClient from '../../util/client';
 import { normalizeProducts } from '../../util/product-types';
+import { tintProps } from '../../util/responsive-img';
 import LangLink from '../LangLink';
 import useReveal from '../News/useReveal';
 import { WHATSAPP_URL } from '../Contact/contactData';
@@ -27,7 +28,7 @@ const OUTPUT = `${FACTS.dailyCapacity} m²`; // per day, from the admin panel (s
 const photoOf = (item) => {
   const f = item.finishes?.[0];
   return f?.link
-    ? { id: String(item.id), name: String(item.name || '').trim(), src: f.link, thumb: f.thumb }
+    ? { id: String(item.id), name: String(item.name || '').trim(), src: f.link, thumb: f.thumb, tint: f.tint || null }
     : null;
 };
 
@@ -214,6 +215,7 @@ export default function Gallery({ initialItems = [] }) {
                       <img
                         loading="lazy"
                         src={i === 0 ? p.src : p.thumb || p.src}
+                        {...tintProps(p)}
                         alt={altOf(t, s.id, n)}
                       />
                     </button>

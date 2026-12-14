@@ -29,7 +29,12 @@ import StoneGuide from './StoneGuide';
 import AddToQuote from '../Quote/AddToQuote';
 import ShareButton from '../ShareButton';
 import { trackEvent } from '../../util/analytics';
-import { cardImageProps, smallestStonePhoto, srcsetUrl } from '../../util/responsive-img';
+import {
+  cardImageProps,
+  smallestStonePhoto,
+  srcsetUrl,
+  tintProps,
+} from '../../util/responsive-img';
 import { normalizeProducts } from '../../util/product-types';
 import { EXPORT_COUNTRIES_LABEL } from '../../util/company';
 
@@ -251,6 +256,7 @@ export default function ProductDetails({ initialProduct = null, seo = null }) {
                 width={1200}
                 height={800}
                 src={shown?.link}
+                {...tintProps(shown, { fade: false })}
                 // phones download the small copy (640 px) when there is one
                 {...(shown?.thumb
                   ? {
@@ -277,6 +283,7 @@ export default function ProductDetails({ initialProduct = null, seo = null }) {
                     loading="lazy"
                     fetchPriority="low"
                     src={smallestStonePhoto(selectedFinish)}
+                    {...tintProps(selectedFinish)}
                     alt={`${heading} – ${finishLabel(t, selectedFinish?.finish)}`}
                   />
                 </button>
@@ -292,6 +299,7 @@ export default function ProductDetails({ initialProduct = null, seo = null }) {
                       loading="lazy"
                       fetchPriority="low"
                       src={smallestStonePhoto(room)}
+                      {...tintProps(room)}
                       alt={`${heading} – ${room.label}`}
                     />
                   </button>
@@ -333,6 +341,7 @@ export default function ProductDetails({ initialProduct = null, seo = null }) {
                         loading="lazy"
                         fetchPriority="low"
                         src={smallestStonePhoto(f)}
+                        {...tintProps(f)}
                         alt={`${heading} – ${finishLabel(t, f.finish)}`}
                       />
                       <span>{finishLabel(t, f.finish)}</span>
@@ -498,6 +507,7 @@ export default function ProductDetails({ initialProduct = null, seo = null }) {
                   <figure key={room.finish}>
                     <NearImg
                       src={room.link}
+                      {...tintProps(room)}
                       {...(room.thumb
                         ? {
                             srcSet: `${srcsetUrl(room.thumb)} 640w, ${srcsetUrl(room.link)} 1920w`,
