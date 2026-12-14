@@ -17,7 +17,7 @@
   box-shadow: 0 0 10px rgba(201, 163, 91, 0.8);
 }
 html[dir='rtl'] .wd-progress span {
-  margin-inline-start: auto;
+  margin-left: auto;
   background: linear-gradient(270deg, #c9a35b, #f0d595);
 }
 .wd-progress.is-loading {
