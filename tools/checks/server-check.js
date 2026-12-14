@@ -82,6 +82,9 @@ const CHECKS = [
   ['GET', '/api/news', 'none', 200],
   ['GET', '/api/projects', 'none', 200],
   ['GET', '/api/content', 'none', 200],
+  ['POST', '/api/auth/admin/login/code', 'none', 400], // second login step (2026-12-14): no body
+  ['POST', '/api/auth/admin/login/setup', 'none', 400],
+  ['DELETE', '/api/admin/x/mfa', 'ADMIN', 403], // Owner only
   ['GET', '/api/guides', 'none', 200], // stone guides (2026-12-12)
   ['GET', '/api/guides/stones', 'none', 200],
   ['GET', '/api/guides/admin/all', 'none', 401],

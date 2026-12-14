@@ -55,8 +55,10 @@ AdminService.deleteAdmin = async (adminId, userId) => {
   }
 
   await adminsCollection.doc(adminId).delete();
+  await require('./mfa.service').reset(adminId); // its second login step too
 
-  return { message: 'Admin deleted successfully', deletedAdmin: adminData };
+  const { password, ...safe } = adminData; // never send the hash
+  return { message: 'Admin deleted successfully', deletedAdmin: safe };
 };
 
 // Get Admin By ID (Excluding Password)
@@ -93,12 +95,21 @@ AdminService.fetchAllAdmin = async () => {
     return [];
   }
 
+  const withMfa = await require('./mfa.service').enabledIds();
   return snapshot.docs.map((doc) => {
     const { password, ...adminData } = doc.data(); // Exclude the password field
-    return { id: doc.id, ...adminData };
+    return { id: doc.id, ...adminData, mfa: withMfa.has(doc.id) }; // mfa: second login step set up
   });
 };
 
+
+// Owner: the user sets up the second login step again at the next login (lost phone).
+AdminService.resetMfa = async (adminId) => {
+  const adminDoc = await adminsCollection.doc(adminId).get();
+  if (!adminDoc.exists) throw new Error("User doesn't exist");
+  await require('./mfa.service').reset(adminId);
+  return { message: 'Second login step reset' };
+};
 
 // Update Admin
 AdminService.currentAdminUpdate = async (adminId, newAdmin) => {

@@ -11,6 +11,8 @@ router.post('/create', adminAuth, authorize('SUPER_ADMIN'), validate(createAdmin
 
 router.delete('/delete/:adminId', adminAuth, authorize('SUPER_ADMIN'), AdminController.deleteAdmin);
 
+router.delete('/:adminId/mfa', adminAuth, authorize('SUPER_ADMIN'), AdminController.resetMfa);
+
 router.get('/me', adminAuth, authorize('MODERATOR'), AdminController.getCurrentAdmin);
 
 router.get('/all', adminAuth, authorize('SUPER_ADMIN'), AdminController.getAllAdmin);

@@ -151,10 +151,8 @@ AuthService.loginAdminAndSignToken = async (adminData) => {
       throw new Error('Invalid password');
     }
 
-    // Generate token
-    const token = await generateSignedAdminToken(admin.id, admin.role);
-
-    return { admin, token };
+    // The password is right; the login token is given after the second step (mfa.service.js)
+    return { admin };
   } catch (error) {
     console.error('Error logging in admin:', error.message);
     throw new Error('Login failed. Please check your credentials.');
@@ -162,6 +160,9 @@ AuthService.loginAdminAndSignToken = async (adminData) => {
 };
 
 // Tokens issued before this moment are refused by adminAuth (logout, password reset).
+// After the second login step: the admin's login token.
+AuthService.signAdminToken = async (admin) => generateSignedAdminToken(admin.id, admin.role);
+
 AuthService.endAdminSessions = async (adminId) => {
   await adminCollection().doc(adminId).update({ sessionsValidAfter: Date.now() });
 };

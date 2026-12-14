@@ -25,6 +25,15 @@ AdminController.deleteAdmin = async (req, res) => {
   }
 };
 
+// Owner: reset a user's second login step (lost phone); they set it up again at the next login.
+AdminController.resetMfa = async (req, res) => {
+  try {
+    res.status(200).json(await AdminService.resetMfa(req.params.adminId));
+  } catch (err) {
+    res.status(400).send({ message: err.message });
+  }
+};
+
 AdminController.getCurrentAdmin = async (req, res) => {
   try {
     const data = await AdminService.getAdminByIdAndExcludePassword(req.user.id);

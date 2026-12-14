@@ -5,6 +5,7 @@
 //   fly ssh console -a server-withered-wildflower-1595
 //   node /app/scripts/admin-access.js list
 //   node /app/scripts/admin-access.js reset-password someone@example.com
+//   node /app/scripts/admin-access.js reset-2fa someone@example.com
 //
 //   node /app/scripts/admin-access.js create someone@example.com
 //
@@ -14,6 +15,8 @@
 // `list` shows admin emails/usernames/roles (never passwords).
 // `create` adds a SUPER_ADMIN (asks for a username and a hidden password), e.g. the first
 // admin of a fresh staging environment.
+// `reset-2fa` turns off that admin's second login step (Google Authenticator), e.g. a lost phone
+// with no backup codes left: they set it up again at their next login.
 // `reset-password` asks for a new password (hidden, typed twice), checks it against
 // the same rules the login form uses, and stores its bcrypt hash for that one admin.
 
@@ -125,9 +128,9 @@ function askHidden(question) {
 }
 
 async function main([command, email]) {
-  if (!['list', 'reset-password', 'create'].includes(command)) {
+  if (!['list', 'reset-password', 'reset-2fa', 'create'].includes(command)) {
     console.log(
-      'Usage:\n  node /app/scripts/admin-access.js list\n  node /app/scripts/admin-access.js reset-password <email>\n  node /app/scripts/admin-access.js create <email>',
+      'Usage:\n  node /app/scripts/admin-access.js list\n  node /app/scripts/admin-access.js reset-password <email>\n  node /app/scripts/admin-access.js reset-2fa <email>\n  node /app/scripts/admin-access.js create <email>',
     );
     return;
   }
@@ -154,6 +157,15 @@ async function main([command, email]) {
     const pw2 = await askHidden('Repeat password: ');
     if (pw1 !== pw2) throw new Error('The two passwords are different; nothing was created.');
     await createAdmin(db, { email, username, password: pw1 });
+    return;
+  }
+
+  if (command === 'reset-2fa') {
+    if (!email) throw new Error('Please give the admin email: reset-2fa <email>');
+    const snap = await db.collection(col('admins')).where('email', '==', email).limit(1).get();
+    if (snap.empty) throw new Error(`No admin with email ${email}.`);
+    await db.collection(col('admin_mfa')).doc(snap.docs[0].id).delete();
+    console.log(`Second login step reset for ${email}: they set it up again at their next login.`);
     return;
   }
 
