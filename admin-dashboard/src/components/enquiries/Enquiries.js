@@ -5,7 +5,6 @@ import {
   Box,
   Button,
   Chip,
-  CircularProgress,
   Dialog,
   IconButton,
   InputAdornment,
@@ -26,6 +25,7 @@ import { Download, Email, WhatsApp, WarningAmber, AttachFile, Search, Close, Pho
 import { toast } from 'react-toastify';
 import apiClient from '../../util/client';
 import { colors } from '../../theme';
+import ListSkeleton from '../layout/ListSkeleton';
 
 // Enquiries inbox (redesign step 5, 2026-11-24): every message from the website's contact form,
 // sample-request and quote-request forms, saved by the server before the email is sent
@@ -490,7 +490,7 @@ export default function Enquiries() {
       </Typography>
 
       {failed && <Alert severity="error">The enquiries couldn't be loaded. Please refresh the page.</Alert>}
-      {!list && !failed && <CircularProgress />}
+      {!list && !failed && <ListSkeleton rows={7} photo="round" label="Loading enquiries…" />}
 
       {list && (
         <>

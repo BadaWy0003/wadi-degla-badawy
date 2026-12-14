@@ -5,7 +5,6 @@ import {
   Box,
   Button,
   Chip,
-  CircularProgress,
   Dialog,
   DialogActions,
   DialogContent,
@@ -23,6 +22,7 @@ import apiClient from '../../util/client';
 import { useGlobalState } from '../GlobalStateContext';
 import { roleLabel } from '../../util/roles';
 import { colors } from '../../theme';
+import ListSkeleton from '../layout/ListSkeleton';
 
 // Users of the admin panel (redesign step 5, 2026-11-24). Owner (SUPER_ADMIN) only, like the
 // server's /api/admin routes. Roles must match server/src/validations/admin.validation.schema.js.
@@ -128,7 +128,7 @@ export default function Users() {
       </Typography>
 
       {failed && <Alert severity="error">The users couldn't be loaded. Please refresh the page.</Alert>}
-      {!users && !failed && <CircularProgress />}
+      {!users && !failed && <ListSkeleton rows={4} photo="round" label="Loading users…" />}
 
       {users && (
         <Paper sx={{ overflow: 'hidden', mb: 3 }}>

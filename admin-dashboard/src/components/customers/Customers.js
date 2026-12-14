@@ -5,7 +5,6 @@ import {
   Box,
   Button,
   Chip,
-  CircularProgress,
   Dialog,
   DialogActions,
   DialogContent,
@@ -23,6 +22,7 @@ import { toast } from 'react-toastify';
 import apiClient from '../../util/client';
 import { useGlobalState } from '../GlobalStateContext';
 import { colors } from '../../theme';
+import ListSkeleton from '../layout/ListSkeleton';
 
 // Customers (redesign step 5, 2026-11-24): the buyers' accounts (made on the website's signup
 // page, or added here by the Owner). A list with search; a click opens the customer with
@@ -158,7 +158,7 @@ export default function Customers() {
       </Typography>
 
       {failed && <Alert severity="error">The customers couldn't be loaded. Please refresh the page.</Alert>}
-      {!list && !failed && <CircularProgress />}
+      {!list && !failed && <ListSkeleton rows={7} photo="round" label="Loading customers…" />}
 
       {list && (
         <>

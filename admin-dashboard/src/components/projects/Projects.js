@@ -34,6 +34,7 @@ import PublishPanel from '../publish/PublishPanel';
 import ProjectForm from './ProjectForm';
 import CountryDialog from './CountryDialog';
 import { colors } from '../../theme';
+import ListSkeleton from '../layout/ListSkeleton';
 
 // Projects page of the admin panel: the projects grouped by country, in the same order as
 // the website's Projects page. Arrows move a country group or a project inside its group.
@@ -93,7 +94,15 @@ export default function Projects() {
     return act(request);
   };
 
-  if (loading) return <Box sx={{ p: 3 }}>Loading…</Box>;
+  if (loading)
+    return (
+      <Box sx={{ width: '100%' }}>
+        <Typography variant="h4" sx={{ mb: 2 }}>
+          Projects
+        </Typography>
+        <ListSkeleton rows={8} label="Loading projects…" />
+      </Box>
+    );
 
   const { countries, projects } = data;
   const empty = countries.length === 0 && projects.length === 0;

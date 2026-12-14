@@ -32,6 +32,7 @@ import { guideUrl, isRunning, translationsUpToDate } from '../../util/guides';
 import GuideForm from './GuideForm';
 import PublishPanel from '../publish/PublishPanel';
 import { colors } from '../../theme';
+import ListSkeleton from '../layout/ListSkeleton';
 
 const DEFAULT_HERO = '/Assets/Media/Hero/guides-hero.webp';
 
@@ -103,7 +104,15 @@ export default function Guides() {
     setFormOpen(true);
   };
 
-  if (loading) return <Box sx={{ p: 3 }}>Loading…</Box>;
+  if (loading)
+    return (
+      <Box sx={{ width: '100%' }}>
+        <Typography variant="h4" sx={{ mb: 2 }}>
+          Stone guides
+        </Typography>
+        <ListSkeleton rows={6} label="Loading stone guides…" />
+      </Box>
+    );
 
   return (
     <Box sx={{ width: '100%' }}>

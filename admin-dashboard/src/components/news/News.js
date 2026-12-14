@@ -31,6 +31,7 @@ import { articleUrl, canManageNews, formatDate, photoUrl } from '../../util/news
 import NewsForm from './NewsForm';
 import PublishPanel from '../publish/PublishPanel';
 import { colors } from '../../theme';
+import ListSkeleton from '../layout/ListSkeleton';
 
 export default function News() {
   const { globalState } = useGlobalState();
@@ -88,7 +89,15 @@ export default function News() {
     setImporting(false);
   };
 
-  if (loading) return <Box sx={{ p: 3 }}>Loading…</Box>;
+  if (loading)
+    return (
+      <Box sx={{ width: '100%' }}>
+        <Typography variant="h4" sx={{ mb: 2 }}>
+          News
+        </Typography>
+        <ListSkeleton rows={6} label="Loading news…" />
+      </Box>
+    );
 
   return (
     <Box sx={{ width: '100%' }}>
