@@ -14,6 +14,7 @@ import { certificatesData } from '../Certificates/CertificatesData';
 import { HOME_PARTNERS } from '../Partners/PartnersData';
 import { WHATSAPP_URL } from '../Contact/contactData';
 import { PRODUCT_TYPE_KEYS } from '../../util/product-types';
+import { tintProps } from '../../util/responsive-img';
 import '../Certificates/Certificates.css';
 import './HomePage.css';
 import { COMPANY, YEARS } from '../../util/company';
@@ -133,6 +134,7 @@ function Showroom({ stones, t }) {
             <img
               loading="lazy"
               src={s.img}
+              {...tintProps(s)}
               alt={`${s.name} – ${PRODUCT_TYPE_KEYS[s.type] ? t(PRODUCT_TYPE_KEYS[s.type]) : s.type}`}
             />
             <span className="hp-slab-label" aria-hidden="true">

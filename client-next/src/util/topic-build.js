@@ -53,7 +53,7 @@ async function swatchData(page) {
   const finishes = (p.finishes || [])
     .filter((f) => f.link && !/mockup/i.test(f.finish))
     .sort((a, b) => rank(a.finish) - rank(b.finish))
-    .map(({ finish, link, thumb, mini }) => ({ finish, link, thumb, mini }));
+    .map(({ finish, link, thumb, mini, tint }) => ({ finish, link, thumb, mini, tint }));
   return finishes.length ? { name: String(p.name).trim(), type: p.type, finishes } : null;
 }
 

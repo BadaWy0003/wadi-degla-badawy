@@ -1,5 +1,5 @@
 import { finishLabel } from '../../util/finishes';
-import { smallestStonePhoto } from '../../util/responsive-img';
+import { smallestStonePhoto, tintProps } from '../../util/responsive-img';
 import NearImg from '../NearImg';
 
 // The long guide of a stone that has one (admin panel: Stones → the stone → Stone guide; src/util/stone-content.js):
@@ -68,6 +68,7 @@ export default function StoneGuide({ deep, name, finishes, t }) {
                   <li key={f.finish}>
                     <NearImg
                       src={smallestStonePhoto(f)}
+                      {...tintProps(f)}
                       alt={`${name} – ${finishLabel(t, f.finish)}`}
                       width="320"
                       height="320"

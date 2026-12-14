@@ -27,8 +27,19 @@ export function cardImageProps(src, sizes = '(max-width: 768px) 50vw, 400px') {
 export function stoneImgProps(f, sizes) {
   if (!f) return {};
   const src = f.thumb || f.link;
-  if (!f.mini || !f.thumb) return { src };
-  return { src, srcSet: `${srcsetUrl(f.mini)} 320w, ${srcsetUrl(f.thumb)} 640w`, sizes };
+  if (!f.mini || !f.thumb) return { src, ...tintProps(f) };
+  return { src, srcSet: `${srcsetUrl(f.mini)} 320w, ${srcsetUrl(f.thumb)} 640w`, sizes, ...tintProps(f) };
+}
+
+// The photo's own average colour (`tint`, worked out by the server when it is uploaded): shown
+// as the photo's background while it loads, and src/util/photo-fade.js then fades the photo
+// in over it (owner, 2026-12-14). `fade: false` keeps only the colour (the stone page's main
+// photo, which must appear at once).
+const TINT = /^#[0-9a-f]{6}$/i;
+export function tintProps(f, { fade = true } = {}) {
+  const tint = typeof f?.tint === 'string' && TINT.test(f.tint) ? f.tint : null;
+  if (!tint) return {};
+  return { style: { backgroundColor: tint }, ...(fade ? { 'data-tint': tint } : {}) };
 }
 
 export const smallestStonePhoto = (f) => f?.mini || f?.thumb || f?.link;
