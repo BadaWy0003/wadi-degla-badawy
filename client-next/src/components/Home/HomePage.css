@@ -163,6 +163,43 @@
 }
 
 /* 1. Hero */
+/* the hero's two buttons are a matched pair (option A, owner 2026-12-15): the gold
+   "Explore products" and an outlined "Our history" of the same height */
+.hp-hero .hp-actions {
+  gap: 12px;
+}
+
+.hp-hero .hp-actions .hp-btn {
+  min-height: 48px;
+  padding: 0 24px;
+  font-size: 0.85rem;
+  letter-spacing: 0.04em;
+  box-shadow: 0 6px 18px rgba(205, 180, 139, 0.18);
+}
+
+.hp-hero .hp-actions .hp-text-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 48px;
+  padding: 0 22px;
+  border: 1px solid rgba(205, 180, 139, 0.55);
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  box-sizing: border-box;
+  transition:
+    background 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.hp-hero .hp-actions .hp-text-link:hover {
+  text-decoration: none;
+  border-color: var(--hp-gold-hi);
+  background: var(--hp-gold-soft);
+}
+
 .hp-hero {
   position: relative;
   min-height: 100vh;
@@ -170,7 +207,9 @@
   display: flex;
   flex-direction: column;
   justify-content: flex-end;
-  padding: 140px 32px 0;
+  /* room under the numbers ribbon, so the round chat and cookie buttons don't cover it
+     (owner, 2026-12-15) */
+  padding: 140px 32px 72px;
   box-sizing: border-box;
   background:
     linear-gradient(
@@ -239,8 +278,8 @@ html[dir='rtl'] .hp-hero {
 .hp-trust {
   width: 100%;
   max-width: calc(var(--hp-max) - 64px);
-  margin: 56px auto 0;
-  padding: 18px 0;
+  margin: 40px auto 0;
+  padding: 13px 0;
   overflow: hidden;
   border-block: 1px solid var(--hp-line-strong);
   -webkit-mask: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
@@ -265,8 +304,8 @@ html[dir='rtl'] .hp-hero {
   align-items: baseline;
   gap: 10px;
   white-space: nowrap;
-  font-size: 0.8rem;
-  letter-spacing: 0.08em;
+  font-size: 0.75rem;
+  letter-spacing: 0.07em;
   text-transform: uppercase;
   color: var(--hp-muted);
 }
@@ -274,16 +313,16 @@ html[dir='rtl'] .hp-hero {
 /* a small gold dot after every item, also the last (it meets the copy) */
 .hp-trust li::after {
   content: '';
-  width: 5px;
-  height: 5px;
+  width: 4px;
+  height: 4px;
   border-radius: 50%;
   background: var(--hp-gold);
   align-self: center;
-  margin-inline: 28px;
+  margin-inline: 22px;
 }
 
 .hp-trust-value {
-  font-size: clamp(1.6rem, 2.4vw, 2.1rem);
+  font-size: clamp(1.25rem, 1.6vw, 1.45rem); /* 23 px at 1440 (was 34) */
   font-weight: 300;
   line-height: 1;
   color: var(--hp-gold-hi);
@@ -928,21 +967,21 @@ html[dir='rtl'] .hp-trust-track {
   /* longer languages / small phones: "Our history" drops under the button */
   .hp-hero .hp-actions {
     align-items: center;
-    gap: 14px 18px;
+    gap: 8px;
   }
 
   .hp-hero .hp-actions .hp-btn {
     flex: 0 0 auto;
-    min-height: 46px;
-    padding: 0 16px 0 20px;
-    gap: 8px;
-    font-size: 0.85rem;
+    min-height: 44px;
+    padding: 0 12px 0 14px;
+    gap: 6px;
+    font-size: 0.75rem;
+    letter-spacing: 0.02em;
     white-space: nowrap;
-    box-shadow: 0 8px 24px rgba(173, 149, 113, 0.25);
   }
 
   html[dir='rtl'] .hp-hero .hp-actions .hp-btn {
-    padding: 0 20px 0 16px;
+    padding: 0 14px 0 12px;
   }
 
   .hp-hero .hp-hero-btn-arrow {
@@ -951,12 +990,16 @@ html[dir='rtl'] .hp-trust-track {
 
   .hp-hero .hp-actions .hp-text-link {
     white-space: nowrap;
-    font-size: 0.85rem;
+    min-height: 44px;
+    padding: 0 12px;
+    gap: 6px;
+    font-size: 0.75rem;
+    letter-spacing: 0.02em;
   }
 
   .hp-trust {
-    margin-top: 36px;
-    padding: 14px 0;
+    margin-top: 28px;
+    padding: 11px 0;
     -webkit-mask: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent);
     mask: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent);
   }
@@ -970,11 +1013,11 @@ html[dir='rtl'] .hp-trust-track {
   }
 
   .hp-trust li::after {
-    margin-inline: 20px;
+    margin-inline: 18px;
   }
 
   .hp-trust-value {
-    font-size: 1.6rem;
+    font-size: 1.25rem;
   }
 
   .hp-head {
