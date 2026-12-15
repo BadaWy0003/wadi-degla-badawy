@@ -28,7 +28,7 @@ import OpenInNewIcon from '@mui/icons-material/OpenInNew';
 import apiClient from '../../util/client';
 import { useGlobalState } from '../GlobalStateContext';
 import { canManageNews, photoUrl } from '../../util/news';
-import { guideUrl, isRunning, translationsUpToDate } from '../../util/guides';
+import { cardPhoto, guideUrl, isRunning, translationsUpToDate } from '../../util/guides';
 import GuideForm from './GuideForm';
 import PublishPanel from '../publish/PublishPanel';
 import { colors } from '../../theme';
@@ -158,7 +158,7 @@ export default function Guides() {
               >
                 <Box
                   component="img"
-                  src={photoUrl(g.hero || DEFAULT_HERO)}
+                  src={photoUrl(cardPhoto(g) || DEFAULT_HERO)}
                   alt=""
                   sx={{
                     width: { xs: 64, sm: 88 },

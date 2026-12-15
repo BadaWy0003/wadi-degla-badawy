@@ -20,7 +20,7 @@ import {
 } from '@mui/material';
 import apiClient from '../../util/client';
 import { photoUrl } from '../../util/news';
-import { CATEGORIES, PAGE_LINKS, guideUrl, uploadGuidePhotos } from '../../util/guides';
+import { CATEGORIES, DEFAULT_CARDS, PAGE_LINKS, guideUrl, uploadGuidePhotos } from '../../util/guides';
 import { ItemsEditor, TranslateBox } from './GuideParts';
 
 const DEFAULT_HERO = '/Assets/Media/Hero/guides-hero.webp';
@@ -41,6 +41,7 @@ const emptyTexts = () => ({
 const EMPTY = {
   slug: '',
   hero: '',
+  card: '',
   published: new Date().toISOString().slice(0, 10),
   stones: { mode: 'none', category: '', ids: [] },
   table: false,
@@ -56,6 +57,7 @@ const EMPTY = {
 const fromGuide = g => ({
   slug: g.slug,
   hero: g.hero || '',
+  card: g.card || '',
   published: g.published || EMPTY.published,
   stones: { mode: g.stones?.mode || 'none', category: g.stones?.category || '', ids: g.stones?.ids || [] },
   table: !!g.table,
@@ -102,6 +104,7 @@ export default function GuideForm({ open, guide, guides, onClose, onSaved, onTra
   const [lists, setLists] = useState({ products: [], projects: [] });
   const [savedJson, setSavedJson] = useState('');
   const fileInput = useRef(null);
+  const cardInput = useRef(null);
   const phone = useMediaQuery(theme => theme.breakpoints.down('sm'));
   const editing = !!guide?.id;
 
@@ -135,18 +138,20 @@ export default function GuideForm({ open, guide, guides, onClose, onSaved, onTra
   );
   const linkLabel = key => (linkOptions.find(([k]) => k === key) || [key, key])[1];
 
-  const addHero = async files => {
+  // field: 'hero' (header photo) or 'card' (the photo of its card on the Stone Guides page)
+  const addPhoto = async (files, field = 'hero') => {
     if (!files?.length) return;
     setUploading(true);
     setError('');
     try {
       const [link] = await uploadGuidePhotos([files[0]]);
-      set({ hero: link });
+      set({ [field]: link });
     } catch (e) {
       setError(e.response?.data?.message || 'Upload failed. Please try again.');
     } finally {
       setUploading(false);
       if (fileInput.current) fileInput.current.value = '';
+      if (cardInput.current) cardInput.current.value = '';
     }
   };
 
@@ -373,7 +378,7 @@ export default function GuideForm({ open, guide, guides, onClose, onSaved, onTra
                 <Box>
                   <Button variant="outlined" component="label" disabled={busy}>
                     {uploading ? <CircularProgress size={18} /> : 'Upload photo'}
-                    <input ref={fileInput} hidden type="file" accept="image/jpeg,image/png,image/webp" onChange={e => addHero(e.target.files)} />
+                    <input ref={fileInput} hidden type="file" accept="image/jpeg,image/png,image/webp" onChange={e => addPhoto(e.target.files, 'hero')} />
                   </Button>
                   {data.hero && (
                     <Button sx={{ ml: 1 }} onClick={() => set({ hero: '' })}>
@@ -382,6 +387,34 @@ export default function GuideForm({ open, guide, guides, onClose, onSaved, onTra
                   )}
                   <Typography variant="body2" color="text.secondary" sx={{ mt: 0.5 }}>
                     A wide photo (landscape) works best.
+                  </Typography>
+                </Box>
+              </Box>
+            </Box>
+
+            <Box>
+              <Typography variant="subtitle2" sx={{ mb: 1 }}>
+                Card photo (on the Stone Guides page)
+              </Typography>
+              <Box sx={{ display: 'flex', gap: 2, alignItems: 'center', flexWrap: 'wrap' }}>
+                <Box
+                  component="img"
+                  src={photoUrl(data.card || DEFAULT_CARDS[guide?.id] || data.hero || DEFAULT_HERO)}
+                  alt=""
+                  sx={{ width: 240, aspectRatio: '16 / 9', objectFit: 'cover', borderRadius: 1, border: '1px solid #ddd' }}
+                />
+                <Box>
+                  <Button variant="outlined" component="label" disabled={busy}>
+                    {uploading ? <CircularProgress size={18} /> : 'Upload photo'}
+                    <input ref={cardInput} hidden type="file" accept="image/jpeg,image/png,image/webp" onChange={e => addPhoto(e.target.files, 'card')} />
+                  </Button>
+                  {data.card && (
+                    <Button sx={{ ml: 1 }} onClick={() => set({ card: '' })}>
+                      {DEFAULT_CARDS[guide?.id] ? 'Use the designed card' : 'Use the header photo'}
+                    </Button>
+                  )}
+                  <Typography variant="body2" color="text.secondary" sx={{ mt: 0.5 }}>
+                    Shown 16:9 (e.g. 1280 × 720). {DEFAULT_CARDS[guide?.id] ? 'Empty: the designed card made from our stone photos.' : 'Empty: the header photo.'}
                   </Typography>
                 </Box>
               </Box>

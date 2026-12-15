@@ -7,6 +7,8 @@
 //   hidden      hidden guides are not on the website (a guide must be hidden before deletion)
 //   published   'YYYY-MM-DD' (the article's date for Google)
 //   hero        header photo (website photo path or our Storage link)
+//   card        the photo of its card on the Stone Guides page (2026-12-15; empty = the website's
+//               own designed card for the 6 first guides, else the header photo)
 //   stones      { mode: 'category' | 'list' | 'none', category, ids }: the stones listed
 //   table       comparison table of those stones' lab data
 //   swatchStoneId  one stone shown in every finish (finish grid), or null
@@ -79,10 +81,12 @@ const cleanSettings = (body) => {
   const stones = body.stones || { mode: 'none' };
   if (stones.mode === 'category' && !CATEGORIES.includes(stones.category))
     throw httpError(400, 'Please choose a stone category.');
-  if (body.hero !== undefined && !isAllowedPhoto(body.hero || ''))
-    throw httpError(400, 'Photos must be uploaded through the admin panel.');
+  for (const k of ['hero', 'card'])
+    if (body[k] !== undefined && !isAllowedPhoto(body[k] || ''))
+      throw httpError(400, 'Photos must be uploaded through the admin panel.');
   return {
     hero: body.hero || '',
+    card: body.card || '',
     stones:
       stones.mode === 'category'
         ? { mode: 'category', category: stones.category }
@@ -113,12 +117,13 @@ GuidesService.listPublic = async () =>
   docs(await guidesCol().get())
     .filter((g) => g.hidden !== true)
     .sort(byOrder)
-    .map(({ id, slug, order, published, hero, stones, table, swatchStoneId, projectIds, related, linkStones, linkCategories, linkDefault, texts, updatedAt }) => ({
+    .map(({ id, slug, order, published, hero, card, stones, table, swatchStoneId, projectIds, related, linkStones, linkCategories, linkDefault, texts, updatedAt }) => ({
       key: id,
       slug,
       order,
       published,
       hero,
+      card: card || '',
       stones,
       table: Boolean(table),
       swatchStoneId: swatchStoneId || null,
@@ -187,6 +192,7 @@ GuidesService.update = async (id, body, by) => {
   await guidesCol().doc(before.id).update(data);
   // the header photo that was replaced: delete it from Storage (website photos are never deleted)
   if (before.hero && before.hero !== data.hero) await StorageService.deleteStorageFiles([before.hero]);
+  if (before.card && before.card !== data.card) await StorageService.deleteStorageFiles([before.card]);
   await SiteMeta.markChanged(by);
   return { ...before, ...data };
 };
@@ -218,6 +224,7 @@ GuidesService.remove = async (id, by) => {
   if (g.hidden !== true) throw httpError(409, 'Hide the guide first. Only hidden guides can be deleted permanently.');
   await guidesCol().doc(g.id).delete();
   if (g.hero) await StorageService.deleteStorageFiles([g.hero]);
+  if (g.card) await StorageService.deleteStorageFiles([g.card]);
   await SiteMeta.markChanged(by);
   return { id: g.id };
 };
