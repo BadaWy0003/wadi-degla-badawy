@@ -160,8 +160,17 @@ function Showroom({ stones, t }) {
 export default function Home({ featured = [], faqs: pageFaqs }) {
   const { t } = useTranslation();
   const counters = (key) => t(`about.counters.${key}`);
+  const trust = [
+    [YEARS, counters('experienceTitle')],
+    [COMPANY.quarries, t('home.trustQuarries')],
+    [COMPANY.factories, t('home.trustFactories')],
+    [`${COMPANY.exportCountries}+`, t('home.trustCountries')],
+    [Number(COMPANY.dailyCapacity).toLocaleString('en'), counters('productionTitle')],
+    ['ISO 9001:2015', t('home.trustIso')],
+  ];
   // from the page (the client's list, in the page's language)
-  const faqs = pageFaqs || [1, 2, 3, 4, 5].map((n) => ({ q: t(`home.faqQ${n}`), a: t(`home.faqA${n}`) }));
+  const faqs =
+    pageFaqs || [1, 2, 3, 4, 5].map((n) => ({ q: t(`home.faqQ${n}`), a: t(`home.faqA${n}`) }));
   // Sections fade up once when scrolled to (classes hp-reveal / hp-hidden, HomePage.css);
   // --hp-i staggers the items of a row. Nothing is hidden in the HTML.
   const page = useRef(null);
@@ -193,32 +202,25 @@ export default function Home({ featured = [], faqs: pageFaqs }) {
             </LangLink>
           </div>
         </div>
-        <ul className="hp-trust">
-          <li>
-            <StatCounter end={YEARS} suffix="" className="hp-trust-value" />
-            <span>{counters('experienceTitle')}</span>
-          </li>
-          <li className="hp-trust-quarries">
-            <span className="hp-trust-value">{COMPANY.quarries}</span>
-            <span>{t('home.trustQuarries')}</span>
-          </li>
-          <li className="hp-trust-factories">
-            <span className="hp-trust-value">{COMPANY.factories}</span>
-            <span>{t('home.trustFactories')}</span>
-          </li>
-          <li className="hp-trust-countries">
-            <StatCounter end={COMPANY.exportCountries} suffix="+" className="hp-trust-value" />
-            <span>{t('home.trustCountries')}</span>
-          </li>
-          <li className="hp-trust-iso">
-            <span className="hp-trust-value">ISO 9001:2015</span>
-            <span>{t('home.trustIso')}</span>
-          </li>
-          <li className="hp-trust-production">
-            <StatCounter end={COMPANY.dailyCapacity} suffix="" className="hp-trust-value" />
-            <span>{counters('productionTitle')}</span>
-          </li>
-        </ul>
+        {/* sliding ribbon of numbers (option B, owner 2026-12-15): the list is
+            written twice so the loop is seamless; the copy is hidden from
+            screen readers and when motion is turned off */}
+        <div className="hp-trust">
+          <ul className="hp-trust-track">
+            {[false, true].map((copy) =>
+              trust.map(([value, label], i) => (
+                <li
+                  key={`${copy}-${i}`}
+                  aria-hidden={copy || undefined}
+                  className={copy ? 'hp-trust-copy' : undefined}
+                >
+                  <span className="hp-trust-value">{value}</span>
+                  <span>{label}</span>
+                </li>
+              )),
+            )}
+          </ul>
+        </div>
       </section>
 
       {/* 2. The four ranges, straight to their pages */}

@@ -235,38 +235,95 @@ html[dir='rtl'] .hp-hero {
   color: rgba(243, 238, 230, 0.82) !important;
 }
 
+/* Numbers under the header: one slow sliding ribbon (option B, owner 2026-12-15) */
 .hp-trust {
-  list-style: none;
   width: 100%;
   max-width: calc(var(--hp-max) - 64px);
   margin: 56px auto 0;
+  padding: 18px 0;
+  overflow: hidden;
+  border-block: 1px solid var(--hp-line-strong);
+  -webkit-mask: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+  mask: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+}
+
+.hp-trust-track {
+  list-style: none;
+  margin: 0;
   padding: 0;
-  display: grid;
-  grid-template-columns: 1fr 1fr 1fr 1fr 1.5fr 1fr; /* the 5th is ISO 9001:2015 */
-  border-top: 1px solid var(--hp-line-strong);
+  display: flex;
+  width: max-content;
+  animation: hp-trust-slide 36s linear infinite;
+}
+
+.hp-trust:hover .hp-trust-track {
+  animation-play-state: paused;
 }
 
 .hp-trust li {
-  padding: 24px 20px 32px 0;
-  display: grid;
-  gap: 6px;
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  white-space: nowrap;
   font-size: 0.8rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--hp-muted);
 }
 
-.hp-trust li + li {
-  padding-inline-start: 24px;
-  border-inline-start: 1px solid var(--hp-line);
+/* a small gold dot after every item, also the last (it meets the copy) */
+.hp-trust li::after {
+  content: '';
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--hp-gold);
+  align-self: center;
+  margin-inline: 28px;
 }
 
 .hp-trust-value {
-  font-size: clamp(1.4rem, 2.2vw, 2rem);
-  font-weight: 600;
-  letter-spacing: 0;
-  text-transform: none;
+  font-size: clamp(1.6rem, 2.4vw, 2.1rem);
+  font-weight: 300;
+  line-height: 1;
   color: var(--hp-gold-hi);
+}
+
+@keyframes hp-trust-slide {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes hp-trust-slide-rtl {
+  to {
+    transform: translateX(50%);
+  }
+}
+
+html[dir='rtl'] .hp-trust-track {
+  animation-name: hp-trust-slide-rtl;
+}
+
+/* no motion wanted: one still row that wraps, without the copy or the dots
+   (html raises the weight so the phone rules further down don't win) */
+@media (prefers-reduced-motion: reduce) {
+  html .hp-trust {
+    -webkit-mask: none;
+    mask: none;
+  }
+
+  html .hp-trust-track {
+    animation: none;
+    width: auto;
+    flex-wrap: wrap;
+    gap: 12px 28px;
+  }
+
+  html .hp-trust li::after,
+  html .hp-trust li.hp-trust-copy {
+    display: none;
+  }
 }
 
 /* 2. Ranges */
@@ -898,39 +955,26 @@ html[dir='rtl'] .hp-hero {
   }
 
   .hp-trust {
-    grid-template-columns: repeat(2, 1fr);
     margin-top: 36px;
+    padding: 14px 0;
+    -webkit-mask: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent);
+    mask: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent);
   }
 
-  .hp-trust li,
-  .hp-trust li + li {
-    padding: 18px 12px 18px 0;
-    border-inline-start: 0;
-    padding-inline-start: 0;
+  .hp-trust-track {
+    animation-duration: 28s;
   }
 
-  /* six items in three rows: years | quarries, countries | m²/day, ISO | factories
-     (ISO and factories move to the end on phones) */
-  .hp-trust li.hp-trust-iso {
-    order: 1;
+  .hp-trust li {
+    font-size: 0.75rem;
   }
 
-  .hp-trust li.hp-trust-factories {
-    order: 2;
+  .hp-trust li::after {
+    margin-inline: 20px;
   }
 
-  .hp-trust li.hp-trust-quarries,
-  .hp-trust li.hp-trust-production,
-  .hp-trust li.hp-trust-factories {
-    padding-inline-start: 16px;
-    border-inline-start: 1px solid var(--hp-line);
-  }
-
-  .hp-trust li.hp-trust-countries,
-  .hp-trust li.hp-trust-production,
-  .hp-trust li.hp-trust-iso,
-  .hp-trust li.hp-trust-factories {
-    border-top: 1px solid var(--hp-line);
+  .hp-trust-value {
+    font-size: 1.6rem;
   }
 
   .hp-head {
