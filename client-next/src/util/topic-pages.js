@@ -95,6 +95,18 @@ export const TOPIC_PAGES = {
 // `langs`: the languages a guide is written in (the other copies show English and are noindex).
 export const GUIDE_KEYS = [];
 const DEFAULT_GUIDE_HERO = '/Assets/Media/Hero/guides-hero.webp';
+// The cards on the Stone Guides page (owner, 2026-12-15: the client didn't like the header photos
+// cut down to a card): designed pictures made from our own stone photos. A card photo uploaded in
+// the admin panel (guide → Page settings → Card photo) replaces them; a new guide without one
+// shows its header photo.
+export const DEFAULT_GUIDE_CARDS = {
+  countertopGuide: '/Assets/Media/Guides/countertops-card.webp',
+  hotelStone: '/Assets/Media/Guides/hotels-card.webp',
+  marbleCompare: '/Assets/Media/Guides/marble-compare-card.webp',
+  finishGuide: '/Assets/Media/Guides/honed-polished-card.webp',
+  limestoneCompare: '/Assets/Media/Guides/limestone-compare-card.webp',
+  graniteTypes: '/Assets/Media/Guides/granite-types-card.webp',
+};
 for (const g of GUIDES || []) {
   if (!g?.key || !g.slug || !g.texts?.en) continue;
   const written = SUPPORTED_LANGS.filter((l) => l === 'en' || g.texts[l]?.heading);
@@ -102,6 +114,7 @@ for (const g of GUIDES || []) {
   TOPIC_PAGES[g.key] = {
     slug: `guides/${g.slug}`,
     hero: photoUrl(g.hero) || DEFAULT_GUIDE_HERO,
+    card: photoUrl(g.card) || DEFAULT_GUIDE_CARDS[g.key] || photoUrl(g.hero) || DEFAULT_GUIDE_HERO,
     products:
       g.stones?.mode === 'category'
         ? (p) => p.type === g.stones.category

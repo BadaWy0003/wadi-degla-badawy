@@ -7,6 +7,18 @@ export const guideUrl = slug => `${SITE_URL}/en/guides/${slug}/`;
 
 export const uploadGuidePhotos = (files, onProgress) => uploadSitePhotos('/api/guides/admin/photos', files, onProgress);
 
+// The website's own designed cards on the Stone Guides page (2026-12-15), used while a guide has
+// no card photo of its own (same list as DEFAULT_GUIDE_CARDS in client-next/src/util/topic-pages.js).
+export const DEFAULT_CARDS = {
+  countertopGuide: '/Assets/Media/Guides/countertops-card.webp',
+  hotelStone: '/Assets/Media/Guides/hotels-card.webp',
+  marbleCompare: '/Assets/Media/Guides/marble-compare-card.webp',
+  finishGuide: '/Assets/Media/Guides/honed-polished-card.webp',
+  limestoneCompare: '/Assets/Media/Guides/limestone-compare-card.webp',
+  graniteTypes: '/Assets/Media/Guides/granite-types-card.webp',
+};
+export const cardPhoto = g => g?.card || DEFAULT_CARDS[g?.id] || g?.hero || '';
+
 export const CATEGORIES = ['Egyptian Marble', 'Egyptian Limestone', 'Egyptian Granite', 'Imported Marble', 'Imported Granite'];
 
 // The 12 website languages; English and Arabic are written in the panel, the other 10 are

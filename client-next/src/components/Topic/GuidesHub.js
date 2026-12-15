@@ -15,7 +15,7 @@ export default function GuidesHub({ lang }) {
   const guides = GUIDE_ORDER.filter((key) => guideInLang(key, lang)).map((key) => ({
     key,
     href: `/${TOPIC_PAGES[key].slug}/`,
-    hero: TOPIC_PAGES[key].hero,
+    card: TOPIC_PAGES[key].card || TOPIC_PAGES[key].hero,
     title: topicText(lang, `${key}.heading`),
     text: topicText(lang, `${key}.metaDescription`),
   }));
@@ -46,7 +46,7 @@ export default function GuidesHub({ lang }) {
             <li key={g.key}>
               <LangLink href={g.href}>
                 <span className="tp-guide-img">
-                  <img loading="lazy" src={g.hero} alt="" width="640" height="360" />
+                  <img loading="lazy" src={g.card} alt="" width="640" height="360" />
                 </span>
                 <strong>{g.title}</strong>
                 <span className="tp-guide-text">{g.text}</span>

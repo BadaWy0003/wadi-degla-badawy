@@ -21,6 +21,7 @@ const guideTexts = Joi.object({
 const guideBody = Joi.object({
   slug: Joi.string().trim().allow('').max(80),
   hero: Joi.string().trim().allow('').max(500),
+  card: Joi.string().trim().allow('').max(500),
   stones: Joi.object({
     mode: Joi.string().valid('none', 'category', 'list').required(),
     category: Joi.string().trim().allow('').max(60),
