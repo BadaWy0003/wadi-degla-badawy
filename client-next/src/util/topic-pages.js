@@ -137,11 +137,28 @@ for (const g of GUIDES || []) {
   GUIDE_KEYS.push(g.key);
 }
 
+// The designed card pictures of the 7 older stone guide pages on the Stone Guides page
+// (2026-12-16, owner; made from our own stone photos like DEFAULT_GUIDE_CARDS).
+export const TOPIC_CARDS = {
+  egyptianMarble: '/Assets/Media/Guides/egyptian-marble-card.webp',
+  egyptianLimestone: '/Assets/Media/Guides/egyptian-limestone-card.webp',
+  egyptianGranite: '/Assets/Media/Guides/egyptian-granite-card.webp',
+  galalaMarble: '/Assets/Media/Guides/galala-card.webp',
+  importedMarble: '/Assets/Media/Guides/imported-marble-card.webp',
+  importedGranite: '/Assets/Media/Guides/imported-granite-card.webp',
+  buyGuide: '/Assets/Media/Guides/buy-guide-card.webp',
+};
+
 // The header photo the client set in the admin panel (Website → each stone guide →
-// "Header photo"), else the website's own; `defaultHero` keeps the original.
+// "Header photo"), else the website's own; `defaultHero` keeps the original. The same for
+// the card photo of those pages ("Card photo"; `defaultCard` = the designed card).
 for (const [key, page] of Object.entries(TOPIC_PAGES)) {
   page.defaultHero = page.hero;
   page.hero = sitePhoto(`topic_${key}`, 'heroPhoto', page.hero);
+  if (!page.guide && TOPIC_CARDS[key]) {
+    page.defaultCard = TOPIC_CARDS[key];
+    page.card = sitePhoto(`topic_${key}`, 'cardPhoto', TOPIC_CARDS[key]);
+  }
   // the buying guide's step photos (Website → Buying guide → "Step N: photo")
   if (page.stepPhotos) {
     page.defaultStepPhotos = page.stepPhotos;

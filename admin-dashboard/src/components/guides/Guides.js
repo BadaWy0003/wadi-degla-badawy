@@ -30,6 +30,7 @@ import { useGlobalState } from '../GlobalStateContext';
 import { canManageNews, photoUrl } from '../../util/news';
 import { cardPhoto, guideUrl, isRunning, translationsUpToDate } from '../../util/guides';
 import GuideForm from './GuideForm';
+import OtherGuides from './OtherGuides';
 import PublishPanel from '../publish/PublishPanel';
 import { colors } from '../../theme';
 import ListSkeleton from '../layout/ListSkeleton';
@@ -196,6 +197,8 @@ export default function Guides() {
           })}
         </Paper>
       )}
+
+      <OtherGuides />
 
       <Menu
         anchorEl={menu?.anchor}
