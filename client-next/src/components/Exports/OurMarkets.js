@@ -6,6 +6,9 @@ import { useTranslation } from 'react-i18next';
 // "Global Markets" (home + Exports pages): a dotted gold world map with shipping routes from
 // Egypt to each market (owner, 2026-12-01; replaced the amCharts globe). The dots are one small
 // static file, `world-dots.svg`, made by tools/make-world-dots.js with the same MAP numbers.
+// ?v=2: the fixed map (2026-12-16, Russia no longer draws a band across the top) reaches
+// everyone at once instead of after the 30-day photo cache; raise it when the file changes.
+const MAP_SRC = '/Assets/Media/Exports/world-dots.svg?v=2';
 const MAP = { w: 1000, h: 470, west: -168, east: 192, north: 80, south: -58 };
 const xy = ([lon, lat]) => [
   (((lon < MAP.west ? lon + 360 : lon) - MAP.west) / (MAP.east - MAP.west)) * MAP.w,
@@ -176,14 +179,7 @@ export default function OurMarkets() {
 
       <div className="om-map" dir="ltr">
         <div className="om-map-inner" style={{ '--om-shift': shift.toFixed(3) }}>
-          <img
-            src="/Assets/Media/Exports/world-dots.svg"
-            alt=""
-            width={MAP.w}
-            height={MAP.h}
-            loading="lazy"
-            decoding="async"
-          />
+          <img src={MAP_SRC} alt="" width={MAP.w} height={MAP.h} loading="lazy" decoding="async" />
           <svg viewBox={`0 0 ${MAP.w} ${MAP.h}`} aria-hidden="true">
             {countries
               .filter((x) => x.code !== selected)
