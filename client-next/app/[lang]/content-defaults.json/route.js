@@ -87,6 +87,7 @@ const topicHeroes = Object.fromEntries(
       `topic_${key}`,
       {
         ...heroOf(page.defaultHero),
+        ...(page.defaultCard ? { cardPhoto: photoWithSize(page.defaultCard) } : {}),
         ...Object.fromEntries(
           (page.defaultStepPhotos || []).map((src, i) => [`stepPhoto${i + 1}`, photoWithSize(src)]),
         ),

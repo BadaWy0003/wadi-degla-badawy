@@ -3135,6 +3135,24 @@ for (const block of BLOCKS) {
   }
 }
 
+// Each stone guide page's card on the Stone Guides page (2026-12-16, owner): a "Card photo"
+// right after its header photo; the website's own designed card until one is uploaded.
+for (const block of BLOCKS) {
+  if (!block.id.startsWith('topic_')) continue;
+  const section = block.sections.find((s) => s.fields.some((f) => f.name === 'heroPhoto'));
+  if (!section || section.fields.some((f) => f.name === 'cardPhoto')) continue;
+  const at = section.fields.findIndex((f) => f.name === 'heroPhoto') + 1;
+  section.title = 'Header & card photos';
+  section.fields.splice(at, 0, {
+    type: 'image',
+    name: 'cardPhoto',
+    label: 'Card photo (on the Stone Guides page)',
+    help: 'The picture of this guide\'s card on the Stone Guides page. Use a wide photo (16:9), at least 960 px wide.',
+    ratio: [1.3, 2.2],
+    ratioHelp: 'use a wide (landscape) photo, about 16:9.',
+  });
+}
+
 // The automatic "We received your request" email sent to a visitor after a form (2026-12-13,
 // owner): its texts in English and Arabic; the days and hours come from Company facts.
 // Read by server/src/services/followup.service.js; originals in followup-texts.js.

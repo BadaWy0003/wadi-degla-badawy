@@ -59,7 +59,7 @@ const basicsOf = stone => ({
 
 const same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
 
-export default function StoneEditor({ open, stone, onClose, onSaved, allStones }) {
+export default function StoneEditor({ open, stone, onClose, onSaved, allStones, initialTab = 'photos' }) {
   const theme = useTheme();
   const phone = useMediaQuery(theme.breakpoints.down('sm'));
   const isNew = !stone;
@@ -98,7 +98,7 @@ export default function StoneEditor({ open, stone, onClose, onSaved, allStones }
 
   useEffect(() => {
     if (!open) return;
-    setTab('photos');
+    setTab(initialTab);
     setError('');
     setDone('');
     setBasics(basicsOf(stone));
