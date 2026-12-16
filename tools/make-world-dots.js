@@ -26,8 +26,23 @@ function inRing(x, y, r) {
   return c;
 }
 const inPoly = (x, y, p) => inRing(x, y, p[0]) && !p.slice(1).some((h) => inRing(x, y, h));
+// A ring that crosses the date line (Russia's far east) jumps from +180 to -180; filled as is,
+// it covered a whole band of the map (the stripe across the top, fixed 2026-12-16). Make each
+// ring continuous (longitudes past 180 are fine) and test every point at lon and lon + 360.
+const unwrap = (r) => {
+  let shift = 0;
+  return r.map(([x, y], i) => {
+    if (i) {
+      const d = x + shift - (r[i - 1][0] + shift);
+      if (d > 180) shift -= 360;
+      else if (d < -180) shift += 360;
+    }
+    return [x + shift, y];
+  });
+};
 const feats = geo.features.filter((f) => f.id !== 'AQ').map((f) => {
-  const polys = f.geometry.type === 'Polygon' ? [f.geometry.coordinates] : f.geometry.coordinates;
+  const raw = f.geometry.type === 'Polygon' ? [f.geometry.coordinates] : f.geometry.coordinates;
+  const polys = raw.map((p) => p.map(unwrap));
   const bb = [Infinity, Infinity, -Infinity, -Infinity];
   polys.forEach((p) => p[0].forEach(([x, y]) => {
     bb[0] = Math.min(bb[0], x); bb[1] = Math.min(bb[1], y); bb[2] = Math.max(bb[2], x); bb[3] = Math.max(bb[3], y);
@@ -38,7 +53,8 @@ const groups = { land: [], exp: [], eg: [] };
 for (let lat = T; lat > B; lat -= STEP) {
   for (let lon = L0; lon < L1; lon += STEP) {
     const ln = lon > 180 ? lon - 360 : lon;
-    const f = feats.find((g) => ln >= g.bb[0] && ln <= g.bb[2] && lat >= g.bb[1] && lat <= g.bb[3] && g.polys.some((p) => inPoly(ln, lat, p)));
+    const hit = (g, x) => x >= g.bb[0] && x <= g.bb[2] && lat >= g.bb[1] && lat <= g.bb[3] && g.polys.some((p) => inPoly(x, lat, p));
+    const f = feats.find((g) => hit(g, ln) || hit(g, ln + 360) || hit(g, ln - 360));
     if (!f) continue;
     const [x, y] = px(ln, lat);
     (f.id === 'EG' ? groups.eg : EXPORT.has(f.id) ? groups.exp : groups.land).push(`M${x.toFixed(1)} ${y.toFixed(1)}h0`);
