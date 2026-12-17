@@ -11,7 +11,7 @@ export const uploadGuidePhotos = (files, onProgress) => uploadSitePhotos('/api/g
 // no card photo of its own (same list as DEFAULT_GUIDE_CARDS in client-next/src/util/topic-pages.js).
 export const DEFAULT_CARDS = {
   countertopGuide: '/Assets/Media/Guides/countertops-card.webp',
-  hotelStone: '/Assets/Media/Guides/hotels-card.webp',
+  hotelStone: '/Assets/Media/Guides/hotels-card-2.webp',
   marbleCompare: '/Assets/Media/Guides/marble-compare-card.webp',
   finishGuide: '/Assets/Media/Guides/honed-polished-card.webp',
   limestoneCompare: '/Assets/Media/Guides/limestone-compare-card.webp',
