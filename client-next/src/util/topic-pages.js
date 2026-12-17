@@ -101,7 +101,7 @@ const DEFAULT_GUIDE_HERO = '/Assets/Media/Hero/guides-hero.webp';
 // shows its header photo.
 export const DEFAULT_GUIDE_CARDS = {
   countertopGuide: '/Assets/Media/Guides/countertops-card.webp',
-  hotelStone: '/Assets/Media/Guides/hotels-card.webp',
+  hotelStone: '/Assets/Media/Guides/hotels-card-2.webp',
   marbleCompare: '/Assets/Media/Guides/marble-compare-card.webp',
   finishGuide: '/Assets/Media/Guides/honed-polished-card.webp',
   limestoneCompare: '/Assets/Media/Guides/limestone-compare-card.webp',
