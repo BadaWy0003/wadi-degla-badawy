@@ -100,6 +100,16 @@
   body:has(.spd-sticky.is-on):has(.ck) .wc-launch-wrap {
     bottom: calc(181px + env(safe-area-inset-bottom));
   }
+
+  /* home page, top of the page: wait until the first scroll (Home.js, 2026-12-17) */
+  .wc-launch-wrap {
+    transition: opacity 0.3s ease;
+  }
+
+  html.wd-hero-top .wc-launch-wrap {
+    opacity: 0;
+    pointer-events: none;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {

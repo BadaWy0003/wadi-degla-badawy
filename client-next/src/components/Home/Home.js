@@ -171,6 +171,21 @@ export default function Home({ featured = [], faqs: pageFaqs }) {
   // from the page (the client's list, in the page's language)
   const faqs =
     pageFaqs || [1, 2, 3, 4, 5].map((n) => ({ q: t(`home.faqQ${n}`), a: t(`home.faqA${n}`) }));
+
+  // Phones (2026-12-17, owner): at the very top of the home page the round chat and cookie
+  // buttons sat over the header's buttons and the numbers ribbon. While the page is scrolled
+  // less than 120 px, <html> gets `wd-hero-top` and those two buttons wait (ChatLauncher.css,
+  // CookieBanner.css); they fade in with the first scroll.
+  useEffect(() => {
+    const root = document.documentElement;
+    const check = () => root.classList.toggle('wd-hero-top', window.scrollY < 120);
+    check();
+    window.addEventListener('scroll', check, { passive: true });
+    return () => {
+      window.removeEventListener('scroll', check);
+      root.classList.remove('wd-hero-top');
+    };
+  }, []);
   // Sections fade up once when scrolled to (classes hp-reveal / hp-hidden, HomePage.css);
   // --hp-i staggers the items of a row. Nothing is hidden in the HTML.
   const page = useRef(null);
