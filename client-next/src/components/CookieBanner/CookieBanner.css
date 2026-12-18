@@ -153,6 +153,12 @@
     font-size: 17px;
   }
 
+  /* home page, top of the page: wait until the first scroll (Home.js, 2026-12-17) */
+  html.wd-hero-top .ck-fab {
+    opacity: 0;
+    pointer-events: none;
+  }
+
   /* stone pages: above the fixed "Get a price / Free sample" bar */
   body:has(.spd-sticky.is-on) .ck-fab {
     bottom: calc(84px + env(safe-area-inset-bottom));
