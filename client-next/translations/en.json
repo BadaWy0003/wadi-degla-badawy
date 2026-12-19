@@ -1302,7 +1302,8 @@
     "leather": "Leather",
     "rough": "Rough",
     "sandblasted": "Sandblasted",
-    "splitFace": "Split Face"
+    "splitFace": "Split Face",
+    "tumbledEdges": "Tumbled Edges"
   },
   "auth": {
     "brandLine": "Wadi Degla Co. · since 1980",

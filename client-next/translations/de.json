@@ -1302,7 +1302,8 @@
     "leather": "Lederoptik",
     "rough": "Roh",
     "sandblasted": "Sandgestrahlt",
-    "splitFace": "Spaltrau"
+    "splitFace": "Spaltrau",
+    "tumbledEdges": "Getrommelte Kanten"
   },
   "auth": {
     "brandLine": "Wadi Degla Co. · seit 1980",

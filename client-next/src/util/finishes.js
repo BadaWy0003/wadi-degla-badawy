@@ -11,6 +11,7 @@ export const FINISH_KEYS = {
   Rough: 'finishes.rough',
   'Sand blasted': 'finishes.sandblasted',
   'Split Face': 'finishes.splitFace',
+  'Tumbled Edges': 'finishes.tumbledEdges',
 };
 
 export const finishLabel = (t, name) => (FINISH_KEYS[name] ? t(FINISH_KEYS[name]) : name);
