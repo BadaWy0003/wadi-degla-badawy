@@ -149,6 +149,7 @@ const L = {
       rough: 'خشن',
       sandblasted: 'ساند بلاست',
       'split face': 'مشقوق',
+      'tumbled edges': 'حواف معتّقة',
     },
   },
 };

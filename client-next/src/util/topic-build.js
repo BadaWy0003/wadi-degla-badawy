@@ -40,6 +40,7 @@ const FINISH_ORDER = [
   'Flamed',
   'Rough',
   'Split Face',
+  'Tumbled Edges',
 ];
 
 // A guide's finish grid: one stone (`page.swatches`: id or name) in every finish it has a photo of.

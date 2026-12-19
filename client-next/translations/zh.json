@@ -1302,7 +1302,8 @@
     "leather": "皮革面",
     "rough": "粗面",
     "sandblasted": "喷砂",
-    "splitFace": "自然面"
+    "splitFace": "自然面",
+    "tumbledEdges": "滚磨做旧边"
   },
   "auth": {
     "brandLine": "瓦迪·德格拉公司 · 始于1980年",

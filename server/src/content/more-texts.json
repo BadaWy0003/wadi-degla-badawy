@@ -216,6 +216,12 @@
       "key": "finishes.splitFace",
       "label": "Split face",
       "max": 20
+     },
+     {
+      "type": "text",
+      "key": "finishes.tumbledEdges",
+      "label": "Tumbled edges",
+      "max": 30
      }
     ]
    }

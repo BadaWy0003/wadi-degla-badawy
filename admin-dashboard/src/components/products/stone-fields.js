@@ -6,7 +6,7 @@ export const CATEGORIES = ['Egyptian Marble', 'Egyptian Limestone', 'Egyptian Gr
 
 // Finish photos (a close-up of the stone's surface). The saved value is the English name
 // the website translates (client-next/src/util/finishes.js).
-export const FINISHES = ['Polished', 'Honed', 'Antique', 'Brushed', 'Bush Hammered', 'Flamed', 'Leather', 'Rough', 'Sand blasted', 'Split Face'];
+export const FINISHES = ['Polished', 'Honed', 'Antique', 'Brushed', 'Bush Hammered', 'Flamed', 'Leather', 'Rough', 'Sand blasted', 'Split Face', 'Tumbled Edges'];
 
 // Room photos are stored as finishes with these names (the website's Visualizer and the
 // stone page's "See it in a space" use them).

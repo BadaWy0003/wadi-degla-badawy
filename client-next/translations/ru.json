@@ -1306,7 +1306,8 @@
     "leather": "Под кожу",
     "rough": "Необработанный",
     "sandblasted": "Пескоструйный",
-    "splitFace": "Колотый"
+    "splitFace": "Колотый",
+    "tumbledEdges": "Галтованные кромки"
   },
   "auth": {
     "brandLine": "Wadi Degla Co. · с 1980 года",
